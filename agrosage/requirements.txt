@@ -1,0 +1,26 @@
+# Core
+streamlit==1.31.0
+python-dotenv==1.0.0
+pillow==10.2.0
+
+# LLM Providers
+groq==0.4.1
+anthropic==0.18.1
+openai==1.12.0
+langchain==0.1.9
+langchain-community==0.0.20
+
+# Vision Models
+transformers==4.37.0
+torch==2.1.2
+torchvision==0.16.2
+
+# RAG
+chromadb==0.4.22
+sentence-transformers==2.3.1
+
+# Utils
+requests==2.31.0
+pandas==2.2.0
+
+pydantic-settings

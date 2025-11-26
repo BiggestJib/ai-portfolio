@@ -1,0 +1,3402 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="auto_generated" attr.type="boolean"/>
+<key id="d5" for="edge" attr.name="added_at" attr.type="string"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d3" for="edge" attr.name="predicate" attr.type="string"/>
+<key id="d2" for="edge" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="added_at" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="Prometheus">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952753</data>
+</node>
+<node id="scraping">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952779</data>
+</node>
+<node id="artifacts">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952806</data>
+</node>
+<node id="CI pipelines">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952810</data>
+</node>
+<node id="load balancers">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952820</data>
+</node>
+<node id="networking">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952824</data>
+</node>
+<node id="Cloud Operations Engineer">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952834</data>
+</node>
+<node id="Apr 2024">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952837</data>
+</node>
+<node id="incident reviews">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952847</data>
+</node>
+<node id="infrastructure changes">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952857</data>
+</node>
+<node id="Azure DevOps">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952866</data>
+</node>
+<node id="pipelines">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952872</data>
+</node>
+<node id="architecture reviews">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952883</data>
+</node>
+<node id="processes">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952887</data>
+</node>
+<node id="Terraform modules">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952897</data>
+</node>
+<node id="Infrastructure Software Engineer">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952900</data>
+</node>
+<node id="Jenkins">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952912</data>
+</node>
+<node id="CI/CD">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952915</data>
+</node>
+<node id="retention policies">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952924</data>
+</node>
+<node id="private registries">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952928</data>
+</node>
+<node id="SBOM">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952938</data>
+</node>
+<node id="security awareness">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952942</data>
+</node>
+<node id="Kubernetes native services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952955</data>
+</node>
+<node id="EKS">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952958</data>
+</node>
+<node id="utilities">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952968</data>
+</node>
+<node id="Python">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952970</data>
+</node>
+<node id="OpenTelemetry">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952979</data>
+</node>
+<node id="instrumentation">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952983</data>
+</node>
+<node id="observability stack">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.952993</data>
+</node>
+<node id="image scans">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953002</data>
+</node>
+<node id="workloads">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953006</data>
+</node>
+<node id="Splunk">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953015</data>
+</node>
+<node id="product teams">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953019</data>
+</node>
+<node id="AWS Certified Solutions Architect – Associate">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953029</data>
+</node>
+<node id="certification">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953033</data>
+</node>
+<node id="OpenStack">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953042</data>
+</node>
+<node id="platform awareness">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953046</data>
+</node>
+<node id="Paul Olatomiwa">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953057</data>
+</node>
+<node id="Feb 2022">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953075</data>
+</node>
+<node id="developer tooling">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953085</data>
+</node>
+<node id="time to first deploy">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953088</data>
+</node>
+<node id="RFC processes">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953098</data>
+</node>
+<node id="gateway policies">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953107</data>
+</node>
+<node id="service mesh patterns">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953114</data>
+</node>
+<node id="Kubernetes">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953123</data>
+</node>
+<node id="API gateways">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953132</data>
+</node>
+<node id="Grafana">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953142</data>
+</node>
+<node id="on call responders">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953146</data>
+</node>
+<node id="May_2024">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953155</data>
+</node>
+<node id="SLIs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953164</data>
+</node>
+<node id="services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953167</data>
+</node>
+<node id="APIs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953178</data>
+</node>
+<node id="gateways">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953183</data>
+</node>
+<node id="corrective actions">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953193</data>
+</node>
+<node id="IaC">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953196</data>
+</node>
+<node id="mTLS">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953206</data>
+</node>
+<node id="OpenTelemetry traces">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953214</data>
+</node>
+<node id="critical services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953217</data>
+</node>
+<node id="RBAC">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953225</data>
+</node>
+<node id="least privilege">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953228</data>
+</node>
+<node id="NoSQL">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953239</data>
+</node>
+<node id="basics">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953243</data>
+</node>
+<node id="repeat alerts">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953253</data>
+</node>
+<node id="service identities">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953263</data>
+</node>
+<node id="patterns">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953266</data>
+</node>
+<node id="proficient">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953277</data>
+</node>
+<node id="SQL">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953286</data>
+</node>
+<node id="IAM roles for service accounts">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953295</data>
+</node>
+<node id="state management best practices">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953306</data>
+</node>
+<node id="Terraform">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953309</data>
+</node>
+<node id="familiarity">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953319</data>
+</node>
+<node id="service mesh">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953328</data>
+</node>
+<node id="traffic splitting">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953332</data>
+</node>
+<node id="image scanning">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953343</data>
+</node>
+<node id="security">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953346</data>
+</node>
+<node id="Linux systems operations">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953355</data>
+</node>
+<node id="operations">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953358</data>
+</node>
+<node id="Dallas_TX">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953368</data>
+</node>
+<node id="provisioning">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953377</data>
+</node>
+<node id="networking components">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953380</data>
+</node>
+<node id="ingress">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953388</data>
+</node>
+<node id="logging sinks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953400</data>
+</node>
+<node id="Bank of America">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953409</data>
+</node>
+<node id="IAM least privilege">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953419</data>
+</node>
+<node id="timeouts">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953429</data>
+</node>
+<node id="automation">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953438</data>
+</node>
+<node id="Observability">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953452</data>
+</node>
+<node id="release orchestration">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953462</data>
+</node>
+<node id="application teams">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953490</data>
+</node>
+<node id="AWS Certified Security – Specialty">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953499</data>
+</node>
+<node id="approvals">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953508</data>
+</node>
+<node id="cluster health audits">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953518</data>
+</node>
+<node id="B.S. in Economics">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953529</data>
+</node>
+<node id="3.37">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953532</data>
+</node>
+<node id="KMS">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953541</data>
+</node>
+<node id="secret management">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953545</data>
+</node>
+<node id="maintenance windows">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953555</data>
+</node>
+<node id="validation steps">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953559</data>
+</node>
+<node id="903-306-1708">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953568</data>
+</node>
+<node id="Helm_values_and_deployment_templates">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953577</data>
+</node>
+<node id="tooling">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953586</data>
+</node>
+<node id="blameless retrospectives">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953594</data>
+</node>
+<node id="images">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953604</data>
+</node>
+<node id="GitOps style workflows">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953613</data>
+</node>
+<node id="M.S. in Management Information Systems">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953623</data>
+</node>
+<node id="Lamar University">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953862</data>
+</node>
+<node id="change management quality">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953879</data>
+</node>
+<node id="CD pipelines">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953888</data>
+</node>
+<node id="alert rules">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953896</data>
+</node>
+<node id="on call">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953899</data>
+</node>
+<node id="4.0">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953908</data>
+</node>
+<node id="GitHub Actions">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953917</data>
+</node>
+<node id="Discover Financial Services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953928</data>
+</node>
+<node id="backup">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953938</data>
+</node>
+<node id="restore runbooks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953942</data>
+</node>
+<node id="registries">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953952</data>
+</node>
+<node id="SLOs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953961</data>
+</node>
+<node id="Helm">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953970</data>
+</node>
+<node id="centralized logging">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953979</data>
+</node>
+<node id="metrics">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953983</data>
+</node>
+<node id="ingress policies">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.953992</data>
+</node>
+<node id="data platform components">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954001</data>
+</node>
+<node id="reliability playbooks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954011</data>
+</node>
+<node id="Node">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954020</data>
+</node>
+<node id="tooling_UIs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954023</data>
+</node>
+<node id="Ceph">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954032</data>
+</node>
+<node id="Kubernetes secrets">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954047</data>
+</node>
+<node id="RBAC boundaries">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954051</data>
+</node>
+<node id="backend services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954059</data>
+</node>
+<node id="retries">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954068</data>
+</node>
+<node id="access control">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954077</data>
+</node>
+<node id="backups">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954086</data>
+</node>
+<node id="stateful services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954089</data>
+</node>
+<node id="credentials">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954104</data>
+</node>
+<node id="pipeline jobs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954107</data>
+</node>
+<node id="Infrastructure as Code">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954116</data>
+</node>
+<node id="Bash">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954125</data>
+</node>
+<node id="Google Cloud Associate Cloud Engineer">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954134</data>
+</node>
+<node id="templates">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954143</data>
+</node>
+<node id="observability baselines">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954158</data>
+</node>
+<node id="storage configuration">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954167</data>
+</node>
+<node id="VPC">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954176</data>
+</node>
+<node id="dashboards">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954185</data>
+</node>
+<node id="Microsoft Certified: Azure Fundamentals">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954200</data>
+</node>
+<node id="olatomiwapaul42@gmail.com">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954227</data>
+</node>
+<node id="Java">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954237</data>
+</node>
+<node id="working_knowledge">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954241</data>
+</node>
+<node id="automated image builds">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954251</data>
+</node>
+<node id="block storage">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954277</data>
+</node>
+<node id="rate limits">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954286</data>
+</node>
+<node id="edge devices">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954301</data>
+</node>
+<node id="hybrid">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954309</data>
+</node>
+<node id="secure secrets">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954319</data>
+</node>
+<node id="Java service deployment templates">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954328</data>
+</node>
+<node id="Java service">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954332</data>
+</node>
+<node id="Go">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954340</data>
+</node>
+<node id="secrets management">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954350</data>
+</node>
+<node id="Key Vault">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954353</data>
+</node>
+<node id="resilience">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954362</data>
+</node>
+<node id="AWS Certified Cloud Practitioner">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954371</data>
+</node>
+<node id="compute components">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954381</data>
+</node>
+<node id="React">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954396</data>
+</node>
+<node id="DBaaS">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954406</data>
+</node>
+<node id="mean time to recovery">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954422</data>
+</node>
+<node id="policy exceptions">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954438</data>
+</node>
+<node id="incident response">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954454</data>
+</node>
+<node id="secret rotation">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954464</data>
+</node>
+<node id="Linux">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954479</data>
+</node>
+<node id="administration">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954483</data>
+</node>
+<node id="object storage">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954492</data>
+</node>
+<node id="Federal University of Technology Akure">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954501</data>
+</node>
+<node id="review workflows">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954517</data>
+</node>
+<node id="Secrets Manager">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954527</data>
+</node>
+<node id="Open NOS">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954549</data>
+</node>
+<node id="alerting">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954560</data>
+</node>
+<node id="health probes">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954589</data>
+</node>
+<node id="GitOps">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954616</data>
+</node>
+<node id="local to cluster workflows">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954625</data>
+</node>
+<node id="service discovery">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954634</data>
+</node>
+<node id="compute">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954648</data>
+</node>
+<node id="DBaaS connectivity">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:55:02.954665</data>
+</node>
+<node id="Receiver">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622098</data>
+</node>
+<node id="television">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622179</data>
+</node>
+<node id="This Course">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622217</data>
+</node>
+<node id="Cloud Computing">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622221</data>
+</node>
+<node id="TCP/IP">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622232</data>
+</node>
+<node id="1983">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622236</data>
+</node>
+<node id="network_reliability">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622246</data>
+</node>
+<node id="robustness">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622249</data>
+</node>
+<node id="delivery">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622258</data>
+</node>
+<node id="correct_destination">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622262</data>
+</node>
+<node id="computer">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622272</data>
+</node>
+<node id="communications">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622282</data>
+</node>
+<node id="key trends">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622286</data>
+</node>
+<node id="communication system">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622295</data>
+</node>
+<node id="combination of hardware and software">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622298</data>
+</node>
+<node id="multipoint_connection">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622307</data>
+</node>
+<node id="temporal_sharing">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622311</data>
+</node>
+<node id="jitter">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622320</data>
+</node>
+<node id="variation_in_packet_arrival_time">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622323</data>
+</node>
+<node id="data_communications">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622343</data>
+</node>
+<node id="transmission medium">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622347</data>
+</node>
+<node id="data communications networks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622356</data>
+</node>
+<node id="various applications">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622359</data>
+</node>
+<node id="telephone handset">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622368</data>
+</node>
+<node id="data_loss">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622377</data>
+</node>
+<node id="malicious_users">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622394</data>
+</node>
+<node id="1980">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622404</data>
+</node>
+<node id="data">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622413</data>
+</node>
+<node id="accurate">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622416</data>
+</node>
+<node id="information in 19th century">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622427</data>
+</node>
+<node id="days or weeks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622430</data>
+</node>
+<node id="networks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622439</data>
+</node>
+<node id="major components">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622442</data>
+</node>
+<node id="link">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622450</data>
+</node>
+<node id="optical fiber">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622453</data>
+</node>
+<node id="telecommunication">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622461</data>
+</node>
+<node id="communication at a distance">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622464</data>
+</node>
+<node id="timely">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622473</data>
+</node>
+<node id="communications pathway">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622482</data>
+</node>
+<node id="multidrop_connection">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622491</data>
+</node>
+<node id="Sender">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622500</data>
+</node>
+<node id="video camera">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622503</data>
+</node>
+<node id="Message">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622514</data>
+</node>
+<node id="text">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622518</data>
+</node>
+<node id="single_link">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622527</data>
+</node>
+<node id="fiber-optic_cable">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622536</data>
+</node>
+<node id="transmission_medium">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622539</data>
+</node>
+<node id="physical_path">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622548</data>
+</node>
+<node id="data_corruption">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622557</data>
+</node>
+<node id="data flow">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622568</data>
+</node>
+<node id="full-duplex">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622571</data>
+</node>
+<node id="protocol">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622580</data>
+</node>
+<node id="agreement">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622583</data>
+</node>
+<node id="Mobile Communication">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622592</data>
+</node>
+<node id="network">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622601</data>
+</node>
+<node id="devices">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622604</data>
+</node>
+<node id="set_of_rules">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622613</data>
+</node>
+<node id="timeshared_connection">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622622</data>
+</node>
+<node id="taking_turns">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622625</data>
+</node>
+<node id="workstation">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622634</data>
+</node>
+<node id="connections">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.622643</data>
+</node>
+<node id="point-to-point">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623086</data>
+</node>
+<node id="Performance">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623107</data>
+</node>
+<node id="message">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623115</data>
+</node>
+<node id="pictures">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623124</data>
+</node>
+<node id="distributed processing">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623134</data>
+</node>
+<node id="task">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623137</data>
+</node>
+<node id="communicating devices">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623146</data>
+</node>
+<node id="point-to-point connection">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623156</data>
+</node>
+<node id="wire or cable">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623545</data>
+</node>
+<node id="full_duplex">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623624</data>
+</node>
+<node id="simultaneous_both_directions">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623628</data>
+</node>
+<node id="links">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623641</data>
+</node>
+<node id="network_security">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623651</data>
+</node>
+<node id="multipoint">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623661</data>
+</node>
+<node id="wired or wireless">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623695</data>
+</node>
+<node id="Data Communications and Networking">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623705</data>
+</node>
+<node id="Behrouz A. Forouzan">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623708</data>
+</node>
+<node id="satellite links">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623740</data>
+</node>
+<node id="spatial_sharing">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623750</data>
+</node>
+<node id="exchange of data between two devices via transmission medium">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623761</data>
+</node>
+<node id="twisted-pair_wire">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623771</data>
+</node>
+<node id="availability">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623781</data>
+</node>
+<node id="Digital Network">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623791</data>
+</node>
+<node id="Andrew Tanenbaum">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623794</data>
+</node>
+<node id="Internet">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623804</data>
+</node>
+<node id="information systems">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623807</data>
+</node>
+<node id="Cyber Security">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623817</data>
+</node>
+<node id="Datacom System">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623826</data>
+</node>
+<node id="Figure 2">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623843</data>
+</node>
+<node id="cable">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623853</data>
+</node>
+<node id="same link">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623862</data>
+</node>
+<node id="Internet Core Protocol">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623871</data>
+</node>
+<node id="Eric A. Hall">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623875</data>
+</node>
+<node id="Wireless Networks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623885</data>
+</node>
+<node id="ARPANET">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623894</data>
+</node>
+<node id="Defense_Communications_Agency">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623897</data>
+</node>
+<node id="node">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623906</data>
+</node>
+<node id="receiving data">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623910</data>
+</node>
+<node id="types of networks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623938</data>
+</node>
+<node id="network layers">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623947</data>
+</node>
+<node id="role">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623950</data>
+</node>
+<node id="nodes">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623960</data>
+</node>
+<node id="intended_device_or_user">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623969</data>
+</node>
+<node id="communicating_devices">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623978</data>
+</node>
+<node id="Internet of Things">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623989</data>
+</node>
+<node id="simplex">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.623998</data>
+</node>
+<node id="one_direction_only">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624002</data>
+</node>
+<node id="half-duplex">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624096</data>
+</node>
+<node id="telecommunications networks today">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624112</data>
+</node>
+<node id="huge quantities of information in a fraction of a second">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624117</data>
+</node>
+<node id="Figure 1">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624127</data>
+</node>
+<node id="Components of a data communication system">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624152</data>
+</node>
+<node id="ARPA">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624171</data>
+</node>
+<node id="1966">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624175</data>
+</node>
+<node id="Network Elements">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624185</data>
+</node>
+<node id="signal">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624195</data>
+</node>
+<node id="information">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624198</data>
+</node>
+<node id="Web Technologies">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624215</data>
+</node>
+<node id="dedicated link between two devices">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624225</data>
+</node>
+<node id="EBCDIC">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624235</data>
+</node>
+<node id="network standards">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624260</data>
+</node>
+<node id="Industrial Revolution">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624274</data>
+</node>
+<node id="new organizational forms">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624306</data>
+</node>
+<node id="entire capacity of link for transmission between two devices">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624341</data>
+</node>
+<node id="Unicode">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624356</data>
+</node>
+<node id="printer">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624372</data>
+</node>
+<node id="air">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624381</data>
+</node>
+<node id="errors">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624391</data>
+</node>
+<node id="work">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624400</data>
+</node>
+<node id="data message">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624410</data>
+</node>
+<node id="use of computers and data communications networks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624420</data>
+</node>
+<node id="second industrial revolution">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624423</data>
+</node>
+<node id="hardware">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624432</data>
+</node>
+<node id="physical equipment">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624435</data>
+</node>
+<node id="software">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624452</data>
+</node>
+<node id="programs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624455</data>
+</node>
+<node id="video">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624464</data>
+</node>
+<node id="half_duplex">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624473</data>
+</node>
+<node id="both_directions_not_simultaneously">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624477</data>
+</node>
+<node id="uneven_delay_in_audio_or_video_packet_delivery">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624486</data>
+</node>
+<node id="Reliability">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624495</data>
+</node>
+<node id="new_host">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624504</data>
+</node>
+<node id="1981">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624508</data>
+</node>
+<node id="Data Communications and Networking Fourth Edition">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624517</data>
+</node>
+<node id="radio_waves">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624527</data>
+</node>
+<node id="multiple computers">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624537</data>
+</node>
+<node id="microwave">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624566</data>
+</node>
+<node id="spatially_shared_connection">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624576</data>
+</node>
+<node id="simultaneous_usage">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624580</data>
+</node>
+<node id="sending data">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624597</data>
+</node>
+<node id="altered_data">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624606</data>
+</node>
+<node id="unusable">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624609</data>
+</node>
+<node id="audio">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624618</data>
+</node>
+<node id="distributed_e-mail">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624634</data>
+</node>
+<node id="1972">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624637</data>
+</node>
+<node id="datacom_system">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624646</data>
+</node>
+<node id="information in early 20th century">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624655</data>
+</node>
+<node id="minutes or hours">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624658</data>
+</node>
+<node id="Delay">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624668</data>
+</node>
+<node id="ASCII">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624677</data>
+</node>
+<node id="Security">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624699</data>
+</node>
+<node id="late_data">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624708</data>
+</node>
+<node id="useless">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624711</data>
+</node>
+<node id="information presented in agreed form">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624720</data>
+</node>
+<node id="1969">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624736</data>
+</node>
+<node id="Throughput">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624757</data>
+</node>
+<node id="coaxial_cable">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624773</data>
+</node>
+<node id="way people work and communicate">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624783</data>
+</node>
+<node id="non-US_computer">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624792</data>
+</node>
+<node id="numbers">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624808</data>
+</node>
+<node id="CPE517">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624817</data>
+</node>
+<node id="Prof. A. I. Oluwaranti">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624820</data>
+</node>
+<node id="data_communications_system">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624829</data>
+</node>
+<node id="niranoluwaranti@oauife.edu.ng">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624838</data>
+</node>
+<node id="device">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T11:20:56.624853</data>
+</node>
+<edge source="Prometheus" target="scraping" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952785</data>
+</edge>
+<edge source="Prometheus" target="alerting" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954563</data>
+</edge>
+<edge source="artifacts" target="CI pipelines" id="standardized_in">
+  <data key="d2">standardized_in</data>
+  <data key="d3">standardized_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952813</data>
+</edge>
+<edge source="CI pipelines" target="GitHub Actions" id="built_in">
+  <data key="d2">built_in</data>
+  <data key="d3">built_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954152</data>
+</edge>
+<edge source="CI pipelines" target="Azure DevOps" id="built_in">
+  <data key="d2">built_in</data>
+  <data key="d3">built_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954432</data>
+</edge>
+<edge source="load balancers" target="networking" id="used_in">
+  <data key="d2">used_in</data>
+  <data key="d3">used_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952827</data>
+</edge>
+<edge source="networking" target="Terraform" id="provisioned_with">
+  <data key="d2">provisioned_with</data>
+  <data key="d3">provisioned_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954576</data>
+</edge>
+<edge source="networking" target="key trends" id="have_key_trends">
+  <data key="d2">have_key_trends</data>
+  <data key="d3">have_key_trends</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622333</data>
+</edge>
+<edge source="networking" target="network" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.89</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="Cloud Operations Engineer" target="Apr 2024" id="worked_to">
+  <data key="d2">worked_to</data>
+  <data key="d3">worked_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952841</data>
+</edge>
+<edge source="Cloud Operations Engineer" target="Feb 2022" id="worked_from">
+  <data key="d2">worked_from</data>
+  <data key="d3">worked_from</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953079</data>
+</edge>
+<edge source="Cloud Operations Engineer" target="repeat alerts" id="reduced">
+  <data key="d2">reduced</data>
+  <data key="d3">reduced</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953257</data>
+</edge>
+<edge source="Cloud Operations Engineer" target="mean time to recovery" id="improved">
+  <data key="d2">improved</data>
+  <data key="d3">improved</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954425</data>
+</edge>
+<edge source="incident reviews" target="Cloud Operations Engineer" id="led_by">
+  <data key="d2">led_by</data>
+  <data key="d3">led_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952851</data>
+</edge>
+<edge source="infrastructure changes" target="CI pipelines" id="used">
+  <data key="d2">used</data>
+  <data key="d3">used</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952860</data>
+</edge>
+<edge source="Azure DevOps" target="pipelines" id="supports">
+  <data key="d2">supports</data>
+  <data key="d3">supports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952875</data>
+</edge>
+<edge source="pipelines" target="pipeline jobs" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.87</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="architecture reviews" target="processes" id="participated_in">
+  <data key="d2">participated_in</data>
+  <data key="d3">participated_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952890</data>
+</edge>
+<edge source="Terraform modules" target="Infrastructure Software Engineer" id="built_by">
+  <data key="d2">built_by</data>
+  <data key="d3">built_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952904</data>
+</edge>
+<edge source="Terraform modules" target="Infrastructure Software Engineer" id="maintained_by">
+  <data key="d2">maintained_by</data>
+  <data key="d3">maintained_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954681</data>
+</edge>
+<edge source="Terraform modules" target="IAM roles for service accounts" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953298</data>
+</edge>
+<edge source="Terraform modules" target="logging sinks" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953404</data>
+</edge>
+<edge source="Terraform modules" target="VPC" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954179</data>
+</edge>
+<edge source="Terraform modules" target="EKS" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954582</data>
+</edge>
+<edge source="Infrastructure Software Engineer" target="May_2024" id="started_working">
+  <data key="d2">started_working</data>
+  <data key="d3">started_working</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953158</data>
+</edge>
+<edge source="Infrastructure Software Engineer" target="Dallas_TX" id="works_remotely_from">
+  <data key="d2">works_remotely_from</data>
+  <data key="d3">works_remotely_from</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953370</data>
+</edge>
+<edge source="Infrastructure Software Engineer" target="Helm_values_and_deployment_templates" id="authored">
+  <data key="d2">authored</data>
+  <data key="d3">authored</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953580</data>
+</edge>
+<edge source="Infrastructure Software Engineer" target="Discover Financial Services" id="works_at">
+  <data key="d2">works_at</data>
+  <data key="d3">works_at</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954221</data>
+</edge>
+<edge source="Jenkins" target="CI/CD" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952918</data>
+</edge>
+<edge source="retention policies" target="private registries" id="applied_to">
+  <data key="d2">applied_to</data>
+  <data key="d3">applied_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952932</data>
+</edge>
+<edge source="private registries" target="images" id="published_to">
+  <data key="d2">published_to</data>
+  <data key="d3">published_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953608</data>
+</edge>
+<edge source="SBOM" target="security awareness" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952949</data>
+</edge>
+<edge source="Kubernetes native services" target="EKS" id="developed_on">
+  <data key="d2">developed_on</data>
+  <data key="d3">developed_on</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952962</data>
+</edge>
+<edge source="utilities" target="Python" id="contributed_in">
+  <data key="d2">contributed_in</data>
+  <data key="d3">contributed_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952973</data>
+</edge>
+<edge source="utilities" target="release orchestration" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953465</data>
+</edge>
+<edge source="utilities" target="cluster health audits" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953522</data>
+</edge>
+<edge source="utilities" target="Go" id="contributed_in">
+  <data key="d2">contributed_in</data>
+  <data key="d3">contributed_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954473</data>
+</edge>
+<edge source="Python" target="proficient" id="has_proficiency_level">
+  <data key="d2">has_proficiency_level</data>
+  <data key="d3">has_proficiency_level</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953280</data>
+</edge>
+<edge source="Python" target="tooling" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953589</data>
+</edge>
+<edge source="OpenTelemetry" target="instrumentation" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952987</data>
+</edge>
+<edge source="observability stack" target="Prometheus" id="integrated_with">
+  <data key="d2">integrated_with</data>
+  <data key="d3">integrated_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.952996</data>
+</edge>
+<edge source="observability stack" target="Grafana" id="integrated_with">
+  <data key="d2">integrated_with</data>
+  <data key="d3">integrated_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953873</data>
+</edge>
+<edge source="image scans" target="workloads" id="automated_for">
+  <data key="d2">automated_for</data>
+  <data key="d3">automated_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953009</data>
+</edge>
+<edge source="image scans" target="image scanning" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.93</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="workloads" target="Cloud Operations Engineer" id="containerized_by">
+  <data key="d2">containerized_by</data>
+  <data key="d3">containerized_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954569</data>
+</edge>
+<edge source="Splunk" target="product teams" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953023</data>
+</edge>
+<edge source="Splunk" target="on call responders" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954194</data>
+</edge>
+<edge source="AWS Certified Solutions Architect – Associate" target="certification" id="is_a">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953036</data>
+</edge>
+<edge source="OpenStack" target="platform awareness" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953050</data>
+</edge>
+<edge source="OpenStack" target="familiarity" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953321</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Jenkins" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953061</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Python" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953067</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Kubernetes" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953126</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Observability" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953456</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Azure DevOps" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953470</data>
+</edge>
+<edge source="Paul Olatomiwa" target="903-306-1708" id="has_phone">
+  <data key="d2">has_phone</data>
+  <data key="d3">has_phone</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953571</data>
+</edge>
+<edge source="Paul Olatomiwa" target="GitHub Actions" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953921</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Helm" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953973</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Infrastructure as Code" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954119</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Bash" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954128</data>
+</edge>
+<edge source="Paul Olatomiwa" target="olatomiwapaul42@gmail.com" id="has_email">
+  <data key="d2">has_email</data>
+  <data key="d3">has_email</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954230</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Dallas_TX" id="located_in">
+  <data key="d2">located_in</data>
+  <data key="d3">located_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954270</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Infrastructure Software Engineer" id="has_job_title">
+  <data key="d2">has_job_title</data>
+  <data key="d3">has_job_title</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954543</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Terraform" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954610</data>
+</edge>
+<edge source="Paul Olatomiwa" target="GitOps" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954619</data>
+</edge>
+<edge source="developer tooling" target="time to first deploy" id="reduced">
+  <data key="d2">reduced</data>
+  <data key="d3">reduced</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953092</data>
+</edge>
+<edge source="developer tooling" target="local to cluster workflows" id="created_for">
+  <data key="d2">created_for</data>
+  <data key="d3">created_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954628</data>
+</edge>
+<edge source="RFC processes" target="processes" id="participated_in">
+  <data key="d2">participated_in</data>
+  <data key="d3">participated_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953101</data>
+</edge>
+<edge source="gateway policies" target="service mesh patterns" id="standardized_with">
+  <data key="d2">standardized_with</data>
+  <data key="d3">standardized_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953117</data>
+</edge>
+<edge source="service mesh patterns" target="mTLS" id="piloted_with">
+  <data key="d2">piloted_with</data>
+  <data key="d3">piloted_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953208</data>
+</edge>
+<edge source="service mesh patterns" target="traffic splitting" id="piloted_with">
+  <data key="d2">piloted_with</data>
+  <data key="d3">piloted_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953483</data>
+</edge>
+<edge source="API gateways" target="networking" id="used_in">
+  <data key="d2">used_in</data>
+  <data key="d3">used_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953135</data>
+</edge>
+<edge source="Grafana" target="on call responders" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953149</data>
+</edge>
+<edge source="Grafana" target="product teams" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954098</data>
+</edge>
+<edge source="Grafana" target="dashboards" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954188</data>
+</edge>
+<edge source="SLIs" target="services" id="defined_for">
+  <data key="d2">defined_for</data>
+  <data key="d3">defined_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953170</data>
+</edge>
+<edge source="APIs" target="gateways" id="exposed_behind">
+  <data key="d2">exposed_behind</data>
+  <data key="d3">exposed_behind</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953186</data>
+</edge>
+<edge source="APIs" target="load balancers" id="exposed_behind">
+  <data key="d2">exposed_behind</data>
+  <data key="d3">exposed_behind</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953477</data>
+</edge>
+<edge source="corrective actions" target="IaC" id="tracked_into">
+  <data key="d2">tracked_into</data>
+  <data key="d3">tracked_into</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953199</data>
+</edge>
+<edge source="corrective actions" target="automation" id="tracked_into">
+  <data key="d2">tracked_into</data>
+  <data key="d3">tracked_into</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953445</data>
+</edge>
+<edge source="OpenTelemetry traces" target="critical services" id="added_to">
+  <data key="d2">added_to</data>
+  <data key="d3">added_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953219</data>
+</edge>
+<edge source="RBAC" target="least privilege" id="follows">
+  <data key="d2">follows</data>
+  <data key="d3">follows</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953231</data>
+</edge>
+<edge source="least privilege" target="IAM least privilege" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.86</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="NoSQL" target="basics" id="has">
+  <data key="d2">has</data>
+  <data key="d3">has</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953246</data>
+</edge>
+<edge source="service identities" target="patterns" id="documented_in">
+  <data key="d2">documented_in</data>
+  <data key="d3">documented_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953269</data>
+</edge>
+<edge source="SQL" target="basics" id="has">
+  <data key="d2">has</data>
+  <data key="d3">has</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953289</data>
+</edge>
+<edge source="state management best practices" target="Terraform" id="enforced_for">
+  <data key="d2">enforced_for</data>
+  <data key="d3">enforced_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953312</data>
+</edge>
+<edge source="Terraform" target="Infrastructure as Code" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954294</data>
+</edge>
+<edge source="Terraform" target="provisioning" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954598</data>
+</edge>
+<edge source="Terraform" target="provisioning" id="owned_by">
+  <data key="d2">owned_by</data>
+  <data key="d3">owned_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954659</data>
+</edge>
+<edge source="service mesh" target="traffic splitting" id="supports">
+  <data key="d2">supports</data>
+  <data key="d3">supports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953335</data>
+</edge>
+<edge source="service mesh" target="timeouts" id="supports">
+  <data key="d2">supports</data>
+  <data key="d3">supports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953432</data>
+</edge>
+<edge source="service mesh" target="retries" id="supports">
+  <data key="d2">supports</data>
+  <data key="d3">supports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954071</data>
+</edge>
+<edge source="service mesh" target="mTLS" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954209</data>
+</edge>
+<edge source="service mesh" target="rate limits" id="supports">
+  <data key="d2">supports</data>
+  <data key="d3">supports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954289</data>
+</edge>
+<edge source="image scanning" target="security" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953349</data>
+</edge>
+<edge source="security" target="Security" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="Linux systems operations" target="operations" id="supported_by">
+  <data key="d2">supported_by</data>
+  <data key="d3">supported_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953361</data>
+</edge>
+<edge source="provisioning" target="networking components" id="manages">
+  <data key="d2">manages</data>
+  <data key="d3">manages</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953383</data>
+</edge>
+<edge source="provisioning" target="compute components" id="manages">
+  <data key="d2">manages</data>
+  <data key="d3">manages</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954384</data>
+</edge>
+<edge source="provisioning" target="data platform components" id="manages">
+  <data key="d2">manages</data>
+  <data key="d3">manages</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954675</data>
+</edge>
+<edge source="ingress" target="networking" id="used_in">
+  <data key="d2">used_in</data>
+  <data key="d3">used_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953391</data>
+</edge>
+<edge source="Bank of America" target="Cloud Operations Engineer" id="employed">
+  <data key="d2">employed</data>
+  <data key="d3">employed</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953412</data>
+</edge>
+<edge source="IAM least privilege" target="security" id="partnered_with">
+  <data key="d2">partnered_with</data>
+  <data key="d3">partnered_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953422</data>
+</edge>
+<edge source="application teams" target="APIs" id="partnered_with">
+  <data key="d2">partnered_with</data>
+  <data key="d3">partnered_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953493</data>
+</edge>
+<edge source="AWS Certified Security – Specialty" target="certification" id="is_a">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953502</data>
+</edge>
+<edge source="approvals" target="CI pipelines" id="standardized_in">
+  <data key="d2">standardized_in</data>
+  <data key="d3">standardized_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953512</data>
+</edge>
+<edge source="B.S. in Economics" target="3.37" id="has_gpa">
+  <data key="d2">has_gpa</data>
+  <data key="d3">has_gpa</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953535</data>
+</edge>
+<edge source="B.S. in Economics" target="Federal University of Technology Akure" id="awarded_by">
+  <data key="d2">awarded_by</data>
+  <data key="d3">awarded_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954511</data>
+</edge>
+<edge source="KMS" target="secret management" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953549</data>
+</edge>
+<edge source="secret management" target="secrets management" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.9</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="maintenance windows" target="validation steps" id="coordinated_for">
+  <data key="d2">coordinated_for</data>
+  <data key="d3">coordinated_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953562</data>
+</edge>
+<edge source="blameless retrospectives" target="Cloud Operations Engineer" id="ran_by">
+  <data key="d2">ran_by</data>
+  <data key="d3">ran_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953597</data>
+</edge>
+<edge source="GitOps style workflows" target="Infrastructure Software Engineer" id="implemented_by">
+  <data key="d2">implemented_by</data>
+  <data key="d3">implemented_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953616</data>
+</edge>
+<edge source="M.S. in Management Information Systems" target="Lamar University" id="obtained_from">
+  <data key="d2">obtained_from</data>
+  <data key="d3">obtained_from</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953866</data>
+</edge>
+<edge source="M.S. in Management Information Systems" target="Lamar University" id="awarded_by">
+  <data key="d2">awarded_by</data>
+  <data key="d3">awarded_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954264</data>
+</edge>
+<edge source="M.S. in Management Information Systems" target="4.0" id="has_gpa">
+  <data key="d2">has_gpa</data>
+  <data key="d3">has_gpa</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953911</data>
+</edge>
+<edge source="change management quality" target="processes" id="improved_by">
+  <data key="d2">improved_by</data>
+  <data key="d3">improved_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953882</data>
+</edge>
+<edge source="CD pipelines" target="Azure DevOps" id="built_in">
+  <data key="d2">built_in</data>
+  <data key="d3">built_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953891</data>
+</edge>
+<edge source="CD pipelines" target="GitHub Actions" id="built_in">
+  <data key="d2">built_in</data>
+  <data key="d3">built_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954041</data>
+</edge>
+<edge source="alert rules" target="on call" id="wired_to">
+  <data key="d2">wired_to</data>
+  <data key="d3">wired_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953902</data>
+</edge>
+<edge source="GitHub Actions" target="CI/CD" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954448</data>
+</edge>
+<edge source="Discover Financial Services" target="Infrastructure Software Engineer" id="employs">
+  <data key="d2">employs</data>
+  <data key="d3">employs</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953932</data>
+</edge>
+<edge source="backup" target="restore runbooks" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953945</data>
+</edge>
+<edge source="backup" target="backups" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.93</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="registries" target="retention policies" id="has_retention_policy">
+  <data key="d2">has_retention_policy</data>
+  <data key="d3">has_retention_policy</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953955</data>
+</edge>
+<edge source="SLOs" target="services" id="defined_for">
+  <data key="d2">defined_for</data>
+  <data key="d3">defined_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953964</data>
+</edge>
+<edge source="centralized logging" target="metrics" id="integrated_with">
+  <data key="d2">integrated_with</data>
+  <data key="d3">integrated_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953986</data>
+</edge>
+<edge source="ingress policies" target="service mesh patterns" id="standardized_with">
+  <data key="d2">standardized_with</data>
+  <data key="d3">standardized_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.953995</data>
+</edge>
+<edge source="data platform components" target="Terraform" id="provisioned_with">
+  <data key="d2">provisioned_with</data>
+  <data key="d3">provisioned_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954005</data>
+</edge>
+<edge source="reliability playbooks" target="processes" id="improved_by">
+  <data key="d2">improved_by</data>
+  <data key="d3">improved_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954015</data>
+</edge>
+<edge source="Node" target="tooling_UIs" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954026</data>
+</edge>
+<edge source="Node" target="node" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="Node" target="nodes" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.86</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="Ceph" target="familiarity" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954035</data>
+</edge>
+<edge source="Ceph" target="platform awareness" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954215</data>
+</edge>
+<edge source="Kubernetes secrets" target="RBAC boundaries" id="secured_with">
+  <data key="d2">secured_with</data>
+  <data key="d3">secured_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954054</data>
+</edge>
+<edge source="backend services" target="CI pipelines" id="used">
+  <data key="d2">used</data>
+  <data key="d3">used</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954063</data>
+</edge>
+<edge source="access control" target="patterns" id="documented_in">
+  <data key="d2">documented_in</data>
+  <data key="d3">documented_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954080</data>
+</edge>
+<edge source="backups" target="stateful services" id="supported_by">
+  <data key="d2">supported_by</data>
+  <data key="d3">supported_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954092</data>
+</edge>
+<edge source="credentials" target="pipeline jobs" id="rotated_by">
+  <data key="d2">rotated_by</data>
+  <data key="d3">rotated_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954110</data>
+</edge>
+<edge source="Bash" target="tooling" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954416</data>
+</edge>
+<edge source="Google Cloud Associate Cloud Engineer" target="certification" id="is_a">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954137</data>
+</edge>
+<edge source="templates" target="CI pipelines" id="standardized_in">
+  <data key="d2">standardized_in</data>
+  <data key="d3">standardized_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954146</data>
+</edge>
+<edge source="observability baselines" target="patterns" id="documented_in">
+  <data key="d2">documented_in</data>
+  <data key="d3">documented_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954161</data>
+</edge>
+<edge source="storage configuration" target="operations" id="supported_by">
+  <data key="d2">supported_by</data>
+  <data key="d3">supported_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954170</data>
+</edge>
+<edge source="Microsoft Certified: Azure Fundamentals" target="certification" id="is_a">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954203</data>
+</edge>
+<edge source="Java" target="working_knowledge" id="has_proficiency_level">
+  <data key="d2">has_proficiency_level</data>
+  <data key="d3">has_proficiency_level</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954245</data>
+</edge>
+<edge source="automated image builds" target="workloads" id="implemented_for">
+  <data key="d2">implemented_for</data>
+  <data key="d3">implemented_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954254</data>
+</edge>
+<edge source="block storage" target="patterns" id="follows">
+  <data key="d2">follows</data>
+  <data key="d3">follows</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954280</data>
+</edge>
+<edge source="rate limits" target="resilience" id="implemented_to_improve">
+  <data key="d2">implemented_to_improve</data>
+  <data key="d3">implemented_to_improve</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954365</data>
+</edge>
+<edge source="edge devices" target="hybrid" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954312</data>
+</edge>
+<edge source="secure secrets" target="patterns" id="documented_in">
+  <data key="d2">documented_in</data>
+  <data key="d3">documented_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954322</data>
+</edge>
+<edge source="Java service deployment templates" target="Java service" id="maintained_for">
+  <data key="d2">maintained_for</data>
+  <data key="d3">maintained_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954334</data>
+</edge>
+<edge source="Go" target="working_knowledge" id="has_proficiency_level">
+  <data key="d2">has_proficiency_level</data>
+  <data key="d3">has_proficiency_level</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954344</data>
+</edge>
+<edge source="secrets management" target="Key Vault" id="hardened_using">
+  <data key="d2">hardened_using</data>
+  <data key="d3">hardened_using</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954356</data>
+</edge>
+<edge source="secrets management" target="KMS" id="hardened_using">
+  <data key="d2">hardened_using</data>
+  <data key="d3">hardened_using</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954604</data>
+</edge>
+<edge source="secrets management" target="Secrets Manager" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.85</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="Key Vault" target="secret management" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954390</data>
+</edge>
+<edge source="AWS Certified Cloud Practitioner" target="certification" id="is_a">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954374</data>
+</edge>
+<edge source="React" target="tooling_UIs" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954400</data>
+</edge>
+<edge source="DBaaS" target="platform awareness" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954409</data>
+</edge>
+<edge source="DBaaS" target="familiarity" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954536</data>
+</edge>
+<edge source="policy exceptions" target="security" id="partnered_with">
+  <data key="d2">partnered_with</data>
+  <data key="d3">partnered_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954441</data>
+</edge>
+<edge source="incident response" target="processes" id="participated_in">
+  <data key="d2">participated_in</data>
+  <data key="d3">participated_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954458</data>
+</edge>
+<edge source="secret rotation" target="security" id="partnered_with">
+  <data key="d2">partnered_with</data>
+  <data key="d3">partnered_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954467</data>
+</edge>
+<edge source="Linux" target="administration" id="requires">
+  <data key="d2">requires</data>
+  <data key="d3">requires</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954486</data>
+</edge>
+<edge source="object storage" target="patterns" id="follows">
+  <data key="d2">follows</data>
+  <data key="d3">follows</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954495</data>
+</edge>
+<edge source="review workflows" target="Terraform" id="enforced_for">
+  <data key="d2">enforced_for</data>
+  <data key="d3">enforced_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954521</data>
+</edge>
+<edge source="Secrets Manager" target="secret management" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954530</data>
+</edge>
+<edge source="Open NOS" target="platform awareness" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954553</data>
+</edge>
+<edge source="Open NOS" target="familiarity" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954643</data>
+</edge>
+<edge source="health probes" target="resilience" id="implemented_to_improve">
+  <data key="d2">implemented_to_improve</data>
+  <data key="d3">implemented_to_improve</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954592</data>
+</edge>
+<edge source="service discovery" target="networking" id="used_in">
+  <data key="d2">used_in</data>
+  <data key="d3">used_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954637</data>
+</edge>
+<edge source="compute" target="Terraform" id="provisioned_with">
+  <data key="d2">provisioned_with</data>
+  <data key="d3">provisioned_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954652</data>
+</edge>
+<edge source="DBaaS connectivity" target="patterns" id="documented_in">
+  <data key="d2">documented_in</data>
+  <data key="d3">documented_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:55:02.954668</data>
+</edge>
+<edge source="Receiver" target="television" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622189</data>
+</edge>
+<edge source="Receiver" target="computer" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622276</data>
+</edge>
+<edge source="Receiver" target="telephone handset" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622371</data>
+</edge>
+<edge source="Receiver" target="message" id="receives">
+  <data key="d2">receives</data>
+  <data key="d3">receives</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623119</data>
+</edge>
+<edge source="Receiver" target="Datacom System" id="is_component_of">
+  <data key="d2">is_component_of</data>
+  <data key="d3">is_component_of</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623829</data>
+</edge>
+<edge source="Receiver" target="workstation" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624767</data>
+</edge>
+<edge source="This Course" target="Cloud Computing" id="is_foundation_for">
+  <data key="d2">is_foundation_for</data>
+  <data key="d3">is_foundation_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622225</data>
+</edge>
+<edge source="This Course" target="Mobile Communication" id="is_foundation_for">
+  <data key="d2">is_foundation_for</data>
+  <data key="d3">is_foundation_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622595</data>
+</edge>
+<edge source="This Course" target="Cyber Security" id="is_foundation_for">
+  <data key="d2">is_foundation_for</data>
+  <data key="d3">is_foundation_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623820</data>
+</edge>
+<edge source="This Course" target="Wireless Networks" id="is_foundation_for">
+  <data key="d2">is_foundation_for</data>
+  <data key="d3">is_foundation_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623888</data>
+</edge>
+<edge source="This Course" target="Internet of Things" id="is_foundation_for">
+  <data key="d2">is_foundation_for</data>
+  <data key="d3">is_foundation_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623992</data>
+</edge>
+<edge source="This Course" target="Web Technologies" id="is_foundation_for">
+  <data key="d2">is_foundation_for</data>
+  <data key="d3">is_foundation_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624218</data>
+</edge>
+<edge source="TCP/IP" target="1983" id="switchover_complete">
+  <data key="d2">switchover_complete</data>
+  <data key="d3">switchover_complete</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622239</data>
+</edge>
+<edge source="TCP/IP" target="1980" id="experiment_began">
+  <data key="d2">experiment_began</data>
+  <data key="d3">experiment_began</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622407</data>
+</edge>
+<edge source="network_reliability" target="robustness" id="measured_in">
+  <data key="d2">measured_in</data>
+  <data key="d3">measured_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622252</data>
+</edge>
+<edge source="network_reliability" target="availability" id="measured_in">
+  <data key="d2">measured_in</data>
+  <data key="d3">measured_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623784</data>
+</edge>
+<edge source="delivery" target="correct_destination" id="requires">
+  <data key="d2">requires</data>
+  <data key="d3">requires</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622265</data>
+</edge>
+<edge source="delivery" target="intended_device_or_user" id="received_by">
+  <data key="d2">received_by</data>
+  <data key="d3">received_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623972</data>
+</edge>
+<edge source="communications" target="key trends" id="have_key_trends">
+  <data key="d2">have_key_trends</data>
+  <data key="d3">have_key_trends</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622288</data>
+</edge>
+<edge source="communication system" target="combination of hardware and software" id="made_up_of">
+  <data key="d2">made_up_of</data>
+  <data key="d3">made_up_of</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622301</data>
+</edge>
+<edge source="multipoint_connection" target="temporal_sharing" id="has_capacity_shared_by">
+  <data key="d2">has_capacity_shared_by</data>
+  <data key="d3">has_capacity_shared_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622314</data>
+</edge>
+<edge source="multipoint_connection" target="multidrop_connection" id="also_called">
+  <data key="d2">also_called</data>
+  <data key="d3">also_called</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622494</data>
+</edge>
+<edge source="multipoint_connection" target="single_link" id="shares">
+  <data key="d2">shares</data>
+  <data key="d3">shares</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622530</data>
+</edge>
+<edge source="multipoint_connection" target="spatial_sharing" id="has_capacity_shared_by">
+  <data key="d2">has_capacity_shared_by</data>
+  <data key="d3">has_capacity_shared_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623754</data>
+</edge>
+<edge source="jitter" target="variation_in_packet_arrival_time" id="refers_to">
+  <data key="d2">refers_to</data>
+  <data key="d3">refers_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622326</data>
+</edge>
+<edge source="jitter" target="uneven_delay_in_audio_or_video_packet_delivery" id="is">
+  <data key="d2">is</data>
+  <data key="d3">is</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624489</data>
+</edge>
+<edge source="data_communications" target="transmission medium" id="occur_via">
+  <data key="d2">occur_via</data>
+  <data key="d3">occur_via</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622349</data>
+</edge>
+<edge source="data_communications" target="exchange of data between two devices via transmission medium" id="are">
+  <data key="d2">are</data>
+  <data key="d3">are</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623764</data>
+</edge>
+<edge source="data_communications" target="data_communications_system" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.9</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="transmission medium" target="wired or wireless" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623698</data>
+</edge>
+<edge source="transmission medium" target="transmission_medium" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.89</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="data communications networks" target="various applications" id="have_applications">
+  <data key="d2">have_applications</data>
+  <data key="d3">have_applications</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622362</data>
+</edge>
+<edge source="data_loss" target="malicious_users" id="caused_by">
+  <data key="d2">caused_by</data>
+  <data key="d3">caused_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622397</data>
+</edge>
+<edge source="data_loss" target="errors" id="caused_by">
+  <data key="d2">caused_by</data>
+  <data key="d3">caused_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624394</data>
+</edge>
+<edge source="1980" target="1981" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.88</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="data" target="accurate" id="must_be">
+  <data key="d2">must_be</data>
+  <data key="d3">must_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622420</data>
+</edge>
+<edge source="data" target="timely" id="must_be_delivered">
+  <data key="d2">must_be_delivered</data>
+  <data key="d3">must_be_delivered</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622476</data>
+</edge>
+<edge source="data" target="information presented in agreed form" id="refers_to">
+  <data key="d2">refers_to</data>
+  <data key="d3">refers_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624723</data>
+</edge>
+<edge source="information in 19th century" target="days or weeks" id="took">
+  <data key="d2">took</data>
+  <data key="d3">took</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622433</data>
+</edge>
+<edge source="information in 19th century" target="information in early 20th century" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.85</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="networks" target="major components" id="have_major_components">
+  <data key="d2">have_major_components</data>
+  <data key="d3">have_major_components</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622445</data>
+</edge>
+<edge source="networks" target="types of networks" id="have_types">
+  <data key="d2">have_types</data>
+  <data key="d3">have_types</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623941</data>
+</edge>
+<edge source="link" target="optical fiber" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622456</data>
+</edge>
+<edge source="link" target="communications pathway" id="is">
+  <data key="d2">is</data>
+  <data key="d3">is</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622485</data>
+</edge>
+<edge source="link" target="cable" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623856</data>
+</edge>
+<edge source="link" target="air" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624384</data>
+</edge>
+<edge source="link" target="signal" id="transports">
+  <data key="d2">transports</data>
+  <data key="d3">transports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624751</data>
+</edge>
+<edge source="link" target="device" id="transfers_data_to">
+  <data key="d2">transfers_data_to</data>
+  <data key="d3">transfers_data_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624856</data>
+</edge>
+<edge source="telecommunication" target="communication at a distance" id="means">
+  <data key="d2">means</data>
+  <data key="d3">means</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622467</data>
+</edge>
+<edge source="Sender" target="video camera" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622507</data>
+</edge>
+<edge source="Sender" target="workstation" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622638</data>
+</edge>
+<edge source="Sender" target="computer" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623730</data>
+</edge>
+<edge source="Sender" target="telephone handset" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623837</data>
+</edge>
+<edge source="Sender" target="data message" id="sends">
+  <data key="d2">sends</data>
+  <data key="d3">sends</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624413</data>
+</edge>
+<edge source="Sender" target="Datacom System" id="is_component_of">
+  <data key="d2">is_component_of</data>
+  <data key="d3">is_component_of</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624444</data>
+</edge>
+<edge source="Message" target="text" id="has_form">
+  <data key="d2">has_form</data>
+  <data key="d3">has_form</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622521</data>
+</edge>
+<edge source="Message" target="pictures" id="has_form">
+  <data key="d2">has_form</data>
+  <data key="d3">has_form</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623127</data>
+</edge>
+<edge source="Message" target="Datacom System" id="is_component_of">
+  <data key="d2">is_component_of</data>
+  <data key="d3">is_component_of</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623930</data>
+</edge>
+<edge source="Message" target="video" id="has_form">
+  <data key="d2">has_form</data>
+  <data key="d3">has_form</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624467</data>
+</edge>
+<edge source="Message" target="audio" id="has_form">
+  <data key="d2">has_form</data>
+  <data key="d3">has_form</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624621</data>
+</edge>
+<edge source="Message" target="numbers" id="has_form">
+  <data key="d2">has_form</data>
+  <data key="d3">has_form</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624811</data>
+</edge>
+<edge source="Message" target="message" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="text" target="EBCDIC" id="encoded_in">
+  <data key="d2">encoded_in</data>
+  <data key="d3">encoded_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624238</data>
+</edge>
+<edge source="text" target="Unicode" id="encoded_in">
+  <data key="d2">encoded_in</data>
+  <data key="d3">encoded_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624360</data>
+</edge>
+<edge source="text" target="ASCII" id="encoded_in">
+  <data key="d2">encoded_in</data>
+  <data key="d3">encoded_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624693</data>
+</edge>
+<edge source="fiber-optic_cable" target="transmission_medium" id="is_a">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622542</data>
+</edge>
+<edge source="transmission_medium" target="physical_path" id="is">
+  <data key="d2">is</data>
+  <data key="d3">is</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622551</data>
+</edge>
+<edge source="transmission_medium" target="datacom_system" id="used_in">
+  <data key="d2">used_in</data>
+  <data key="d3">used_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624649</data>
+</edge>
+<edge source="data_corruption" target="malicious_users" id="caused_by">
+  <data key="d2">caused_by</data>
+  <data key="d3">caused_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622560</data>
+</edge>
+<edge source="data_corruption" target="errors" id="caused_by">
+  <data key="d2">caused_by</data>
+  <data key="d3">caused_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624627</data>
+</edge>
+<edge source="data flow" target="full-duplex" id="has_mode">
+  <data key="d2">has_mode</data>
+  <data key="d3">has_mode</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622574</data>
+</edge>
+<edge source="data flow" target="half-duplex" id="has_mode">
+  <data key="d2">has_mode</data>
+  <data key="d3">has_mode</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624104</data>
+</edge>
+<edge source="data flow" target="simplex" id="has_mode">
+  <data key="d2">has_mode</data>
+  <data key="d3">has_mode</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624366</data>
+</edge>
+<edge source="full-duplex" target="full_duplex" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.93</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="full-duplex" target="half-duplex" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.91</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="protocol" target="agreement" id="represents">
+  <data key="d2">represents</data>
+  <data key="d3">represents</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622585</data>
+</edge>
+<edge source="protocol" target="set_of_rules" id="is">
+  <data key="d2">is</data>
+  <data key="d3">is</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622616</data>
+</edge>
+<edge source="protocol" target="communicating_devices" id="used_between">
+  <data key="d2">used_between</data>
+  <data key="d3">used_between</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623981</data>
+</edge>
+<edge source="protocol" target="data_communications" id="governs">
+  <data key="d2">governs</data>
+  <data key="d3">governs</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624745</data>
+</edge>
+<edge source="network" target="devices" id="consists_of">
+  <data key="d2">consists_of</data>
+  <data key="d3">consists_of</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622607</data>
+</edge>
+<edge source="network" target="devices" id="contains">
+  <data key="d2">contains</data>
+  <data key="d3">contains</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623723</data>
+</edge>
+<edge source="network" target="Performance" id="has_criteria">
+  <data key="d2">has_criteria</data>
+  <data key="d3">has_criteria</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623110</data>
+</edge>
+<edge source="network" target="distributed processing" id="uses">
+  <data key="d2">uses</data>
+  <data key="d3">uses</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624350</data>
+</edge>
+<edge source="network" target="Reliability" id="has_criteria">
+  <data key="d2">has_criteria</data>
+  <data key="d3">has_criteria</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624498</data>
+</edge>
+<edge source="network" target="Security" id="has_criteria">
+  <data key="d2">has_criteria</data>
+  <data key="d3">has_criteria</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624702</data>
+</edge>
+<edge source="devices" target="links" id="connected_through">
+  <data key="d2">connected_through</data>
+  <data key="d3">connected_through</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623644</data>
+</edge>
+<edge source="devices" target="same link" id="must_be_connected_to">
+  <data key="d2">must_be_connected_to</data>
+  <data key="d3">must_be_connected_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623865</data>
+</edge>
+<edge source="devices" target="nodes" id="referred_to_as">
+  <data key="d2">referred_to_as</data>
+  <data key="d3">referred_to_as</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623963</data>
+</edge>
+<edge source="devices" target="device" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.91</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="timeshared_connection" target="taking_turns" id="requires">
+  <data key="d2">requires</data>
+  <data key="d3">requires</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.622628</data>
+</edge>
+<edge source="connections" target="point-to-point" id="has_type">
+  <data key="d2">has_type</data>
+  <data key="d3">has_type</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623095</data>
+</edge>
+<edge source="connections" target="multipoint" id="has_type">
+  <data key="d2">has_type</data>
+  <data key="d3">has_type</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623665</data>
+</edge>
+<edge source="Performance" target="Network Elements" id="depends_on">
+  <data key="d2">depends_on</data>
+  <data key="d3">depends_on</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624188</data>
+</edge>
+<edge source="Performance" target="Delay" id="measured_in">
+  <data key="d2">measured_in</data>
+  <data key="d3">measured_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624671</data>
+</edge>
+<edge source="Performance" target="Throughput" id="measured_in">
+  <data key="d2">measured_in</data>
+  <data key="d3">measured_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624760</data>
+</edge>
+<edge source="distributed processing" target="task" id="divides">
+  <data key="d2">divides</data>
+  <data key="d3">divides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623139</data>
+</edge>
+<edge source="task" target="multiple computers" id="divided_among">
+  <data key="d2">divided_among</data>
+  <data key="d3">divided_among</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624540</data>
+</edge>
+<edge source="communicating devices" target="communication system" id="must_be_part_of">
+  <data key="d2">must_be_part_of</data>
+  <data key="d3">must_be_part_of</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623149</data>
+</edge>
+<edge source="communicating devices" target="communicating_devices" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.87</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="point-to-point connection" target="wire or cable" id="uses">
+  <data key="d2">uses</data>
+  <data key="d3">uses</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623607</data>
+</edge>
+<edge source="point-to-point connection" target="dedicated link between two devices" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624228</data>
+</edge>
+<edge source="point-to-point connection" target="entire capacity of link for transmission between two devices" id="reserves">
+  <data key="d2">reserves</data>
+  <data key="d3">reserves</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624344</data>
+</edge>
+<edge source="full_duplex" target="simultaneous_both_directions" id="has_flow_direction">
+  <data key="d2">has_flow_direction</data>
+  <data key="d3">has_flow_direction</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623632</data>
+</edge>
+<edge source="full_duplex" target="half_duplex" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.88</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="simultaneous_both_directions" target="both_directions_not_simultaneously" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.88</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="network_security" target="data_loss" id="protects_against">
+  <data key="d2">protects_against</data>
+  <data key="d3">protects_against</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623654</data>
+</edge>
+<edge source="network_security" target="data_corruption" id="protects_against">
+  <data key="d2">protects_against</data>
+  <data key="d3">protects_against</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624729</data>
+</edge>
+<edge source="Data Communications and Networking" target="Behrouz A. Forouzan" id="authored_by">
+  <data key="d2">authored_by</data>
+  <data key="d3">authored_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623711</data>
+</edge>
+<edge source="satellite links" target="point-to-point connection" id="is_possible_option_for">
+  <data key="d2">is_possible_option_for</data>
+  <data key="d3">is_possible_option_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623743</data>
+</edge>
+<edge source="twisted-pair_wire" target="transmission_medium" id="is_a">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623774</data>
+</edge>
+<edge source="Digital Network" target="Andrew Tanenbaum" id="authored_by">
+  <data key="d2">authored_by</data>
+  <data key="d3">authored_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623798</data>
+</edge>
+<edge source="Internet" target="information systems" id="has_historical_overview">
+  <data key="d2">has_historical_overview</data>
+  <data key="d3">has_historical_overview</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623810</data>
+</edge>
+<edge source="Internet" target="communications" id="has_historical_overview">
+  <data key="d2">has_historical_overview</data>
+  <data key="d3">has_historical_overview</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624208</data>
+</edge>
+<edge source="Datacom System" target="datacom_system" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.86</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="Figure 2" target="data flow" id="illustrates">
+  <data key="d2">illustrates</data>
+  <data key="d3">illustrates</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623847</data>
+</edge>
+<edge source="Figure 2" target="Figure 1" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.91</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="Internet Core Protocol" target="Eric A. Hall" id="authored_by">
+  <data key="d2">authored_by</data>
+  <data key="d3">authored_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623878</data>
+</edge>
+<edge source="ARPANET" target="Defense_Communications_Agency" id="transitioned_to">
+  <data key="d2">transitioned_to</data>
+  <data key="d3">transitioned_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623900</data>
+</edge>
+<edge source="ARPANET" target="1969" id="first_nodes_operational">
+  <data key="d2">first_nodes_operational</data>
+  <data key="d3">first_nodes_operational</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624739</data>
+</edge>
+<edge source="node" target="receiving data" id="capable_of">
+  <data key="d2">capable_of</data>
+  <data key="d3">capable_of</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623912</data>
+</edge>
+<edge source="node" target="computer" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624334</data>
+</edge>
+<edge source="node" target="printer" id="can_be">
+  <data key="d2">can_be</data>
+  <data key="d3">can_be</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624376</data>
+</edge>
+<edge source="node" target="sending data" id="capable_of">
+  <data key="d2">capable_of</data>
+  <data key="d3">capable_of</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624600</data>
+</edge>
+<edge source="node" target="nodes" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.86</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="receiving data" target="sending data" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.87</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="network layers" target="role" id="have_role">
+  <data key="d2">have_role</data>
+  <data key="d3">have_role</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.623953</data>
+</edge>
+<edge source="simplex" target="one_direction_only" id="has_flow_direction">
+  <data key="d2">has_flow_direction</data>
+  <data key="d3">has_flow_direction</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624005</data>
+</edge>
+<edge source="half-duplex" target="half_duplex" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.92</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="telecommunications networks today" target="huge quantities of information in a fraction of a second" id="transmit">
+  <data key="d2">transmit</data>
+  <data key="d3">transmit</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624120</data>
+</edge>
+<edge source="Figure 1" target="Components of a data communication system" id="depicts">
+  <data key="d2">depicts</data>
+  <data key="d3">depicts</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624159</data>
+</edge>
+<edge source="ARPA" target="1966" id="conducted_packet_switching_experiment">
+  <data key="d2">conducted_packet_switching_experiment</data>
+  <data key="d3">conducted_packet_switching_experiment</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624178</data>
+</edge>
+<edge source="signal" target="information" id="carries">
+  <data key="d2">carries</data>
+  <data key="d3">carries</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624201</data>
+</edge>
+<edge source="network standards" target="role" id="have_role">
+  <data key="d2">have_role</data>
+  <data key="d3">have_role</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624266</data>
+</edge>
+<edge source="Industrial Revolution" target="new organizational forms" id="led_to">
+  <data key="d2">led_to</data>
+  <data key="d3">led_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624310</data>
+</edge>
+<edge source="Industrial Revolution" target="work" id="transformed">
+  <data key="d2">transformed</data>
+  <data key="d3">transformed</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624404</data>
+</edge>
+<edge source="Industrial Revolution" target="second industrial revolution" id="0">
+  <data key="d2">related_to</data>
+  <data key="d4">0.88</data>
+  <data key="d6">True</data>
+</edge>
+<edge source="use of computers and data communications networks" target="second industrial revolution" id="termed_as">
+  <data key="d2">termed_as</data>
+  <data key="d3">termed_as</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624426</data>
+</edge>
+<edge source="second industrial revolution" target="way people work and communicate" id="revolutionizing">
+  <data key="d2">revolutionizing</data>
+  <data key="d3">revolutionizing</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624786</data>
+</edge>
+<edge source="hardware" target="physical equipment" id="is">
+  <data key="d2">is</data>
+  <data key="d3">is</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624438</data>
+</edge>
+<edge source="software" target="programs" id="is">
+  <data key="d2">is</data>
+  <data key="d3">is</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624458</data>
+</edge>
+<edge source="half_duplex" target="both_directions_not_simultaneously" id="has_flow_direction">
+  <data key="d2">has_flow_direction</data>
+  <data key="d3">has_flow_direction</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624479</data>
+</edge>
+<edge source="new_host" target="1981" id="added_every_twenty_days">
+  <data key="d2">added_every_twenty_days</data>
+  <data key="d3">added_every_twenty_days</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624511</data>
+</edge>
+<edge source="Data Communications and Networking Fourth Edition" target="Behrouz A. Forouzan" id="written_by">
+  <data key="d2">written_by</data>
+  <data key="d3">written_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624521</data>
+</edge>
+<edge source="radio_waves" target="transmission_medium" id="is_a">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624531</data>
+</edge>
+<edge source="microwave" target="point-to-point connection" id="is_possible_option_for">
+  <data key="d2">is_possible_option_for</data>
+  <data key="d3">is_possible_option_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624570</data>
+</edge>
+<edge source="spatially_shared_connection" target="simultaneous_usage" id="allows">
+  <data key="d2">allows</data>
+  <data key="d3">allows</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624589</data>
+</edge>
+<edge source="altered_data" target="unusable" id="are">
+  <data key="d2">are</data>
+  <data key="d3">are</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624612</data>
+</edge>
+<edge source="distributed_e-mail" target="1972" id="invented_in">
+  <data key="d2">invented_in</data>
+  <data key="d3">invented_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624640</data>
+</edge>
+<edge source="information in early 20th century" target="minutes or hours" id="took">
+  <data key="d2">took</data>
+  <data key="d3">took</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624661</data>
+</edge>
+<edge source="late_data" target="useless" id="are">
+  <data key="d2">are</data>
+  <data key="d3">are</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624714</data>
+</edge>
+<edge source="coaxial_cable" target="transmission_medium" id="is_a">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624777</data>
+</edge>
+<edge source="non-US_computer" target="ARPANET" id="linked_to">
+  <data key="d2">linked_to</data>
+  <data key="d3">linked_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624801</data>
+</edge>
+<edge source="CPE517" target="Prof. A. I. Oluwaranti" id="taught_by">
+  <data key="d2">taught_by</data>
+  <data key="d3">taught_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624822</data>
+</edge>
+<edge source="CPE517" target="Data Communications and Networking Fourth Edition" id="slides_developed_from">
+  <data key="d2">slides_developed_from</data>
+  <data key="d3">slides_developed_from</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624847</data>
+</edge>
+<edge source="Prof. A. I. Oluwaranti" target="niranoluwaranti@oauife.edu.ng" id="email_address">
+  <data key="d2">email_address</data>
+  <data key="d3">email_address</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624841</data>
+</edge>
+<edge source="data_communications_system" target="delivery" id="depends_on">
+  <data key="d2">depends_on</data>
+  <data key="d3">depends_on</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T11:20:56.624832</data>
+</edge>
+</graph></graphml>

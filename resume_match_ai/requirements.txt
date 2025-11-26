@@ -1,0 +1,11 @@
+openai
+python-dotenv
+streamlit
+PyMuPDF
+scikit-learn
+sentence-transformers
+tqdm
+python-docx
+fpdf
+markdown2
+reportlab

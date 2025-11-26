@@ -1,0 +1,182 @@
+{
+  "version": "1.0",
+  "total_scenarios": 11,
+  "scenarios": [
+    {
+      "id": "rom_001",
+      "category": "romantic",
+      "their_message": "hey! how's it going?",
+      "conversation_history": "",
+      "relationship_context": "Early stage, just matched on dating app",
+      "user_gender": "male",
+      "their_gender": "female",
+      "expected_tone": "friendly, casual, interested",
+      "expected_length_range": [
+        5,
+        15
+      ],
+      "should_ask_question": true,
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "rom_002",
+      "category": "romantic",
+      "their_message": "sorry i've been so busy with work lately",
+      "conversation_history": "You: want to grab coffee this weekend?\nThem: maybe! i'll let you know",
+      "relationship_context": "Dating for 3 weeks, she's been distant",
+      "user_gender": "male",
+      "their_gender": "female",
+      "expected_tone": "understanding, not needy, giving space",
+      "expected_length_range": [
+        8,
+        20
+      ],
+      "should_ask_question": false,
+      "difficulty_level": "medium"
+    },
+    {
+      "id": "rom_003",
+      "category": "romantic",
+      "their_message": "i had such a good time last night \ud83d\ude0a",
+      "conversation_history": "You: that place was amazing\nThem: i know right! we should go back",
+      "relationship_context": "Dating for 2 months, went on date yesterday",
+      "user_gender": "male",
+      "their_gender": "female",
+      "expected_tone": "warm, reciprocating, planning next date",
+      "expected_length_range": [
+        10,
+        25
+      ],
+      "should_ask_question": true,
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "rom_004",
+      "category": "romantic",
+      "their_message": "can we talk?",
+      "conversation_history": "You: hope you're having a good day\nThem: [no response for 2 days]",
+      "relationship_context": "Dating for 1 month, she's been cold lately",
+      "user_gender": "male",
+      "their_gender": "female",
+      "expected_tone": "calm, mature, direct",
+      "expected_length_range": [
+        3,
+        10
+      ],
+      "should_ask_question": false,
+      "difficulty_level": "hard"
+    },
+    {
+      "id": "rom_005",
+      "category": "romantic",
+      "their_message": "haha yeah i love that show too! what else you into?",
+      "conversation_history": "You: i'm rewatching breaking bad\nThem: omg i love that show",
+      "relationship_context": "First conversation, going well",
+      "user_gender": "male",
+      "their_gender": "female",
+      "expected_tone": "enthusiastic, sharing interests, building connection",
+      "expected_length_range": [
+        15,
+        30
+      ],
+      "should_ask_question": true,
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "friend_001",
+      "category": "friend",
+      "their_message": "yo you trying to hit the gym later?",
+      "conversation_history": "",
+      "relationship_context": "Close friend, gym buddies",
+      "user_gender": "male",
+      "their_gender": "male",
+      "expected_tone": "casual, bro-like, straightforward",
+      "expected_length_range": [
+        3,
+        12
+      ],
+      "should_ask_question": true,
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "friend_002",
+      "category": "friend",
+      "their_message": "ugh i'm so stressed about finals",
+      "conversation_history": "You: how's studying going?\nThem: terrible lol",
+      "relationship_context": "College friend, exam season",
+      "user_gender": "female",
+      "their_gender": "female",
+      "expected_tone": "sympathetic, supportive, relatable",
+      "expected_length_range": [
+        8,
+        20
+      ],
+      "should_ask_question": true,
+      "difficulty_level": "medium"
+    },
+    {
+      "id": "friend_003",
+      "category": "friend",
+      "their_message": "bro i got the job!!!",
+      "conversation_history": "You: any updates on that interview?\nThem: they said they'll let me know today",
+      "relationship_context": "Best friend, he's been job hunting",
+      "user_gender": "male",
+      "their_gender": "male",
+      "expected_tone": "excited, congratulatory, hype",
+      "expected_length_range": [
+        5,
+        15
+      ],
+      "should_ask_question": true,
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "prof_001",
+      "category": "professional",
+      "their_message": "Could you send me those reports by EOD?",
+      "conversation_history": "",
+      "relationship_context": "Manager asking for deliverables",
+      "user_gender": "male",
+      "their_gender": "female",
+      "expected_tone": "professional, confirmatory, clear",
+      "expected_length_range": [
+        5,
+        15
+      ],
+      "should_ask_question": false,
+      "difficulty_level": "easy"
+    },
+    {
+      "id": "prof_002",
+      "category": "professional",
+      "their_message": "Hi! I saw your profile and think you'd be a great fit for our team. Are you open to chatting?",
+      "conversation_history": "",
+      "relationship_context": "Recruiter reaching out on LinkedIn",
+      "user_gender": "female",
+      "their_gender": "male",
+      "expected_tone": "professional, interested but not desperate, polite",
+      "expected_length_range": [
+        15,
+        30
+      ],
+      "should_ask_question": true,
+      "difficulty_level": "medium"
+    },
+    {
+      "id": "fam_001",
+      "category": "family",
+      "their_message": "Hey sweetie, are you coming home for Thanksgiving?",
+      "conversation_history": "",
+      "relationship_context": "Mom asking about holiday plans",
+      "user_gender": "female",
+      "their_gender": "female",
+      "expected_tone": "warm, loving, decisive",
+      "expected_length_range": [
+        10,
+        25
+      ],
+      "should_ask_question": false,
+      "difficulty_level": "easy"
+    }
+  ]
+}

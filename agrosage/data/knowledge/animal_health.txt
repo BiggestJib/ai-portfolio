@@ -1,0 +1,86 @@
+
+**Step 3.2: Create Animal Health Knowledge Base**
+
+Create `data/knowledge/animal_health.txt`:
+```
+Condition: Foot and Mouth Disease (FMD)
+Animal: Cattle, Goats, Sheep, Pigs
+Cause: Viral infection (Aphthovirus)
+Symptoms: Fever, blisters in mouth and on feet, excessive salivation, lameness, reduced milk production, reluctance to move or eat
+Treatment: No specific cure - isolate animal immediately, provide soft feed, clean water, antiseptic wound wash for blisters, antibiotics to prevent secondary infections
+Prevention: Vaccination every 6 months, quarantine new animals for 21 days, disinfect equipment, restrict farm visitors
+Severity: High
+Contagious: Yes - highly contagious
+Call_Vet: Immediately - this is a reportable disease
+
+Condition: Mastitis
+Animal: Dairy Cattle, Goats
+Cause: Bacterial infection of udder (often Staphylococcus or Streptococcus)
+Symptoms: Swollen, hot, painful udder, abnormal milk (clots, blood, watery), reduced milk yield, fever
+Treatment: Intramammary antibiotics (after vet diagnosis), frequent milking, hot compress on udder, anti-inflammatory drugs
+Prevention: Proper milking hygiene, teat dipping after milking, dry cow therapy, maintain clean bedding
+Severity: Medium to High
+Contagious: Can spread through milking equipment
+Call_Vet: Within 24 hours
+
+Condition: Newcastle Disease
+Animal: Poultry (Chickens, Ducks)
+Cause: Viral infection (Avulavirus)
+Symptoms: Respiratory distress, greenish diarrhea, twisted neck, paralysis, sudden death, dropped egg production
+Treatment: No cure - isolate affected birds, provide supportive care, disinfect premises, cull severely affected birds
+Prevention: Vaccination at day-old, 3 weeks, and then every 3 months, biosecurity measures, restrict visitor access
+Severity: Very High
+Contagious: Extremely contagious
+Call_Vet: Immediately - reportable disease
+
+Condition: Internal Parasites (Worms)
+Animal: All Livestock
+Cause: Gastrointestinal parasites (roundworms, tapeworms, flukes)
+Symptoms: Weight loss despite good appetite, rough coat, diarrhea, anemia (pale gums), pot-bellied appearance, reduced growth
+Treatment: Deworming with Albendazole, Ivermectin, or Levamisole (rotate drugs to prevent resistance), repeat after 2-3 weeks
+Prevention: Regular deworming schedule (every 3-4 months), pasture rotation, avoid overgrazing, keep feeding areas clean
+Severity: Medium
+Contagious: Through contaminated pasture/feed
+Call_Vet: If symptoms persist after deworming
+
+Condition: Bloat
+Animal: Cattle, Goats, Sheep
+Cause: Gas accumulation in rumen from fermenting feed (especially lush pasture or legumes)
+Symptoms: Severe abdominal distention (left side), difficulty breathing, restlessness, standing with arched back, death within hours if untreated
+Treatment: Emergency - walk animal to stimulate gas release, drench with vegetable oil (500ml for cattle), stomach tube to release gas, trocar and cannula in severe cases
+Prevention: Introduce animals to lush pasture gradually, provide dry hay before pasture access, use anti-bloat additives, avoid grazing wet legumes
+Severity: Very High - Emergency
+Contagious: No
+Call_Vet: Immediately - life-threatening
+
+Condition: Pink Eye (Infectious Bovine Keratoconjunctivitis)
+Animal: Cattle
+Cause: Bacterial infection (Moraxella bovis), transmitted by flies
+Symptoms: Watery eyes, sensitivity to light, white spot on cornea, swollen eyelids, temporary or permanent blindness
+Treatment: Antibiotic eye ointment, isolate affected animals, fly control, shade provision
+Prevention: Fly control, reduce dust, vaccinate in endemic areas, separate affected animals
+Severity: Medium
+Contagious: Yes - through fly transmission
+Call_Vet: Within 48 hours
+
+Condition: Coccidiosis
+Animal: Poultry, Goats, Cattle (young animals)
+Cause: Protozoan parasites (Eimeria species)
+Symptoms: Bloody diarrhea, weakness, dehydration, ruffled feathers, huddling together, reduced growth
+Treatment: Anticoccidial drugs (Amprolium, Sulfadimidine), electrolyte solutions, keep animals dry and warm
+Prevention: Good sanitation, avoid overcrowding, coccidiostat in feed, gradual exposure to build immunity
+Severity: Medium to High (can be fatal in young animals)
+Contagious: Through contaminated environment
+Call_Vet: If severe symptoms or no improvement in 48 hours
+
+Condition: Mange/Scabies
+Animal: All Livestock
+Cause: Parasitic mites burrowing in skin
+Symptoms: Intense itching, hair loss, crusty skin, scratching against objects, reduced productivity, secondary infections
+Treatment: Injectable Ivermectin or topical Amitraz, repeat treatment after 14 days, isolate affected animals
+Prevention: Regular inspection, quarantine new animals, treat all animals if outbreak occurs, disinfect equipment
+Severity: Medium
+Contagious: Yes - through direct contact
+Call_Vet: For proper diagnosis and treatment plan
+
+[Add 10-15 more animal conditions with same structure]

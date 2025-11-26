@@ -1,0 +1,1806 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="added_at" attr.type="string"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d3" for="edge" attr.name="predicate" attr.type="string"/>
+<key id="d2" for="edge" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="added_at" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="Prometheus">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211201</data>
+</node>
+<node id="scraping">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211229</data>
+</node>
+<node id="review workflows">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211264</data>
+</node>
+<node id="Terraform provisioning">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211269</data>
+</node>
+<node id="Manager on the Support Automation team">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211280</data>
+</node>
+<node id="Customer Experience organization">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211283</data>
+</node>
+<node id="artifacts">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211293</data>
+</node>
+<node id="CI pipelines">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211296</data>
+</node>
+<node id="load balancers">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211306</data>
+</node>
+<node id="networking">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211309</data>
+</node>
+<node id="M.S. Management Information Systems">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211319</data>
+</node>
+<node id="Lamar University">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211324</data>
+</node>
+<node id="Cloud Operations Engineer">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211333</data>
+</node>
+<node id="Apr 2024">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211336</data>
+</node>
+<node id="incident reviews">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211345</data>
+</node>
+<node id="infrastructure changes">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211354</data>
+</node>
+<node id="Azure DevOps">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211363</data>
+</node>
+<node id="pipelines">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211366</data>
+</node>
+<node id="Terraform modules">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211375</data>
+</node>
+<node id="Infrastructure Software Engineer">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211378</data>
+</node>
+<node id="Jenkins">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211387</data>
+</node>
+<node id="CI/CD">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211390</data>
+</node>
+<node id="SBOM">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211402</data>
+</node>
+<node id="security awareness">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211405</data>
+</node>
+<node id="Support_Automation_team">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211413</data>
+</node>
+<node id="deliver seamless intuitive and efficient support experiences">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211416</data>
+</node>
+<node id="Kubernetes native services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211425</data>
+</node>
+<node id="EKS">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211428</data>
+</node>
+<node id="utilities">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211436</data>
+</node>
+<node id="Python">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211439</data>
+</node>
+<node id="OpenTelemetry">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211448</data>
+</node>
+<node id="instrumentation">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211451</data>
+</node>
+<node id="observability stack">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211460</data>
+</node>
+<node id="OpenStack">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211468</data>
+</node>
+<node id="platform awareness">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211471</data>
+</node>
+<node id="Olaosebikan Olamiposi Elijah">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211480</data>
+</node>
+<node id="Nigerian">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211483</data>
+</node>
+<node id="Paul Olatomiwa">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211492</data>
+</node>
+<node id="cross-functional partners">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211501</data>
+</node>
+<node id="engineering teams">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211505</data>
+</node>
+<node id="developer tooling">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211520</data>
+</node>
+<node id="time to first deploy">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211523</data>
+</node>
+<node id="Feb 2022">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211532</data>
+</node>
+<node id="data platform components">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211544</data>
+</node>
+<node id="Terraform">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211547</data>
+</node>
+<node id="gateway policies">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211556</data>
+</node>
+<node id="service mesh patterns">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211559</data>
+</node>
+<node id="Kubernetes">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211568</data>
+</node>
+<node id="API gateways">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211576</data>
+</node>
+<node id="Grafana">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211585</data>
+</node>
+<node id="AWS Certified Security – Specialty">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211594</data>
+</node>
+<node id="certification">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211597</data>
+</node>
+<node id="May_2024">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211607</data>
+</node>
+<node id="SLIs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211623</data>
+</node>
+<node id="services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211626</data>
+</node>
+<node id="APIs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211634</data>
+</node>
+<node id="gateways">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211637</data>
+</node>
+<node id="corrective actions">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211645</data>
+</node>
+<node id="IaC">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211648</data>
+</node>
+<node id="mTLS">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211657</data>
+</node>
+<node id="OpenTelemetry traces">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211665</data>
+</node>
+<node id="critical services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211668</data>
+</node>
+<node id="RBAC">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211677</data>
+</node>
+<node id="least privilege">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211680</data>
+</node>
+<node id="NoSQL">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211688</data>
+</node>
+<node id="basics">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211691</data>
+</node>
+<node id="repeat alerts">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211700</data>
+</node>
+<node id="Medicine and Surgery">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211708</data>
+</node>
+<node id="proficient">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211723</data>
+</node>
+<node id="SQL">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211732</data>
+</node>
+<node id="Senior Associate_Support_Automation">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211741</data>
+</node>
+<node id="Senior Associate">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211744</data>
+</node>
+<node id="IAM roles for service accounts">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211753</data>
+</node>
+<node id="familiarity">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211761</data>
+</node>
+<node id="Male">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211770</data>
+</node>
+<node id="AWS Certified Solutions Architect – Associate">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211779</data>
+</node>
+<node id="service mesh">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211789</data>
+</node>
+<node id="traffic splitting">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211791</data>
+</node>
+<node id="image scanning">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211806</data>
+</node>
+<node id="security">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211810</data>
+</node>
+<node id="Dallas_TX">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211818</data>
+</node>
+<node id="ingress">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211827</data>
+</node>
+<node id="logging sinks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211835</data>
+</node>
+<node id="Bank of America">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211844</data>
+</node>
+<node id="IAM least privilege">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211853</data>
+</node>
+<node id="timeouts">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211862</data>
+</node>
+<node id="automation">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211886</data>
+</node>
+<node id="Observability">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211895</data>
+</node>
+<node id="release orchestration">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211903</data>
+</node>
+<node id="application teams">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211930</data>
+</node>
+<node id="role">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211940</data>
+</node>
+<node id="approvals">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211949</data>
+</node>
+<node id="cluster health audits">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211958</data>
+</node>
+<node id="B.S. in Economics">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211967</data>
+</node>
+<node id="3.37">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211970</data>
+</node>
+<node id="KMS">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211978</data>
+</node>
+<node id="secret management">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211981</data>
+</node>
+<node id="analytics teams">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211990</data>
+</node>
+<node id="202550553176FA">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.211999</data>
+</node>
+<node id="state management best practices">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212008</data>
+</node>
+<node id="Support Automation">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212017</data>
+</node>
+<node id="903-306-1708">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212031</data>
+</node>
+<node id="Helm_values_and_deployment_templates">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212039</data>
+</node>
+<node id="tooling">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212048</data>
+</node>
+<node id="blameless retrospectives">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212057</data>
+</node>
+<node id="operations teams">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212066</data>
+</node>
+<node id="GitOps style workflows">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212082</data>
+</node>
+<node id="M.S. in Management Information Systems">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212104</data>
+</node>
+<node id="4.0">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212107</data>
+</node>
+<node id="CD pipelines">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212116</data>
+</node>
+<node id="alert rules">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212125</data>
+</node>
+<node id="on call">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212128</data>
+</node>
+<node id="GitHub Actions">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212136</data>
+</node>
+<node id="provisioning networking compute and data platform components">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212145</data>
+</node>
+<node id="candidate">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212154</data>
+</node>
+<node id="Osun_State_University_Osogbo">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212157</data>
+</node>
+<node id="Discover Financial Services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212166</data>
+</node>
+<node id="backup">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212175</data>
+</node>
+<node id="restore runbooks">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212178</data>
+</node>
+<node id="202560974752435AF67">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212186</data>
+</node>
+<node id="SLOs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212195</data>
+</node>
+<node id="ingress policies">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212204</data>
+</node>
+<node id="2025/2026">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212213</data>
+</node>
+<node id="Node">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212222</data>
+</node>
+<node id="tooling_UIs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212229</data>
+</node>
+<node id="Ceph">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212239</data>
+</node>
+<node id="Kubernetes secrets">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212254</data>
+</node>
+<node id="RBAC boundaries">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212257</data>
+</node>
+<node id="backend services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212265</data>
+</node>
+<node id="product teams">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212275</data>
+</node>
+<node id="Ilesha-West">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212284</data>
+</node>
+<node id="registration_found_inadequate_or_fake">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212293</data>
+</node>
+<node id="on call responders and product teams">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212302</data>
+</node>
+<node id="retries">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212311</data>
+</node>
+<node id="credentials">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212327</data>
+</node>
+<node id="pipeline jobs">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212330</data>
+</node>
+<node id="UTME/100">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212338</data>
+</node>
+<node id="05-02-2008">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212581</data>
+</node>
+<node id="Infrastructure as Code">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212595</data>
+</node>
+<node id="templates">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212680</data>
+</node>
+<node id="DBaaS connectivity">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212702</data>
+</node>
+<node id="hybrid and edge use cases">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212706</data>
+</node>
+<node id="private registries">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212715</data>
+</node>
+<node id="retention policies">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212718</data>
+</node>
+<node id="AWS Certified Cloud Practitioner">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212728</data>
+</node>
+<node id="VPC">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212741</data>
+</node>
+<node id="M.B.B.S Medicine and Surgery">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212750</data>
+</node>
+<node id="dashboards">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212759</data>
+</node>
+<node id="olatomiwapaul42@gmail.com">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212801</data>
+</node>
+<node id="Java">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212813</data>
+</node>
+<node id="working_knowledge">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212816</data>
+</node>
+<node id="automated image builds">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212826</data>
+</node>
+<node id="workloads">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212829</data>
+</node>
+<node id="block storage">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212845</data>
+</node>
+<node id="patterns">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212851</data>
+</node>
+<node id="rate limits">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212860</data>
+</node>
+<node id="edge devices">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212877</data>
+</node>
+<node id="hybrid">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212880</data>
+</node>
+<node id="Google Cloud Associate Cloud Engineer">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212890</data>
+</node>
+<node id="Java service deployment templates">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212923</data>
+</node>
+<node id="Java service">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212941</data>
+</node>
+<node id="make DoorDash the platform of choice for all users">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212958</data>
+</node>
+<node id="Go">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212968</data>
+</node>
+<node id="secrets management">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212979</data>
+</node>
+<node id="Key Vault">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212983</data>
+</node>
+<node id="resilience">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.212992</data>
+</node>
+<node id="networking components">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213009</data>
+</node>
+<node id="React">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213019</data>
+</node>
+<node id="DBaaS">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213028</data>
+</node>
+<node id="Bash">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213037</data>
+</node>
+<node id="mean time to recovery">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213047</data>
+</node>
+<node id="adequate_and_genuine">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213066</data>
+</node>
+<node id="images">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213106</data>
+</node>
+<node id="secret rotation">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213115</data>
+</node>
+<node id="Splunk">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213133</data>
+</node>
+<node id="Linux systems operations">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213143</data>
+</node>
+<node id="stateful services">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213146</data>
+</node>
+<node id="Linux">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213155</data>
+</node>
+<node id="administration">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213158</data>
+</node>
+<node id="object storage">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213166</data>
+</node>
+<node id="Federal University of Technology Akure">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213176</data>
+</node>
+<node id="Microsoft Certified: Azure Fundamentals">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213191</data>
+</node>
+<node id="DoorDash">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213201</data>
+</node>
+<node id="United States">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213204</data>
+</node>
+<node id="Secrets Manager">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213213</data>
+</node>
+<node id="Open NOS">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213229</data>
+</node>
+<node id="alerting">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213238</data>
+</node>
+<node id="health probes">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213259</data>
+</node>
+<node id="automated image scans">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213289</data>
+</node>
+<node id="local to cluster workflows">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213313</data>
+</node>
+<node id="service discovery">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213328</data>
+</node>
+<node id="compute components">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213345</data>
+</node>
+<node id="Osun">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:51:54.213370</data>
+</node>
+<edge source="Prometheus" target="scraping" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211238</data>
+</edge>
+<edge source="Prometheus" target="alerting" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213240</data>
+</edge>
+<edge source="review workflows" target="Terraform provisioning" id="enforced_in">
+  <data key="d2">enforced_in</data>
+  <data key="d3">enforced_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211272</data>
+</edge>
+<edge source="Terraform provisioning" target="Cloud Operations Engineer" id="owned_by">
+  <data key="d2">owned_by</data>
+  <data key="d3">owned_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212091</data>
+</edge>
+<edge source="Manager on the Support Automation team" target="Customer Experience organization" id="part_of">
+  <data key="d2">part_of</data>
+  <data key="d3">part_of</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211287</data>
+</edge>
+<edge source="artifacts" target="CI pipelines" id="standardized_in">
+  <data key="d2">standardized_in</data>
+  <data key="d3">standardized_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211299</data>
+</edge>
+<edge source="CI pipelines" target="GitHub Actions" id="built_in">
+  <data key="d2">built_in</data>
+  <data key="d3">built_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212695</data>
+</edge>
+<edge source="CI pipelines" target="Azure DevOps" id="built_in">
+  <data key="d2">built_in</data>
+  <data key="d3">built_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213092</data>
+</edge>
+<edge source="load balancers" target="networking" id="used_in">
+  <data key="d2">used_in</data>
+  <data key="d3">used_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211312</data>
+</edge>
+<edge source="M.S. Management Information Systems" target="Lamar University" id="obtained_from">
+  <data key="d2">obtained_from</data>
+  <data key="d3">obtained_from</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211327</data>
+</edge>
+<edge source="Lamar University" target="4.0" id="has_gpa">
+  <data key="d2">has_gpa</data>
+  <data key="d3">has_gpa</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213299</data>
+</edge>
+<edge source="Cloud Operations Engineer" target="Apr 2024" id="worked_to">
+  <data key="d2">worked_to</data>
+  <data key="d3">worked_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211339</data>
+</edge>
+<edge source="Cloud Operations Engineer" target="Feb 2022" id="worked_from">
+  <data key="d2">worked_from</data>
+  <data key="d3">worked_from</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211538</data>
+</edge>
+<edge source="Cloud Operations Engineer" target="repeat alerts" id="reduced">
+  <data key="d2">reduced</data>
+  <data key="d3">reduced</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211702</data>
+</edge>
+<edge source="Cloud Operations Engineer" target="mean time to recovery" id="improved">
+  <data key="d2">improved</data>
+  <data key="d3">improved</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213059</data>
+</edge>
+<edge source="incident reviews" target="Cloud Operations Engineer" id="led_by">
+  <data key="d2">led_by</data>
+  <data key="d3">led_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211348</data>
+</edge>
+<edge source="infrastructure changes" target="CI pipelines" id="used">
+  <data key="d2">used</data>
+  <data key="d3">used</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211357</data>
+</edge>
+<edge source="Azure DevOps" target="pipelines" id="supports">
+  <data key="d2">supports</data>
+  <data key="d3">supports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211369</data>
+</edge>
+<edge source="Terraform modules" target="Infrastructure Software Engineer" id="built_by">
+  <data key="d2">built_by</data>
+  <data key="d3">built_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211381</data>
+</edge>
+<edge source="Terraform modules" target="Infrastructure Software Engineer" id="maintained_by">
+  <data key="d2">maintained_by</data>
+  <data key="d3">maintained_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213363</data>
+</edge>
+<edge source="Terraform modules" target="IAM roles for service accounts" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211756</data>
+</edge>
+<edge source="Terraform modules" target="logging sinks" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211838</data>
+</edge>
+<edge source="Terraform modules" target="VPC" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212743</data>
+</edge>
+<edge source="Terraform modules" target="EKS" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213253</data>
+</edge>
+<edge source="Infrastructure Software Engineer" target="May_2024" id="started_working">
+  <data key="d2">started_working</data>
+  <data key="d3">started_working</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211616</data>
+</edge>
+<edge source="Infrastructure Software Engineer" target="Dallas_TX" id="works_remotely_from">
+  <data key="d2">works_remotely_from</data>
+  <data key="d3">works_remotely_from</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211821</data>
+</edge>
+<edge source="Infrastructure Software Engineer" target="Helm_values_and_deployment_templates" id="authored">
+  <data key="d2">authored</data>
+  <data key="d3">authored</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212042</data>
+</edge>
+<edge source="Infrastructure Software Engineer" target="Discover Financial Services" id="works_at">
+  <data key="d2">works_at</data>
+  <data key="d3">works_at</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212782</data>
+</edge>
+<edge source="Jenkins" target="CI/CD" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211396</data>
+</edge>
+<edge source="SBOM" target="security awareness" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211407</data>
+</edge>
+<edge source="Support_Automation_team" target="deliver seamless intuitive and efficient support experiences" id="objective">
+  <data key="d2">objective</data>
+  <data key="d3">objective</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211419</data>
+</edge>
+<edge source="Support_Automation_team" target="make DoorDash the platform of choice for all users" id="mission">
+  <data key="d2">mission</data>
+  <data key="d3">mission</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212961</data>
+</edge>
+<edge source="Kubernetes native services" target="EKS" id="developed_on">
+  <data key="d2">developed_on</data>
+  <data key="d3">developed_on</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211430</data>
+</edge>
+<edge source="utilities" target="Python" id="contributed_in">
+  <data key="d2">contributed_in</data>
+  <data key="d3">contributed_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211442</data>
+</edge>
+<edge source="utilities" target="release orchestration" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211906</data>
+</edge>
+<edge source="utilities" target="cluster health audits" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211961</data>
+</edge>
+<edge source="utilities" target="Go" id="contributed_in">
+  <data key="d2">contributed_in</data>
+  <data key="d3">contributed_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213125</data>
+</edge>
+<edge source="Python" target="proficient" id="has_proficiency_level">
+  <data key="d2">has_proficiency_level</data>
+  <data key="d3">has_proficiency_level</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211726</data>
+</edge>
+<edge source="Python" target="tooling" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212051</data>
+</edge>
+<edge source="OpenTelemetry" target="instrumentation" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211454</data>
+</edge>
+<edge source="observability stack" target="Prometheus" id="integrated_with">
+  <data key="d2">integrated_with</data>
+  <data key="d3">integrated_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211463</data>
+</edge>
+<edge source="observability stack" target="Grafana" id="integrated_with">
+  <data key="d2">integrated_with</data>
+  <data key="d3">integrated_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212097</data>
+</edge>
+<edge source="OpenStack" target="platform awareness" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211474</data>
+</edge>
+<edge source="OpenStack" target="familiarity" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211764</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="Nigerian" id="has_nationality">
+  <data key="d2">has_nationality</data>
+  <data key="d3">has_nationality</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211486</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="Medicine and Surgery" id="admitted_to_department">
+  <data key="d2">admitted_to_department</data>
+  <data key="d3">admitted_to_department</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211711</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="Male" id="has_gender">
+  <data key="d2">has_gender</data>
+  <data key="d3">has_gender</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211773</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="202550553176FA" id="has_utme_registration_no">
+  <data key="d2">has_utme_registration_no</data>
+  <data key="d3">has_utme_registration_no</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212002</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="202560974752435AF67" id="has_verification_code">
+  <data key="d2">has_verification_code</data>
+  <data key="d3">has_verification_code</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212189</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="2025/2026" id="admitted_for_session">
+  <data key="d2">admitted_for_session</data>
+  <data key="d3">admitted_for_session</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212216</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="Ilesha-West" id="has_local_govt_area">
+  <data key="d2">has_local_govt_area</data>
+  <data key="d3">has_local_govt_area</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212287</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="UTME/100" id="has_entry_mode_level">
+  <data key="d2">has_entry_mode_level</data>
+  <data key="d3">has_entry_mode_level</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212341</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="05-02-2008" id="has_date_of_birth">
+  <data key="d2">has_date_of_birth</data>
+  <data key="d3">has_date_of_birth</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212589</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="M.B.B.S Medicine and Surgery" id="enrolled_in_programme">
+  <data key="d2">enrolled_in_programme</data>
+  <data key="d3">enrolled_in_programme</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212753</data>
+</edge>
+<edge source="Olaosebikan Olamiposi Elijah" target="Osun" id="has_state_of_origin">
+  <data key="d2">has_state_of_origin</data>
+  <data key="d3">has_state_of_origin</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213374</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Jenkins" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211495</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Python" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211514</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Kubernetes" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211570</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Grafana" id="experienced_with">
+  <data key="d2">experienced_with</data>
+  <data key="d3">experienced_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211588</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Infrastructure Software Engineer" id="works_as">
+  <data key="d2">works_as</data>
+  <data key="d3">works_as</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211717</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Observability" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211898</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Azure DevOps" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211912</data>
+</edge>
+<edge source="Paul Olatomiwa" target="903-306-1708" id="has_phone">
+  <data key="d2">has_phone</data>
+  <data key="d3">has_phone</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212033</data>
+</edge>
+<edge source="Paul Olatomiwa" target="OpenTelemetry" id="experienced_with">
+  <data key="d2">experienced_with</data>
+  <data key="d3">experienced_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212076</data>
+</edge>
+<edge source="Paul Olatomiwa" target="GitHub Actions" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212139</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Prometheus" id="experienced_with">
+  <data key="d2">experienced_with</data>
+  <data key="d3">experienced_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212320</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Infrastructure as Code" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212599</data>
+</edge>
+<edge source="Paul Olatomiwa" target="olatomiwapaul42@gmail.com" id="has_email">
+  <data key="d2">has_email</data>
+  <data key="d3">has_email</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212806</data>
+</edge>
+<edge source="Paul Olatomiwa" target="Terraform" id="skilled_in">
+  <data key="d2">skilled_in</data>
+  <data key="d3">skilled_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213306</data>
+</edge>
+<edge source="cross-functional partners" target="engineering teams" id="include">
+  <data key="d2">include</data>
+  <data key="d3">include</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211508</data>
+</edge>
+<edge source="cross-functional partners" target="analytics teams" id="include">
+  <data key="d2">include</data>
+  <data key="d3">include</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211993</data>
+</edge>
+<edge source="cross-functional partners" target="operations teams" id="include">
+  <data key="d2">include</data>
+  <data key="d3">include</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212070</data>
+</edge>
+<edge source="cross-functional partners" target="product teams" id="include">
+  <data key="d2">include</data>
+  <data key="d3">include</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212278</data>
+</edge>
+<edge source="developer tooling" target="time to first deploy" id="reduced">
+  <data key="d2">reduced</data>
+  <data key="d3">reduced</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211526</data>
+</edge>
+<edge source="developer tooling" target="local to cluster workflows" id="created_for">
+  <data key="d2">created_for</data>
+  <data key="d3">created_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213316</data>
+</edge>
+<edge source="data platform components" target="Terraform" id="provisioned_by">
+  <data key="d2">provisioned_by</data>
+  <data key="d3">provisioned_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211550</data>
+</edge>
+<edge source="Terraform" target="provisioning networking compute and data platform components" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212148</data>
+</edge>
+<edge source="Terraform" target="Infrastructure as Code" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212870</data>
+</edge>
+<edge source="gateway policies" target="service mesh patterns" id="standardized_with">
+  <data key="d2">standardized_with</data>
+  <data key="d3">standardized_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211562</data>
+</edge>
+<edge source="service mesh patterns" target="mTLS" id="piloted_with">
+  <data key="d2">piloted_with</data>
+  <data key="d3">piloted_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211660</data>
+</edge>
+<edge source="service mesh patterns" target="traffic splitting" id="piloted_with">
+  <data key="d2">piloted_with</data>
+  <data key="d3">piloted_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211924</data>
+</edge>
+<edge source="API gateways" target="networking" id="used_in">
+  <data key="d2">used_in</data>
+  <data key="d3">used_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211579</data>
+</edge>
+<edge source="Grafana" target="on call responders and product teams" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212305</data>
+</edge>
+<edge source="Grafana" target="dashboards" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212762</data>
+</edge>
+<edge source="AWS Certified Security – Specialty" target="certification" id="is_type">
+  <data key="d2">is_type</data>
+  <data key="d3">is_type</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211600</data>
+</edge>
+<edge source="SLIs" target="services" id="defined_for">
+  <data key="d2">defined_for</data>
+  <data key="d3">defined_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211628</data>
+</edge>
+<edge source="APIs" target="gateways" id="exposed_behind">
+  <data key="d2">exposed_behind</data>
+  <data key="d3">exposed_behind</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211640</data>
+</edge>
+<edge source="APIs" target="load balancers" id="exposed_behind">
+  <data key="d2">exposed_behind</data>
+  <data key="d3">exposed_behind</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211918</data>
+</edge>
+<edge source="corrective actions" target="IaC" id="tracked_into">
+  <data key="d2">tracked_into</data>
+  <data key="d3">tracked_into</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211651</data>
+</edge>
+<edge source="corrective actions" target="automation" id="tracked_into">
+  <data key="d2">tracked_into</data>
+  <data key="d3">tracked_into</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211889</data>
+</edge>
+<edge source="OpenTelemetry traces" target="critical services" id="added_to">
+  <data key="d2">added_to</data>
+  <data key="d3">added_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211671</data>
+</edge>
+<edge source="RBAC" target="least privilege" id="follows">
+  <data key="d2">follows</data>
+  <data key="d3">follows</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211683</data>
+</edge>
+<edge source="NoSQL" target="basics" id="has">
+  <data key="d2">has</data>
+  <data key="d3">has</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211694</data>
+</edge>
+<edge source="SQL" target="basics" id="has">
+  <data key="d2">has</data>
+  <data key="d3">has</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211735</data>
+</edge>
+<edge source="Senior Associate_Support_Automation" target="Senior Associate" id="job_type">
+  <data key="d2">job_type</data>
+  <data key="d3">job_type</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211747</data>
+</edge>
+<edge source="Senior Associate_Support_Automation" target="Support Automation" id="department">
+  <data key="d2">department</data>
+  <data key="d3">department</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212024</data>
+</edge>
+<edge source="AWS Certified Solutions Architect – Associate" target="certification" id="is_type">
+  <data key="d2">is_type</data>
+  <data key="d3">is_type</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211782</data>
+</edge>
+<edge source="service mesh" target="traffic splitting" id="supports">
+  <data key="d2">supports</data>
+  <data key="d3">supports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211794</data>
+</edge>
+<edge source="service mesh" target="timeouts" id="supports">
+  <data key="d2">supports</data>
+  <data key="d3">supports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211879</data>
+</edge>
+<edge source="service mesh" target="retries" id="supports">
+  <data key="d2">supports</data>
+  <data key="d3">supports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212314</data>
+</edge>
+<edge source="service mesh" target="mTLS" id="provides">
+  <data key="d2">provides</data>
+  <data key="d3">provides</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212769</data>
+</edge>
+<edge source="service mesh" target="rate limits" id="supports">
+  <data key="d2">supports</data>
+  <data key="d3">supports</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212864</data>
+</edge>
+<edge source="image scanning" target="security" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211813</data>
+</edge>
+<edge source="ingress" target="networking" id="used_in">
+  <data key="d2">used_in</data>
+  <data key="d3">used_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211830</data>
+</edge>
+<edge source="Bank of America" target="Cloud Operations Engineer" id="employed">
+  <data key="d2">employed</data>
+  <data key="d3">employed</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211847</data>
+</edge>
+<edge source="IAM least privilege" target="security" id="partnered_with">
+  <data key="d2">partnered_with</data>
+  <data key="d3">partnered_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211856</data>
+</edge>
+<edge source="application teams" target="APIs" id="partnered_with">
+  <data key="d2">partnered_with</data>
+  <data key="d3">partnered_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211933</data>
+</edge>
+<edge source="role" target="Manager on the Support Automation team" id="reports_to">
+  <data key="d2">reports_to</data>
+  <data key="d3">reports_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211943</data>
+</edge>
+<edge source="role" target="cross-functional partners" id="collaborates_with">
+  <data key="d2">collaborates_with</data>
+  <data key="d3">collaborates_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213185</data>
+</edge>
+<edge source="approvals" target="CI pipelines" id="standardized_in">
+  <data key="d2">standardized_in</data>
+  <data key="d3">standardized_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211952</data>
+</edge>
+<edge source="B.S. in Economics" target="3.37" id="has_gpa">
+  <data key="d2">has_gpa</data>
+  <data key="d3">has_gpa</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211972</data>
+</edge>
+<edge source="B.S. in Economics" target="Federal University of Technology Akure" id="awarded_by">
+  <data key="d2">awarded_by</data>
+  <data key="d3">awarded_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213179</data>
+</edge>
+<edge source="KMS" target="secret management" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.211984</data>
+</edge>
+<edge source="state management best practices" target="Terraform provisioning" id="enforced_in">
+  <data key="d2">enforced_in</data>
+  <data key="d3">enforced_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212011</data>
+</edge>
+<edge source="blameless retrospectives" target="Cloud Operations Engineer" id="ran_by">
+  <data key="d2">ran_by</data>
+  <data key="d3">ran_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212060</data>
+</edge>
+<edge source="GitOps style workflows" target="Infrastructure Software Engineer" id="implemented_by">
+  <data key="d2">implemented_by</data>
+  <data key="d3">implemented_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212085</data>
+</edge>
+<edge source="M.S. in Management Information Systems" target="4.0" id="has_gpa">
+  <data key="d2">has_gpa</data>
+  <data key="d3">has_gpa</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212110</data>
+</edge>
+<edge source="M.S. in Management Information Systems" target="Lamar University" id="awarded_by">
+  <data key="d2">awarded_by</data>
+  <data key="d3">awarded_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212839</data>
+</edge>
+<edge source="CD pipelines" target="Azure DevOps" id="built_in">
+  <data key="d2">built_in</data>
+  <data key="d3">built_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212119</data>
+</edge>
+<edge source="CD pipelines" target="GitHub Actions" id="built_in">
+  <data key="d2">built_in</data>
+  <data key="d3">built_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212248</data>
+</edge>
+<edge source="alert rules" target="on call" id="wired_to">
+  <data key="d2">wired_to</data>
+  <data key="d3">wired_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212130</data>
+</edge>
+<edge source="GitHub Actions" target="CI/CD" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213099</data>
+</edge>
+<edge source="candidate" target="Osun_State_University_Osogbo" id="accepts_provisional_admission_into">
+  <data key="d2">accepts_provisional_admission_into</data>
+  <data key="d3">accepts_provisional_admission_into</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212160</data>
+</edge>
+<edge source="candidate" target="registration_found_inadequate_or_fake" id="may_forfeit_admission_if">
+  <data key="d2">may_forfeit_admission_if</data>
+  <data key="d3">may_forfeit_admission_if</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212296</data>
+</edge>
+<edge source="candidate" target="adequate_and_genuine" id="has_registration_status">
+  <data key="d2">has_registration_status</data>
+  <data key="d3">has_registration_status</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213071</data>
+</edge>
+<edge source="Discover Financial Services" target="Infrastructure Software Engineer" id="employs">
+  <data key="d2">employs</data>
+  <data key="d3">employs</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212169</data>
+</edge>
+<edge source="backup" target="restore runbooks" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212181</data>
+</edge>
+<edge source="SLOs" target="services" id="defined_for">
+  <data key="d2">defined_for</data>
+  <data key="d3">defined_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212198</data>
+</edge>
+<edge source="ingress policies" target="service mesh patterns" id="standardized_with">
+  <data key="d2">standardized_with</data>
+  <data key="d3">standardized_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212207</data>
+</edge>
+<edge source="Node" target="tooling_UIs" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212232</data>
+</edge>
+<edge source="Ceph" target="familiarity" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212242</data>
+</edge>
+<edge source="Ceph" target="platform awareness" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212775</data>
+</edge>
+<edge source="Kubernetes secrets" target="RBAC boundaries" id="secured_with">
+  <data key="d2">secured_with</data>
+  <data key="d3">secured_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212260</data>
+</edge>
+<edge source="backend services" target="CI pipelines" id="used">
+  <data key="d2">used</data>
+  <data key="d3">used</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212268</data>
+</edge>
+<edge source="credentials" target="pipeline jobs" id="rotated_by">
+  <data key="d2">rotated_by</data>
+  <data key="d3">rotated_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212333</data>
+</edge>
+<edge source="templates" target="CI pipelines" id="standardized_in">
+  <data key="d2">standardized_in</data>
+  <data key="d3">standardized_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212688</data>
+</edge>
+<edge source="DBaaS connectivity" target="hybrid and edge use cases" id="documented_for">
+  <data key="d2">documented_for</data>
+  <data key="d3">documented_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212709</data>
+</edge>
+<edge source="private registries" target="retention policies" id="have">
+  <data key="d2">have</data>
+  <data key="d3">have</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212721</data>
+</edge>
+<edge source="AWS Certified Cloud Practitioner" target="certification" id="is_type">
+  <data key="d2">is_type</data>
+  <data key="d3">is_type</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212734</data>
+</edge>
+<edge source="Java" target="working_knowledge" id="has_proficiency_level">
+  <data key="d2">has_proficiency_level</data>
+  <data key="d3">has_proficiency_level</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212820</data>
+</edge>
+<edge source="automated image builds" target="workloads" id="implemented_for">
+  <data key="d2">implemented_for</data>
+  <data key="d3">implemented_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212832</data>
+</edge>
+<edge source="workloads" target="Cloud Operations Engineer" id="containerized_by">
+  <data key="d2">containerized_by</data>
+  <data key="d3">containerized_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213247</data>
+</edge>
+<edge source="block storage" target="patterns" id="follows">
+  <data key="d2">follows</data>
+  <data key="d3">follows</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212854</data>
+</edge>
+<edge source="rate limits" target="resilience" id="implemented_to_improve">
+  <data key="d2">implemented_to_improve</data>
+  <data key="d3">implemented_to_improve</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212995</data>
+</edge>
+<edge source="edge devices" target="hybrid" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212883</data>
+</edge>
+<edge source="Google Cloud Associate Cloud Engineer" target="certification" id="is_type">
+  <data key="d2">is_type</data>
+  <data key="d3">is_type</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212894</data>
+</edge>
+<edge source="Java service deployment templates" target="Java service" id="maintained_for">
+  <data key="d2">maintained_for</data>
+  <data key="d3">maintained_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212947</data>
+</edge>
+<edge source="Go" target="working_knowledge" id="has_proficiency_level">
+  <data key="d2">has_proficiency_level</data>
+  <data key="d3">has_proficiency_level</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212972</data>
+</edge>
+<edge source="secrets management" target="Key Vault" id="hardened_using">
+  <data key="d2">hardened_using</data>
+  <data key="d3">hardened_using</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.212986</data>
+</edge>
+<edge source="secrets management" target="KMS" id="hardened_using">
+  <data key="d2">hardened_using</data>
+  <data key="d3">hardened_using</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213281</data>
+</edge>
+<edge source="Key Vault" target="secret management" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213002</data>
+</edge>
+<edge source="networking components" target="Terraform" id="provisioned_by">
+  <data key="d2">provisioned_by</data>
+  <data key="d3">provisioned_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213012</data>
+</edge>
+<edge source="React" target="tooling_UIs" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213022</data>
+</edge>
+<edge source="DBaaS" target="platform awareness" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213031</data>
+</edge>
+<edge source="DBaaS" target="familiarity" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213222</data>
+</edge>
+<edge source="Bash" target="tooling" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213041</data>
+</edge>
+<edge source="images" target="private registries" id="published_to">
+  <data key="d2">published_to</data>
+  <data key="d3">published_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213109</data>
+</edge>
+<edge source="secret rotation" target="security" id="partnered_with">
+  <data key="d2">partnered_with</data>
+  <data key="d3">partnered_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213118</data>
+</edge>
+<edge source="Splunk" target="on call responders and product teams" id="built_for">
+  <data key="d2">built_for</data>
+  <data key="d3">built_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213136</data>
+</edge>
+<edge source="Linux systems operations" target="stateful services" id="supported_for">
+  <data key="d2">supported_for</data>
+  <data key="d3">supported_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213149</data>
+</edge>
+<edge source="Linux" target="administration" id="requires">
+  <data key="d2">requires</data>
+  <data key="d3">requires</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213160</data>
+</edge>
+<edge source="object storage" target="patterns" id="follows">
+  <data key="d2">follows</data>
+  <data key="d3">follows</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213169</data>
+</edge>
+<edge source="Microsoft Certified: Azure Fundamentals" target="certification" id="is_type">
+  <data key="d2">is_type</data>
+  <data key="d3">is_type</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213194</data>
+</edge>
+<edge source="DoorDash" target="United States" id="located_in">
+  <data key="d2">located_in</data>
+  <data key="d3">located_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213207</data>
+</edge>
+<edge source="Secrets Manager" target="secret management" id="used_for">
+  <data key="d2">used_for</data>
+  <data key="d3">used_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213216</data>
+</edge>
+<edge source="Open NOS" target="platform awareness" id="related_to">
+  <data key="d2">related_to</data>
+  <data key="d3">related_to</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213232</data>
+</edge>
+<edge source="Open NOS" target="familiarity" id="has_familiarity_with">
+  <data key="d2">has_familiarity_with</data>
+  <data key="d3">has_familiarity_with</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213339</data>
+</edge>
+<edge source="health probes" target="resilience" id="implemented_to_improve">
+  <data key="d2">implemented_to_improve</data>
+  <data key="d3">implemented_to_improve</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213262</data>
+</edge>
+<edge source="automated image scans" target="workloads" id="implemented_for">
+  <data key="d2">implemented_for</data>
+  <data key="d3">implemented_for</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213293</data>
+</edge>
+<edge source="service discovery" target="networking" id="used_in">
+  <data key="d2">used_in</data>
+  <data key="d3">used_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213333</data>
+</edge>
+<edge source="compute components" target="Terraform" id="provisioned_by">
+  <data key="d2">provisioned_by</data>
+  <data key="d3">provisioned_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:51:54.213349</data>
+</edge>
+</graph></graphml>

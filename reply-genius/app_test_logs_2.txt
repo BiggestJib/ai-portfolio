@@ -1,0 +1,11 @@
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.160.161:8501
+
+2025-11-22 11:13:55,617 - INFO - ✅ Configuration validated successfully
+2025-11-22 11:13:56,877 - INFO - ✅ All modules imported successfully
+2025-11-22 11:13:57,037 - INFO - Database initialized at /Users/bigjib/PROJECT FOLDER/reply-genius/reply_genius.db
+2025-11-22 11:13:57,038 - INFO - ✅ Database, Context Engine, and Usage Tracker initialized
+2025-11-22 11:13:57,049 - INFO - Initialized 12 relationship profiles

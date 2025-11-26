@@ -1,0 +1,122 @@
+2025-11-22 11:03:28,505 - config.settings - INFO - ✅ Configuration validated successfully
+2025-11-22 11:03:29,167 - core.database - INFO - Database initialized at /Users/bigjib/PROJECT FOLDER/reply-genius/reply_genius.db
+2025-11-22 11:03:29,167 - core.token_cache - INFO - AggressiveTokenCache initialized
+2025-11-22 11:03:29,167 - core.conversation_analyzer - INFO - ConversationAnalyzer initialized with token caching
+2025-11-22 11:03:29,167 - core.strategy_engine - INFO - StrategyEngine initialized
+2025-11-22 11:03:29,284 - core.humanizer - INFO - Advanced Humanizer initialized with validation
+2025-11-22 11:03:29,284 - core.multi_model_engine - INFO - ✅ Hook enforcer and injector initialized
+2025-11-22 11:03:29,356 - core.gemini_client - INFO - ✅ Gemini NEW CLIENT initialized with model: gemini-2.5-flash
+2025-11-22 11:03:29,356 - core.multi_model_engine - INFO - ✅ Gemini client initialized: gemini-2.5-flash
+2025-11-22 11:03:29,402 - core.multi_model_engine - INFO - ModelClient initialized: groq (moonshotai/kimi-k2-instruct-0905)
+2025-11-22 11:03:29,402 - core.multi_model_engine - INFO - Advanced MultiModelEngine initialized with models: ['gemini', 'groq']
+2025-11-22 11:03:29,402 - core.multi_model_engine - INFO - ✅ Advanced ReplyGenerator initialized successfully
+2025-11-22 11:03:29,402 - core.conversation_analyzer - INFO - Analyzing conversation: crush (caching=enabled)
+2025-11-22 11:03:29,402 - config.relationship_profiles - INFO - Initialized 12 relationship profiles
+2025-11-22 11:03:29,402 - config.relationship_profiles - WARNING - Profile 'crush' not found
+2025-11-22 11:03:29,402 - core.conversation_analyzer - WARNING - Profile not found: crush, using default
+2025-11-22 11:03:29,404 - core.conversation_analyzer - INFO - Analysis complete: Phase: initial_contact | Trajectory: stable | Engagement: low | Sentiment: neutral
+================================================================================
+🧪 OPTION 1 MANUAL TEST
+Testing reply generation with Quality Priority settings
+================================================================================
+
+📦 Initializing components...
+
+📨 Their message: 'hey sorry been busy'
+💭 Relationship: crush
+📝 Description: Met at coffee shop last week, seemed interested
+
+================================================================================
+STEP 1: Analyzing conversation...
+================================================================================
+✅ Analysis complete
+   Phase: initial_contact
+   Sentiment: neutral
+
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+STEP 2: Generating strategies...
+================================================================================
+Traceback (most recent call last):
+  File "/Users/bigjib/PROJECT FOLDER/reply-genius/test_option1_manual.py", line 67, in <module>
+    strategies = strategy_engine.generate_strategies(analysis)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StrategyEngine' object has no attribute 'generate_strategies'. Did you mean: '_generate_strategic_notes'?

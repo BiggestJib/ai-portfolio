@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "conversation-memory": {
+      "command": "python",
+      "args": [
+        "/Users/bigjib/PROJECT FOLDER/reply-genius/mcp_servers/conversation_memory.py"
+      ],
+      "env": {}
+    }
+  }
+}

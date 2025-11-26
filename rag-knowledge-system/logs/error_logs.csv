@@ -1,0 +1,20 @@
+timestamp,query,error_type,error_message,stack_trace,user_id
+2025-11-01T19:02:40.429684,Problematic query,ValueError,Test error,"Traceback (most recent call last):
+  File ""/Users/bigjib/PROJECT FOLDER/rag-knowledge-system/tools/logger.py"", line 521, in <module>
+    raise ValueError(""Test error"")
+ValueError: Test error
+",user123
+2025-11-02T11:18:20.571931,what is ai,InternalError,Database error: error returned from database: (code: 1) no such table: tenants,"Traceback (most recent call last):
+  File ""/Users/bigjib/PROJECT FOLDER/rag-knowledge-system/app.py"", line 777, in main
+    result = run_rag_pipeline(
+  File ""/Users/bigjib/PROJECT FOLDER/rag-knowledge-system/./tools/rag_engine.py"", line 235, in run_rag_pipeline
+    vectorstore = load_vector_store(""rag_knowledge"")
+  File ""/Users/bigjib/PROJECT FOLDER/rag-knowledge-system/./tools/vector_store.py"", line 326, in load_vector_store
+    manager = VectorStoreManager(collection_name=collection_name)
+  File ""/Users/bigjib/PROJECT FOLDER/rag-knowledge-system/./tools/vector_store.py"", line 83, in __init__
+    self.vectorstore = self._initialize_vectorstore()
+  File ""/Users/bigjib/PROJECT FOLDER/rag-knowledge-system/./tools/vector_store.py"", line 113, in _initialize_vectorstore
+    vectorstore = Chroma(
+  File ""/opt/anaconda3/envs/rag_env2/lib/python3.10/site-packages/langchain_core/_api/deprecation.py"", line 221, in warn_if_direct_instance
+    return wrapped(self, *args, **kwargs)
+  File ""/opt/an",anonymous

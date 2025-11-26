@@ -1,0 +1,36 @@
+# ReplyGenius - Production Dependencies
+# Python 3.9+ required
+
+# Core Framework
+streamlit==1.31.0
+
+# AI Models
+openai==1.12.0
+groq==0.4.2
+
+# Environment & Configuration
+python-dotenv==1.0.1
+
+# Text Processing
+emoji==2.10.1
+
+# Data Processing (optional but recommended)
+pandas==2.2.0
+numpy==1.26.3
+
+# Evaluation & Analysis
+scipy==1.11.0  # Statistical significance testing
+
+# Testing (development)
+pytest==8.0.0
+pytest-asyncio==0.23.4
+
+# Linting & Formatting (development)
+black==24.1.1
+flake8==7.0.0
+mypy==1.8.0
+
+# Optional: For enhanced features
+# textblob==0.18.0.post0  # If you want basic NLP
+# spacy==3.7.2  # If you want advanced NLP
+# requests==2.31.0  # For API callsnest-asyncio

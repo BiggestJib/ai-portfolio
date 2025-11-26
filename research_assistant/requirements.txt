@@ -1,0 +1,12 @@
+openai
+# autogen
+langgraph
+langchain
+langchain_community
+langchainhub
+pydantic
+python-dotenv
+fpdf
+tavily-python
+requests
+pyautogen

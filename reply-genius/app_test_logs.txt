@@ -1,0 +1,505 @@
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8520
+  Network URL: http://192.168.160.161:8520
+
+2025-11-22 11:06:28,483 - INFO - ✅ Configuration validated successfully
+2025-11-22 11:06:29,532 - INFO - ✅ All modules imported successfully
+2025-11-22 11:06:29,678 - INFO - Database initialized at /Users/bigjib/PROJECT FOLDER/reply-genius/reply_genius.db
+2025-11-22 11:06:29,678 - INFO - ✅ Database and Context Engine initialized
+2025-11-22 11:06:29,684 - INFO - Initialized 12 relationship profiles
+2025-11-22 11:06:40,994 - INFO - ✅ All modules imported successfully
+2025-11-22 11:06:40,999 - INFO - Database initialized at /Users/bigjib/PROJECT FOLDER/reply-genius/reply_genius.db
+2025-11-22 11:06:40,999 - INFO - ✅ Database and Context Engine initialized
+2025-11-22 11:07:11,921 - INFO - ✅ All modules imported successfully
+2025-11-22 11:07:11,998 - INFO - ✅ All modules imported successfully
+2025-11-22 11:08:04,739 - INFO - ✅ All modules imported successfully
+2025-11-22 11:08:14,286 - INFO - ✅ All modules imported successfully
+2025-11-22 11:08:25,077 - INFO - ✅ All modules imported successfully
+2025-11-22 11:09:00,980 - INFO - ✅ All modules imported successfully
+2025-11-22 11:09:20,944 - INFO - ✅ All modules imported successfully
+2025-11-22 11:09:20,964 - INFO - Created new conversation 95
+2025-11-22 11:09:20,965 - INFO - AggressiveTokenCache initialized
+2025-11-22 11:09:20,965 - INFO - ConversationAnalyzer initialized with token caching
+2025-11-22 11:09:20,965 - INFO - Analyzing conversation: casual_friend (caching=disabled)
+2025-11-22 11:09:20,966 - INFO - Analysis complete: Phase: initial_contact | Trajectory: stable | Engagement: high | Sentiment: neutral
+2025-11-22 11:09:20,967 - INFO - StrategyEngine initialized
+2025-11-22 11:09:20,967 - INFO - Generating safe strategy
+2025-11-22 11:09:20,967 - INFO - Strategy generated: SAFE: balanced tone, medium length (15-30 words), boldness 0.46
+2025-11-22 11:09:20,968 - INFO - Generating balanced strategy
+2025-11-22 11:09:20,968 - INFO - Strategy generated: BALANCED: balanced tone, long length (20-40 words), boldness 0.77
+2025-11-22 11:09:20,968 - INFO - Generating bold strategy
+2025-11-22 11:09:20,968 - INFO - Strategy generated: BOLD: confident tone, long length (25-50 words), boldness 1.00
+2025-11-22 11:09:21,197 - INFO - Advanced Humanizer initialized with validation
+2025-11-22 11:09:21,198 - INFO - ✅ Hook enforcer and injector initialized
+2025-11-22 11:09:21,282 - INFO - ✅ Gemini NEW CLIENT initialized with model: gemini-2.5-flash
+2025-11-22 11:09:21,282 - INFO - ✅ Gemini client initialized: gemini-2.5-flash
+2025-11-22 11:09:21,335 - INFO - ModelClient initialized: groq (moonshotai/kimi-k2-instruct-0905)
+2025-11-22 11:09:21,335 - INFO - Advanced MultiModelEngine initialized with models: ['gemini', 'groq']
+2025-11-22 11:09:21,335 - INFO - ✅ Advanced ReplyGenerator initialized successfully
+2025-11-22 11:09:21,335 - INFO - ================================================================================
+2025-11-22 11:09:21,335 - INFO - 🚀 Starting Advanced Reply Generation
+2025-11-22 11:09:21,335 - INFO - ================================================================================
+2025-11-22 11:09:21,335 - INFO - 🚀 Generating all variants with PARALLEL execution and advanced quality control
+2025-11-22 11:09:21,335 - INFO - ⚡ Running 3 variants concurrently...
+2025-11-22 11:09:21,335 - INFO - 🎯 Generating safe variant with quality gates
+2025-11-22 11:09:21,336 - INFO - 🎯 Building advanced safe prompt
+2025-11-22 11:09:21,336 - INFO - ✅ Prompt built: 3770 tokens, confidence 0.70
+2025-11-22 11:09:21,336 - INFO - 🔵 GEMINI NEW CLIENT API CALL - Model: gemini-2.5-flash, Prompt: 15085 chars
+2025-11-22 11:09:21,343 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-22 11:09:34,781 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-22 11:09:34,784 - INFO - 🔍 DEBUG: Response type: <class 'google.genai.types.GenerateContentResponse'>
+2025-11-22 11:09:34,785 - INFO - 🔍 DEBUG: Response dir: ['__abstractmethods__', '__annotations__', '__class__', '__class_getitem__', '__class_vars__', '__copy__', '__deepcopy__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__fields__', '__fields_set__', '__format__', '__ge__', '__get_pydantic_core_schema__', '__get_pydantic_json_schema__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__iter__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__pretty__', '__private_attributes__', '__pydantic_complete__', '__pydantic_computed_fields__', '__pydantic_core_schema__', '__pydantic_custom_init__', '__pydantic_decorators__', '__pydantic_extra__', '__pydantic_fields__', '__pydantic_fields_set__', '__pydantic_generic_metadata__', '__pydantic_init_subclass__', '__pydantic_on_complete__', '__pydantic_parent_namespace__', '__pydantic_post_init__', '__pydantic_private__', '__pydantic_root_model__', '__pydantic_serializer__', '__pydantic_setattr_handlers__', '__pydantic_validator__', '__reduce__', '__reduce_ex__', '__replace__', '__repr__', '__repr_args__', '__repr_name__', '__repr_recursion__', '__repr_str__', '__rich_repr__', '__setattr__', '__setstate__', '__signature__', '__sizeof__', '__slots__', '__str__', '__subclasshook__', '__weakref__', '_abc_impl', '_calculate_keys', '_check_field_type_mismatches', '_copy_and_set_values', '_from_response', '_get_text', '_get_value', '_iter', '_setattr_handler', 'automatic_function_calling_history', 'candidates', 'code_execution_result', 'construct', 'copy', 'create_time', 'dict', 'executable_code', 'from_orm', 'function_calls', 'json', 'model_computed_fields', 'model_config', 'model_construct', 'model_copy', 'model_dump', 'model_dump_json', 'model_extra', 'model_fields', 'model_fields_set', 'model_json_schema', 'model_parametrized_name', 'model_post_init', 'model_rebuild', 'model_validate', 'model_validate_json', 'model_validate_strings', 'model_version', 'parse_file', 'parse_obj', 'parse_raw', 'parsed', 'parts', 'prompt_feedback', 'response_id', 'schema', 'schema_json', 'sdk_http_response', 'text', 'to_json_dict', 'update_forward_refs', 'usage_metadata', 'validate']
+2025-11-22 11:09:34,785 - INFO - ✅ GEMINI NEW API RESPONSE: 'yeah lunch sounds good. funny thing, i was just thinking about that sandwich place we went to last t...' (104 chars)
+2025-11-22 11:09:34,785 - INFO - Humanization attempt 1/3
+2025-11-22 11:09:35,426 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:09:35,440 - INFO - Generated: 'yeah lunch sounds good. funny thing, i was just thinking about that sandwich place we went to last time.' → 'yeah lunch sounds good. i was just thinking about that sandwich place we went to last time.'
+2025-11-22 11:09:35,441 - INFO - Attempt 1: Quality=1.00, IsHuman=True
+2025-11-22 11:09:35,441 - INFO - ✅ Perfect humanization achieved on attempt 1
+2025-11-22 11:09:35,441 - WARNING - Validation issues: ['Formality mismatch (text: 0.75, target: 0.45)'], using anyway
+2025-11-22 11:09:35,441 - INFO - Final humanized: 'yeah lunch sounds good. funny thing, i was just thinking about that sandwich place we went to last time.' → 'yeah lunch sounds good. i was just thinking about that sandwich place we went to last time.'
+2025-11-22 11:09:35,441 - INFO - Humanized: 'yeah lunch sounds good. funny thing, i was just th...' → 'yeah lunch sounds good. i was just thinking about ...'
+2025-11-22 11:09:35,442 - INFO - Engagement: 4.0/10, Response prob: 18%
+2025-11-22 11:09:35,442 - WARNING - ❌ safe reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 18%/50% minimum
+2025-11-22 11:09:35,442 - WARNING - ❌ gemini reply FAILED hook validation:
+2025-11-22 11:09:35,442 - WARNING -    Hooks: 0, Response Prob: 18%
+2025-11-22 11:09:35,442 - WARNING -    Failures: Insufficient hooks: 0/2 minimum, Low response prob: 18%/50% minimum
+2025-11-22 11:09:35,442 - INFO - 📊 gemini scores: Q=2.0, N=2.0, AI=1.00, Style=0.0
+2025-11-22 11:09:35,442 - INFO - 🔄 Starting generation loop: max_regenerations=5, hook_validator=ACTIVE
+2025-11-22 11:09:35,442 - INFO - 📍 REGENERATION LOOP - Attempt 1/6
+2025-11-22 11:09:36,626 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:09:36,628 - INFO - groq generation successful (attempt 1, 1185ms)
+2025-11-22 11:09:36,628 - INFO - ✏️  Generated text (attempt 1): 'yeah for sure! been craving that place we went last time actually. when works fo...'
+2025-11-22 11:09:36,628 - INFO - 🎣 Calling hook validator for attempt 1...
+2025-11-22 11:09:36,628 - INFO - 🎣 DEBUG: Hook validator callback called for variant=safe
+2025-11-22 11:09:36,628 - INFO - 🎣 DEBUG: Validating reply: 'yeah for sure! been craving that place we went las...'
+2025-11-22 11:09:36,628 - INFO - Engagement: 5.1/10, Response prob: 29%
+2025-11-22 11:09:36,628 - WARNING - ❌ safe reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 29%/50% minimum
+2025-11-22 11:09:36,628 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=0
+2025-11-22 11:09:36,628 - INFO - 🎣 Hook validation result: passed=False, hooks=0
+2025-11-22 11:09:36,628 - WARNING - 🎣 Hook validation FAILED (attempt 1/6): Insufficient hooks: 0/2 minimum, Low response prob: 29%/50% minimum
+2025-11-22 11:09:36,628 - INFO - 🔄 NOT last attempt (regen=0, max=5), will add enforcement and continue...
+2025-11-22 11:09:36,628 - INFO - 🔄 Level 1 enforcement ADDED to prompt (length now: 6429 chars)
+2025-11-22 11:09:36,628 - INFO - 🔄 CONTINUING to attempt 2...
+2025-11-22 11:09:36,629 - INFO - 📍 REGENERATION LOOP - Attempt 2/6
+2025-11-22 11:09:37,158 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:09:37,162 - INFO - groq generation successful (attempt 1, 533ms)
+2025-11-22 11:09:37,162 - INFO - ✏️  Generated text (attempt 2): 'yeah i'm down! you still on that ramen kick or want to try that new spot by your...'
+2025-11-22 11:09:37,162 - INFO - 🎣 Calling hook validator for attempt 2...
+2025-11-22 11:09:37,162 - INFO - 🎣 DEBUG: Hook validator callback called for variant=safe
+2025-11-22 11:09:37,162 - INFO - 🎣 DEBUG: Validating reply: 'yeah i'm down! you still on that ramen kick or wan...'
+2025-11-22 11:09:37,163 - INFO - Engagement: 5.4/10, Response prob: 31%
+2025-11-22 11:09:37,163 - WARNING - ❌ safe reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 31%/50% minimum
+2025-11-22 11:09:37,163 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=0
+2025-11-22 11:09:37,163 - INFO - 🎣 Hook validation result: passed=False, hooks=0
+2025-11-22 11:09:37,163 - WARNING - 🎣 Hook validation FAILED (attempt 2/6): Insufficient hooks: 0/2 minimum, Low response prob: 31%/50% minimum
+2025-11-22 11:09:37,163 - INFO - 🔄 NOT last attempt (regen=1, max=5), will add enforcement and continue...
+2025-11-22 11:09:37,163 - INFO - 🔄 Level 2 enforcement ADDED to prompt (length now: 6609 chars)
+2025-11-22 11:09:37,163 - INFO - 🔄 CONTINUING to attempt 3...
+2025-11-22 11:09:37,163 - INFO - 📍 REGENERATION LOOP - Attempt 3/6
+2025-11-22 11:09:38,154 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:09:38,156 - INFO - groq generation successful (attempt 1, 526ms)
+2025-11-22 11:09:38,156 - INFO - ✏️  Generated text (attempt 3): 'yeah definitely down! remember that taco truck you mentioned on 3rd? i'm literal...'
+2025-11-22 11:09:38,156 - INFO - 🎣 Calling hook validator for attempt 3...
+2025-11-22 11:09:38,156 - INFO - 🎣 DEBUG: Hook validator callback called for variant=safe
+2025-11-22 11:09:38,156 - INFO - 🎣 DEBUG: Validating reply: 'yeah definitely down! remember that taco truck you...'
+2025-11-22 11:09:38,156 - INFO - Engagement: 8.3/10, Response prob: 53%
+2025-11-22 11:09:38,156 - WARNING - ❌ safe reply FAILED validation: Insufficient hooks: 1/2 minimum
+2025-11-22 11:09:38,156 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=1
+2025-11-22 11:09:38,156 - INFO - 🎣 Hook validation result: passed=False, hooks=1
+2025-11-22 11:09:38,156 - WARNING - 🎣 Hook validation FAILED (attempt 3/6): Insufficient hooks: 1/2 minimum
+2025-11-22 11:09:38,156 - INFO - 🔄 NOT last attempt (regen=2, max=5), will add enforcement and continue...
+2025-11-22 11:09:38,156 - INFO - 🔄 Level 3 enforcement ADDED to prompt (length now: 6790 chars)
+2025-11-22 11:09:38,156 - INFO - 🔄 CONTINUING to attempt 4...
+2025-11-22 11:09:38,156 - INFO - 📍 REGENERATION LOOP - Attempt 4/6
+2025-11-22 11:09:39,509 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:09:39,510 - INFO - groq generation successful (attempt 1, 879ms)
+2025-11-22 11:09:39,510 - INFO - ✏️  Generated text (attempt 4): 'yeah sounds good! been craving that taco truck we hit up last time, that still y...'
+2025-11-22 11:09:39,510 - INFO - 🎣 Calling hook validator for attempt 4...
+2025-11-22 11:09:39,510 - INFO - 🎣 DEBUG: Hook validator callback called for variant=safe
+2025-11-22 11:09:39,510 - INFO - 🎣 DEBUG: Validating reply: 'yeah sounds good! been craving that taco truck we ...'
+2025-11-22 11:09:39,510 - INFO - Engagement: 5.1/10, Response prob: 29%
+2025-11-22 11:09:39,510 - WARNING - ❌ safe reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 29%/50% minimum
+2025-11-22 11:09:39,510 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=0
+2025-11-22 11:09:39,510 - INFO - 🎣 Hook validation result: passed=False, hooks=0
+2025-11-22 11:09:39,510 - WARNING - 🎣 Hook validation FAILED (attempt 4/6): Insufficient hooks: 0/2 minimum, Low response prob: 29%/50% minimum
+2025-11-22 11:09:39,510 - INFO - 🔄 NOT last attempt (regen=3, max=5), will add enforcement and continue...
+2025-11-22 11:09:39,510 - INFO - 🔄 Level 4 enforcement ADDED to prompt (length now: 6971 chars)
+2025-11-22 11:09:39,510 - INFO - 🔄 CONTINUING to attempt 5...
+2025-11-22 11:09:39,510 - INFO - 📍 REGENERATION LOOP - Attempt 5/6
+2025-11-22 11:09:39,857 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-22 11:09:39,858 - INFO - Retrying request to /openai/v1/chat/completions in 15.000000 seconds
+2025-11-22 11:09:55,790 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:09:55,792 - INFO - groq generation successful (attempt 1, 16159ms)
+2025-11-22 11:09:55,793 - INFO - ✏️  Generated text (attempt 5): 'yeah i'm down. bet you're already thinking about that taco truck we hit up last ...'
+2025-11-22 11:09:55,793 - INFO - 🎣 Calling hook validator for attempt 5...
+2025-11-22 11:09:55,793 - INFO - 🎣 DEBUG: Hook validator callback called for variant=safe
+2025-11-22 11:09:55,793 - INFO - 🎣 DEBUG: Validating reply: 'yeah i'm down. bet you're already thinking about t...'
+2025-11-22 11:09:55,793 - INFO - Engagement: 7.4/10, Response prob: 45%
+2025-11-22 11:09:55,793 - WARNING - ❌ safe reply FAILED validation: Insufficient hooks: 1/2 minimum, Low response prob: 45%/50% minimum
+2025-11-22 11:09:55,793 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=1
+2025-11-22 11:09:55,793 - INFO - 🎣 Hook validation result: passed=False, hooks=1
+2025-11-22 11:09:55,793 - WARNING - 🎣 Hook validation FAILED (attempt 5/6): Insufficient hooks: 1/2 minimum, Low response prob: 45%/50% minimum
+2025-11-22 11:09:55,793 - INFO - 🔄 NOT last attempt (regen=4, max=5), will add enforcement and continue...
+2025-11-22 11:09:55,793 - INFO - 🔄 Level 5 enforcement ADDED to prompt (length now: 7152 chars)
+2025-11-22 11:09:55,793 - INFO - 🔄 CONTINUING to attempt 6...
+2025-11-22 11:09:55,793 - INFO - 📍 REGENERATION LOOP - Attempt 6/6
+2025-11-22 11:09:56,338 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:09:56,340 - INFO - groq generation successful (attempt 1, 546ms)
+2025-11-22 11:09:56,340 - INFO - ✏️  Generated text (attempt 6): 'yeah sounds good, been craving that spot with the spicy noodles. remember when w...'
+2025-11-22 11:09:56,340 - INFO - 🎣 Calling hook validator for attempt 6...
+2025-11-22 11:09:56,340 - INFO - 🎣 DEBUG: Hook validator callback called for variant=safe
+2025-11-22 11:09:56,340 - INFO - 🎣 DEBUG: Validating reply: 'yeah sounds good, been craving that spot with the ...'
+2025-11-22 11:09:56,340 - INFO - Engagement: 7.8/10, Response prob: 48%
+2025-11-22 11:09:56,340 - WARNING - ❌ safe reply FAILED validation: Insufficient hooks: 1/2 minimum, Low response prob: 48%/50% minimum
+2025-11-22 11:09:56,340 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=1
+2025-11-22 11:09:56,340 - INFO - 🎣 Hook validation result: passed=False, hooks=1
+2025-11-22 11:09:56,340 - WARNING - 🎣 Hook validation FAILED (attempt 6/6): Insufficient hooks: 1/2 minimum, Low response prob: 48%/50% minimum
+2025-11-22 11:09:56,341 - ERROR - ❌ Last attempt 6 - no more regenerations, accepting hookless reply
+2025-11-22 11:09:56,341 - INFO - Generation 6: Quality = 6.0/10
+2025-11-22 11:09:56,341 - INFO - ✅ Quality threshold met (6.0 >= 5.5)
+2025-11-22 11:09:56,341 - INFO - Humanization attempt 1/3
+2025-11-22 11:09:56,978 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:09:56,980 - INFO - Generated: 'yeah sounds good, been craving that spot with the spicy noodles. remember when we went last time and you almost died from the heat? what time works?' → 'sounds good, been wanting to try that place with the spicy noodles again. you almost couldn't handle the heat last time, what time works for you?'
+2025-11-22 11:09:56,980 - INFO - Attempt 1: Quality=1.00, IsHuman=True
+2025-11-22 11:09:56,981 - INFO - ✅ Perfect humanization achieved on attempt 1
+2025-11-22 11:09:56,981 - WARNING - Validation issues: ['Formality mismatch (text: 0.75, target: 0.45)'], using anyway
+2025-11-22 11:09:56,981 - INFO - Final humanized: 'yeah sounds good, been craving that spot with the spicy noodles. remember when we went last time and you almost died from the heat? what time works?' → 'sounds good, been wanting to try that place with the spicy noodles again. you almost couldn't handle the heat last time, what time works for you?'
+2025-11-22 11:09:56,981 - INFO - Humanized: 'yeah sounds good, been craving that spot with the ...' → 'sounds good, been wanting to try that place with t...'
+2025-11-22 11:09:56,982 - INFO - Engagement: 4.9/10, Response prob: 26%
+2025-11-22 11:09:56,982 - WARNING - ❌ safe reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 26%/50% minimum
+2025-11-22 11:09:56,983 - WARNING - ❌ groq reply FAILED hook validation:
+2025-11-22 11:09:56,983 - WARNING -    Hooks: 0, Response Prob: 26%
+2025-11-22 11:09:56,983 - WARNING -    Failures: Insufficient hooks: 0/2 minimum, Low response prob: 26%/50% minimum
+2025-11-22 11:09:56,983 - INFO - 📊 groq scores: Q=2.0, N=2.0, AI=1.00, Style=0.0
+2025-11-22 11:09:56,983 - INFO - 🎯 Selected: Score: 1.2 | Model: gemini | Quality: 2.0 | AI-free: 0% | ⚠️ Below quality threshold
+2025-11-22 11:09:56,983 - INFO - Engagement: 4.0/10, Response prob: 18%
+2025-11-22 11:09:56,984 - INFO - ✅ Message has 2 hooks, injection not needed
+2025-11-22 11:09:56,984 - INFO - ✅ Reply is acceptable, no injection needed
+2025-11-22 11:09:56,984 - INFO - ✅ Reply acceptable (18%), no injection needed
+2025-11-22 11:09:56,984 - INFO - 🎯 Generating balanced variant with quality gates
+2025-11-22 11:09:56,984 - INFO - 🎯 Building advanced balanced prompt
+2025-11-22 11:09:56,984 - INFO - ✅ Prompt built: 3727 tokens, confidence 0.60
+2025-11-22 11:09:56,985 - INFO - 🔵 GEMINI NEW CLIENT API CALL - Model: gemini-2.5-flash, Prompt: 14913 chars
+2025-11-22 11:09:56,985 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-22 11:10:07,350 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-22 11:10:07,352 - INFO - 🔍 DEBUG: Response type: <class 'google.genai.types.GenerateContentResponse'>
+2025-11-22 11:10:07,352 - INFO - 🔍 DEBUG: Response dir: ['__abstractmethods__', '__annotations__', '__class__', '__class_getitem__', '__class_vars__', '__copy__', '__deepcopy__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__fields__', '__fields_set__', '__format__', '__ge__', '__get_pydantic_core_schema__', '__get_pydantic_json_schema__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__iter__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__pretty__', '__private_attributes__', '__pydantic_complete__', '__pydantic_computed_fields__', '__pydantic_core_schema__', '__pydantic_custom_init__', '__pydantic_decorators__', '__pydantic_extra__', '__pydantic_fields__', '__pydantic_fields_set__', '__pydantic_generic_metadata__', '__pydantic_init_subclass__', '__pydantic_on_complete__', '__pydantic_parent_namespace__', '__pydantic_post_init__', '__pydantic_private__', '__pydantic_root_model__', '__pydantic_serializer__', '__pydantic_setattr_handlers__', '__pydantic_validator__', '__reduce__', '__reduce_ex__', '__replace__', '__repr__', '__repr_args__', '__repr_name__', '__repr_recursion__', '__repr_str__', '__rich_repr__', '__setattr__', '__setstate__', '__signature__', '__sizeof__', '__slots__', '__str__', '__subclasshook__', '__weakref__', '_abc_impl', '_calculate_keys', '_check_field_type_mismatches', '_copy_and_set_values', '_from_response', '_get_text', '_get_value', '_iter', '_setattr_handler', 'automatic_function_calling_history', 'candidates', 'code_execution_result', 'construct', 'copy', 'create_time', 'dict', 'executable_code', 'from_orm', 'function_calls', 'json', 'model_computed_fields', 'model_config', 'model_construct', 'model_copy', 'model_dump', 'model_dump_json', 'model_extra', 'model_fields', 'model_fields_set', 'model_json_schema', 'model_parametrized_name', 'model_post_init', 'model_rebuild', 'model_validate', 'model_validate_json', 'model_validate_strings', 'model_version', 'parse_file', 'parse_obj', 'parse_raw', 'parsed', 'parts', 'prompt_feedback', 'response_id', 'schema', 'schema_json', 'sdk_http_response', 'text', 'to_json_dict', 'update_forward_refs', 'usage_metadata', 'validate']
+2025-11-22 11:10:07,352 - INFO - ✅ GEMINI NEW API RESPONSE: 'yeah for sure, I'm definitely down for lunch. actually I found this new spot nearby that's supposed ...' (126 chars)
+2025-11-22 11:10:07,352 - INFO - Humanization attempt 1/3
+2025-11-22 11:10:07,980 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:07,982 - INFO - Generated: 'yeah for sure, I'm definitely down for lunch. actually I found this new spot nearby that's supposed to have some insane tacos.' → 'i'm down for lunch, found this new place near us that's supposed to have really good tacos.'
+2025-11-22 11:10:07,982 - INFO - Attempt 1: Quality=1.00, IsHuman=True
+2025-11-22 11:10:07,982 - INFO - ✅ Perfect humanization achieved on attempt 1
+2025-11-22 11:10:07,982 - INFO - ✅ Humanization validated: 'yeah for sure, I'm definitely down for lunch. actually I found this new spot nearby that's supposed to have some insane tacos.' → 'i'm down for lunch, found this new place near us that's supposed to have really good tacos.'
+2025-11-22 11:10:07,982 - INFO - Final humanized: 'yeah for sure, I'm definitely down for lunch. actually I found this new spot nearby that's supposed to have some insane tacos.' → 'i'm down for lunch, found this new place near us that's supposed to have really good tacos.'
+2025-11-22 11:10:07,982 - INFO - Humanized: 'yeah for sure, I'm definitely down for lunch. actu...' → 'i'm down for lunch, found this new place near us t...'
+2025-11-22 11:10:07,982 - INFO - Engagement: 4.0/10, Response prob: 18%
+2025-11-22 11:10:07,982 - WARNING - ❌ balanced reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 18%/60% minimum
+2025-11-22 11:10:07,982 - WARNING - ❌ gemini reply FAILED hook validation:
+2025-11-22 11:10:07,982 - WARNING -    Hooks: 0, Response Prob: 18%
+2025-11-22 11:10:07,982 - WARNING -    Failures: Insufficient hooks: 0/2 minimum, Low response prob: 18%/60% minimum
+2025-11-22 11:10:07,982 - INFO - 📊 gemini scores: Q=2.0, N=2.0, AI=1.00, Style=0.0
+2025-11-22 11:10:07,983 - INFO - 🔄 Starting generation loop: max_regenerations=5, hook_validator=ACTIVE
+2025-11-22 11:10:07,983 - INFO - 📍 REGENERATION LOOP - Attempt 1/6
+2025-11-22 11:10:09,000 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:09,000 - INFO - groq generation successful (attempt 1, 1017ms)
+2025-11-22 11:10:09,000 - INFO - ✏️  Generated text (attempt 1): 'yeah sure! down for lunch. been craving that burger place you mentioned last tim...'
+2025-11-22 11:10:09,000 - INFO - 🎣 Calling hook validator for attempt 1...
+2025-11-22 11:10:09,000 - INFO - 🎣 DEBUG: Hook validator callback called for variant=balanced
+2025-11-22 11:10:09,000 - INFO - 🎣 DEBUG: Validating reply: 'yeah sure! down for lunch. been craving that burge...'
+2025-11-22 11:10:09,001 - INFO - Engagement: 8.3/10, Response prob: 53%
+2025-11-22 11:10:09,001 - WARNING - ❌ balanced reply FAILED validation: Insufficient hooks: 1/2 minimum, Low response prob: 53%/60% minimum
+2025-11-22 11:10:09,001 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=1
+2025-11-22 11:10:09,001 - INFO - 🎣 Hook validation result: passed=False, hooks=1
+2025-11-22 11:10:09,001 - WARNING - 🎣 Hook validation FAILED (attempt 1/6): Insufficient hooks: 1/2 minimum, Low response prob: 53%/60% minimum
+2025-11-22 11:10:09,001 - INFO - 🔄 NOT last attempt (regen=0, max=5), will add enforcement and continue...
+2025-11-22 11:10:09,001 - INFO - 🔄 Level 1 enforcement ADDED to prompt (length now: 6257 chars)
+2025-11-22 11:10:09,001 - INFO - 🔄 CONTINUING to attempt 2...
+2025-11-22 11:10:09,001 - INFO - 📍 REGENERATION LOOP - Attempt 2/6
+2025-11-22 11:10:09,738 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:09,738 - INFO - groq generation successful (attempt 1, 737ms)
+2025-11-22 11:10:09,739 - INFO - ✏️  Generated text (attempt 2): 'yeah let's do it! i know that place you mentioned last time is actually open now...'
+2025-11-22 11:10:09,739 - INFO - 🎣 Calling hook validator for attempt 2...
+2025-11-22 11:10:09,739 - INFO - 🎣 DEBUG: Hook validator callback called for variant=balanced
+2025-11-22 11:10:09,739 - INFO - 🎣 DEBUG: Validating reply: 'yeah let's do it! i know that place you mentioned ...'
+2025-11-22 11:10:09,739 - INFO - Engagement: 8.3/10, Response prob: 53%
+2025-11-22 11:10:09,739 - WARNING - ❌ balanced reply FAILED validation: Insufficient hooks: 1/2 minimum, Low response prob: 53%/60% minimum
+2025-11-22 11:10:09,739 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=1
+2025-11-22 11:10:09,739 - INFO - 🎣 Hook validation result: passed=False, hooks=1
+2025-11-22 11:10:09,739 - WARNING - 🎣 Hook validation FAILED (attempt 2/6): Insufficient hooks: 1/2 minimum, Low response prob: 53%/60% minimum
+2025-11-22 11:10:09,739 - INFO - 🔄 NOT last attempt (regen=1, max=5), will add enforcement and continue...
+2025-11-22 11:10:09,739 - INFO - 🔄 Level 2 enforcement ADDED to prompt (length now: 6437 chars)
+2025-11-22 11:10:09,739 - INFO - 🔄 CONTINUING to attempt 3...
+2025-11-22 11:10:09,739 - INFO - 📍 REGENERATION LOOP - Attempt 3/6
+2025-11-22 11:10:10,632 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:10,633 - INFO - groq generation successful (attempt 1, 630ms)
+2025-11-22 11:10:10,633 - INFO - ✏️  Generated text (attempt 3): 'yeah i'm down! actually found this spot on 3rd that does those crazy loaded frie...'
+2025-11-22 11:10:10,633 - INFO - 🎣 Calling hook validator for attempt 3...
+2025-11-22 11:10:10,633 - INFO - 🎣 DEBUG: Hook validator callback called for variant=balanced
+2025-11-22 11:10:10,633 - INFO - 🎣 DEBUG: Validating reply: 'yeah i'm down! actually found this spot on 3rd tha...'
+2025-11-22 11:10:10,633 - INFO - Engagement: 5.4/10, Response prob: 40%
+2025-11-22 11:10:10,633 - WARNING - ❌ balanced reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 40%/60% minimum
+2025-11-22 11:10:10,633 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=0
+2025-11-22 11:10:10,633 - INFO - 🎣 Hook validation result: passed=False, hooks=0
+2025-11-22 11:10:10,633 - WARNING - 🎣 Hook validation FAILED (attempt 3/6): Insufficient hooks: 0/2 minimum, Low response prob: 40%/60% minimum
+2025-11-22 11:10:10,633 - INFO - 🔄 NOT last attempt (regen=2, max=5), will add enforcement and continue...
+2025-11-22 11:10:10,633 - INFO - 🔄 Level 3 enforcement ADDED to prompt (length now: 6618 chars)
+2025-11-22 11:10:10,633 - INFO - 🔄 CONTINUING to attempt 4...
+2025-11-22 11:10:10,634 - INFO - 📍 REGENERATION LOOP - Attempt 4/6
+2025-11-22 11:10:11,236 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-22 11:10:11,237 - INFO - Retrying request to /openai/v1/chat/completions in 7.000000 seconds
+2025-11-22 11:10:19,307 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:19,308 - INFO - groq generation successful (attempt 1, 8304ms)
+2025-11-22 11:10:19,308 - INFO - ✏️  Generated text (attempt 4): 'yeah definitely! been craving that place we went last time actually - they still...'
+2025-11-22 11:10:19,308 - INFO - 🎣 Calling hook validator for attempt 4...
+2025-11-22 11:10:19,308 - INFO - 🎣 DEBUG: Hook validator callback called for variant=balanced
+2025-11-22 11:10:19,308 - INFO - 🎣 DEBUG: Validating reply: 'yeah definitely! been craving that place we went l...'
+2025-11-22 11:10:19,309 - INFO - Engagement: 5.1/10, Response prob: 29%
+2025-11-22 11:10:19,309 - WARNING - ❌ balanced reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 29%/60% minimum
+2025-11-22 11:10:19,309 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=0
+2025-11-22 11:10:19,309 - INFO - 🎣 Hook validation result: passed=False, hooks=0
+2025-11-22 11:10:19,309 - WARNING - 🎣 Hook validation FAILED (attempt 4/6): Insufficient hooks: 0/2 minimum, Low response prob: 29%/60% minimum
+2025-11-22 11:10:19,309 - INFO - 🔄 NOT last attempt (regen=3, max=5), will add enforcement and continue...
+2025-11-22 11:10:19,309 - INFO - 🔄 Level 4 enforcement ADDED to prompt (length now: 6799 chars)
+2025-11-22 11:10:19,309 - INFO - 🔄 CONTINUING to attempt 5...
+2025-11-22 11:10:19,309 - INFO - 📍 REGENERATION LOOP - Attempt 5/6
+2025-11-22 11:10:19,672 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-22 11:10:19,672 - INFO - Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2025-11-22 11:10:21,665 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:21,666 - INFO - groq generation successful (attempt 1, 2357ms)
+2025-11-22 11:10:21,666 - INFO - ✏️  Generated text (attempt 5): 'yeah i'm down! was literally just thinking about that thai spot we talked about ...'
+2025-11-22 11:10:21,666 - INFO - 🎣 Calling hook validator for attempt 5...
+2025-11-22 11:10:21,667 - INFO - 🎣 DEBUG: Hook validator callback called for variant=balanced
+2025-11-22 11:10:21,667 - INFO - 🎣 DEBUG: Validating reply: 'yeah i'm down! was literally just thinking about t...'
+2025-11-22 11:10:21,667 - INFO - Engagement: 7.9/10, Response prob: 50%
+2025-11-22 11:10:21,667 - WARNING - ❌ balanced reply FAILED validation: Insufficient hooks: 1/2 minimum, Low response prob: 50%/60% minimum
+2025-11-22 11:10:21,667 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=1
+2025-11-22 11:10:21,667 - INFO - 🎣 Hook validation result: passed=False, hooks=1
+2025-11-22 11:10:21,667 - WARNING - 🎣 Hook validation FAILED (attempt 5/6): Insufficient hooks: 1/2 minimum, Low response prob: 50%/60% minimum
+2025-11-22 11:10:21,667 - INFO - 🔄 NOT last attempt (regen=4, max=5), will add enforcement and continue...
+2025-11-22 11:10:21,667 - INFO - 🔄 Level 5 enforcement ADDED to prompt (length now: 6980 chars)
+2025-11-22 11:10:21,667 - INFO - 🔄 CONTINUING to attempt 6...
+2025-11-22 11:10:21,667 - INFO - 📍 REGENERATION LOOP - Attempt 6/6
+2025-11-22 11:10:22,590 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-22 11:10:22,590 - INFO - Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2025-11-22 11:10:24,801 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:24,804 - INFO - groq generation successful (attempt 1, 3137ms)
+2025-11-22 11:10:24,804 - INFO - ✏️  Generated text (attempt 6): 'yeah totally down! been craving that sandwich spot we hit last time - you still ...'
+2025-11-22 11:10:24,804 - INFO - 🎣 Calling hook validator for attempt 6...
+2025-11-22 11:10:24,804 - INFO - 🎣 DEBUG: Hook validator callback called for variant=balanced
+2025-11-22 11:10:24,804 - INFO - 🎣 DEBUG: Validating reply: 'yeah totally down! been craving that sandwich spot...'
+2025-11-22 11:10:24,805 - INFO - Engagement: 4.9/10, Response prob: 16%
+2025-11-22 11:10:24,805 - WARNING - ❌ balanced reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 16%/60% minimum
+2025-11-22 11:10:24,805 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=0
+2025-11-22 11:10:24,805 - INFO - 🎣 Hook validation result: passed=False, hooks=0
+2025-11-22 11:10:24,805 - WARNING - 🎣 Hook validation FAILED (attempt 6/6): Insufficient hooks: 0/2 minimum, Low response prob: 16%/60% minimum
+2025-11-22 11:10:24,805 - ERROR - ❌ Last attempt 6 - no more regenerations, accepting hookless reply
+2025-11-22 11:10:24,805 - INFO - Generation 6: Quality = 6.5/10
+2025-11-22 11:10:24,805 - INFO - ✅ Quality threshold met (6.5 >= 6.0)
+2025-11-22 11:10:24,805 - INFO - Humanization attempt 1/3
+2025-11-22 11:10:26,034 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:26,035 - INFO - Generated: 'yeah totally down! been craving that sandwich spot we hit last time - you still ordering that ridiculous double stack or you finally gonna let me pick something normal for once' → 'yeah i'm so down for that sandwich spot, been thinking about it. you gonna get that crazy double stack again or can we get something normal for once?'
+2025-11-22 11:10:26,035 - INFO - Attempt 1: Quality=1.00, IsHuman=True
+2025-11-22 11:10:26,035 - INFO - ✅ Perfect humanization achieved on attempt 1
+2025-11-22 11:10:26,035 - INFO - ✅ Humanization validated: 'yeah totally down! been craving that sandwich spot we hit last time - you still ordering that ridiculous double stack or you finally gonna let me pick something normal for once' → 'yeah i'm so down for that sandwich spot, been thinking about it. you gonna get that crazy double stack again or can we get something normal for once?'
+2025-11-22 11:10:26,035 - INFO - Final humanized: 'yeah totally down! been craving that sandwich spot we hit last time - you still ordering that ridiculous double stack or you finally gonna let me pick something normal for once' → 'yeah i'm so down for that sandwich spot, been thinking about it. you gonna get that crazy double stack again or can we get something normal for once?'
+2025-11-22 11:10:26,035 - INFO - Humanized: 'yeah totally down! been craving that sandwich spot...' → 'yeah i'm so down for that sandwich spot, been thin...'
+2025-11-22 11:10:26,035 - INFO - Engagement: 4.9/10, Response prob: 27%
+2025-11-22 11:10:26,035 - WARNING - ❌ balanced reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 27%/60% minimum
+2025-11-22 11:10:26,035 - WARNING - ❌ groq reply FAILED hook validation:
+2025-11-22 11:10:26,036 - WARNING -    Hooks: 0, Response Prob: 27%
+2025-11-22 11:10:26,036 - WARNING -    Failures: Insufficient hooks: 0/2 minimum, Low response prob: 27%/60% minimum
+2025-11-22 11:10:26,036 - INFO - 📊 groq scores: Q=2.0, N=2.0, AI=1.00, Style=0.0
+2025-11-22 11:10:26,036 - INFO - 🎯 Selected: Score: 1.2 | Model: gemini | Quality: 2.0 | AI-free: 0% | ⚠️ Below quality threshold
+2025-11-22 11:10:26,036 - INFO - Engagement: 4.0/10, Response prob: 18%
+2025-11-22 11:10:26,036 - INFO - ✅ Message has 2 hooks, injection not needed
+2025-11-22 11:10:26,036 - INFO - ✅ Reply is acceptable, no injection needed
+2025-11-22 11:10:26,036 - INFO - ✅ Reply acceptable (18%), no injection needed
+2025-11-22 11:10:26,036 - INFO - 🎯 Generating bold variant with quality gates
+2025-11-22 11:10:26,036 - INFO - 🎯 Building advanced bold prompt
+2025-11-22 11:10:26,036 - INFO - ✅ Prompt built: 3771 tokens, confidence 0.70
+2025-11-22 11:10:26,036 - INFO - 🔵 GEMINI NEW CLIENT API CALL - Model: gemini-2.5-flash, Prompt: 15089 chars
+2025-11-22 11:10:26,036 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-22 11:10:36,918 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-22 11:10:36,921 - INFO - 🔍 DEBUG: Response type: <class 'google.genai.types.GenerateContentResponse'>
+2025-11-22 11:10:36,921 - INFO - 🔍 DEBUG: Response dir: ['__abstractmethods__', '__annotations__', '__class__', '__class_getitem__', '__class_vars__', '__copy__', '__deepcopy__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__fields__', '__fields_set__', '__format__', '__ge__', '__get_pydantic_core_schema__', '__get_pydantic_json_schema__', '__getattr__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__iter__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__pretty__', '__private_attributes__', '__pydantic_complete__', '__pydantic_computed_fields__', '__pydantic_core_schema__', '__pydantic_custom_init__', '__pydantic_decorators__', '__pydantic_extra__', '__pydantic_fields__', '__pydantic_fields_set__', '__pydantic_generic_metadata__', '__pydantic_init_subclass__', '__pydantic_on_complete__', '__pydantic_parent_namespace__', '__pydantic_post_init__', '__pydantic_private__', '__pydantic_root_model__', '__pydantic_serializer__', '__pydantic_setattr_handlers__', '__pydantic_validator__', '__reduce__', '__reduce_ex__', '__replace__', '__repr__', '__repr_args__', '__repr_name__', '__repr_recursion__', '__repr_str__', '__rich_repr__', '__setattr__', '__setstate__', '__signature__', '__sizeof__', '__slots__', '__str__', '__subclasshook__', '__weakref__', '_abc_impl', '_calculate_keys', '_check_field_type_mismatches', '_copy_and_set_values', '_from_response', '_get_text', '_get_value', '_iter', '_setattr_handler', 'automatic_function_calling_history', 'candidates', 'code_execution_result', 'construct', 'copy', 'create_time', 'dict', 'executable_code', 'from_orm', 'function_calls', 'json', 'model_computed_fields', 'model_config', 'model_construct', 'model_copy', 'model_dump', 'model_dump_json', 'model_extra', 'model_fields', 'model_fields_set', 'model_json_schema', 'model_parametrized_name', 'model_post_init', 'model_rebuild', 'model_validate', 'model_validate_json', 'model_validate_strings', 'model_version', 'parse_file', 'parse_obj', 'parse_raw', 'parsed', 'parts', 'prompt_feedback', 'response_id', 'schema', 'schema_json', 'sdk_http_response', 'text', 'to_json_dict', 'update_forward_refs', 'usage_metadata', 'validate']
+2025-11-22 11:10:36,921 - INFO - ✅ GEMINI NEW API RESPONSE: 'yeah totally down for lunch, been meaning to catch up with you. guess what happened with that thing ...' (153 chars)
+2025-11-22 11:10:36,921 - INFO - Humanization attempt 1/3
+2025-11-22 11:10:37,896 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:37,897 - INFO - Generated: 'yeah totally down for lunch, been meaning to catch up with you. guess what happened with that thing we talked about last week. what days are good for you' → 'so yeah i'm down for lunch, been meaning to catch up. you won't believe what happened with that thing we talked about last week. what days work for you?'
+2025-11-22 11:10:37,897 - INFO - Attempt 1: Quality=1.00, IsHuman=True
+2025-11-22 11:10:37,897 - INFO - ✅ Perfect humanization achieved on attempt 1
+2025-11-22 11:10:37,897 - INFO - ✅ Humanization validated: 'yeah totally down for lunch, been meaning to catch up with you. guess what happened with that thing we talked about last week. what days are good for you' → 'so yeah i'm down for lunch, been meaning to catch up. you won't believe what happened with that thing we talked about last week. what days work for you?'
+2025-11-22 11:10:37,897 - INFO - Final humanized: 'yeah totally down for lunch, been meaning to catch up with you. guess what happened with that thing we talked about last week. what days are good for you' → 'so yeah i'm down for lunch, been meaning to catch up. you won't believe what happened with that thing we talked about last week. what days work for you?'
+2025-11-22 11:10:37,897 - INFO - Humanized: 'yeah totally down for lunch, been meaning to catch...' → 'so yeah i'm down for lunch, been meaning to catch ...'
+2025-11-22 11:10:37,897 - INFO - Engagement: 8.7/10, Response prob: 55%
+2025-11-22 11:10:37,897 - WARNING - ❌ bold reply FAILED validation: Low response prob: 55%/70% minimum
+2025-11-22 11:10:37,897 - WARNING - ❌ gemini reply FAILED hook validation:
+2025-11-22 11:10:37,897 - WARNING -    Hooks: 2, Response Prob: 55%
+2025-11-22 11:10:37,897 - WARNING -    Failures: Low response prob: 55%/70% minimum
+2025-11-22 11:10:37,897 - INFO - 📊 gemini scores: Q=2.0, N=2.0, AI=1.00, Style=0.0
+2025-11-22 11:10:37,897 - INFO - 🔄 Starting generation loop: max_regenerations=5, hook_validator=ACTIVE
+2025-11-22 11:10:37,897 - INFO - 📍 REGENERATION LOOP - Attempt 1/6
+2025-11-22 11:10:40,224 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:40,224 - INFO - groq generation successful (attempt 1, 2326ms)
+2025-11-22 11:10:40,224 - INFO - ✏️  Generated text (attempt 1): 'yeah i'm down! been craving that place we went last time where you couldn't fini...'
+2025-11-22 11:10:40,224 - INFO - 🎣 Calling hook validator for attempt 1...
+2025-11-22 11:10:40,224 - INFO - 🎣 DEBUG: Hook validator callback called for variant=bold
+2025-11-22 11:10:40,224 - INFO - 🎣 DEBUG: Validating reply: 'yeah i'm down! been craving that place we went las...'
+2025-11-22 11:10:40,224 - INFO - Engagement: 5.7/10, Response prob: 42%
+2025-11-22 11:10:40,224 - WARNING - ❌ bold reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 42%/70% minimum
+2025-11-22 11:10:40,224 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=0
+2025-11-22 11:10:40,224 - INFO - 🎣 Hook validation result: passed=False, hooks=0
+2025-11-22 11:10:40,224 - WARNING - 🎣 Hook validation FAILED (attempt 1/6): Insufficient hooks: 0/2 minimum, Low response prob: 42%/70% minimum
+2025-11-22 11:10:40,224 - INFO - 🔄 NOT last attempt (regen=0, max=5), will add enforcement and continue...
+2025-11-22 11:10:40,224 - INFO - 🔄 Level 1 enforcement ADDED to prompt (length now: 6433 chars)
+2025-11-22 11:10:40,224 - INFO - 🔄 CONTINUING to attempt 2...
+2025-11-22 11:10:40,224 - INFO - 📍 REGENERATION LOOP - Attempt 2/6
+2025-11-22 11:10:41,516 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:41,518 - INFO - groq generation successful (attempt 1, 1293ms)
+2025-11-22 11:10:41,519 - INFO - ✏️  Generated text (attempt 2): 'down! btw remember when you said you hate that sushi spot by your work? i just t...'
+2025-11-22 11:10:41,519 - INFO - 🎣 Calling hook validator for attempt 2...
+2025-11-22 11:10:41,519 - INFO - 🎣 DEBUG: Hook validator callback called for variant=bold
+2025-11-22 11:10:41,519 - INFO - 🎣 DEBUG: Validating reply: 'down! btw remember when you said you hate that sus...'
+2025-11-22 11:10:41,519 - INFO - Engagement: 9.3/10, Response prob: 78%
+2025-11-22 11:10:41,519 - WARNING - ❌ bold reply FAILED validation: Insufficient hooks: 1/2 minimum
+2025-11-22 11:10:41,519 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=1
+2025-11-22 11:10:41,519 - INFO - 🎣 Hook validation result: passed=False, hooks=1
+2025-11-22 11:10:41,519 - WARNING - 🎣 Hook validation FAILED (attempt 2/6): Insufficient hooks: 1/2 minimum
+2025-11-22 11:10:41,519 - INFO - 🔄 NOT last attempt (regen=1, max=5), will add enforcement and continue...
+2025-11-22 11:10:41,519 - INFO - 🔄 Level 2 enforcement ADDED to prompt (length now: 6613 chars)
+2025-11-22 11:10:41,519 - INFO - 🔄 CONTINUING to attempt 3...
+2025-11-22 11:10:41,519 - INFO - 📍 REGENERATION LOOP - Attempt 3/6
+2025-11-22 11:10:42,258 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:42,258 - INFO - groq generation successful (attempt 1, 739ms)
+2025-11-22 11:10:42,258 - INFO - ✏️  Generated text (attempt 3): 'down for sure, but bet you can't guess where i just saw your exact lunch order b...'
+2025-11-22 11:10:42,258 - INFO - 🎣 Calling hook validator for attempt 3...
+2025-11-22 11:10:42,258 - INFO - 🎣 DEBUG: Hook validator callback called for variant=bold
+2025-11-22 11:10:42,258 - INFO - 🎣 DEBUG: Validating reply: 'down for sure, but bet you can't guess where i jus...'
+2025-11-22 11:10:42,258 - INFO - Engagement: 7.7/10, Response prob: 47%
+2025-11-22 11:10:42,258 - WARNING - ❌ bold reply FAILED validation: Insufficient hooks: 1/2 minimum, Low response prob: 47%/70% minimum
+2025-11-22 11:10:42,258 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=1
+2025-11-22 11:10:42,258 - INFO - 🎣 Hook validation result: passed=False, hooks=1
+2025-11-22 11:10:42,258 - WARNING - 🎣 Hook validation FAILED (attempt 3/6): Insufficient hooks: 1/2 minimum, Low response prob: 47%/70% minimum
+2025-11-22 11:10:42,258 - INFO - 🔄 NOT last attempt (regen=2, max=5), will add enforcement and continue...
+2025-11-22 11:10:42,258 - INFO - 🔄 Level 3 enforcement ADDED to prompt (length now: 6794 chars)
+2025-11-22 11:10:42,259 - INFO - 🔄 CONTINUING to attempt 4...
+2025-11-22 11:10:42,259 - INFO - 📍 REGENERATION LOOP - Attempt 4/6
+2025-11-22 11:10:43,509 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:43,510 - INFO - groq generation successful (attempt 1, 985ms)
+2025-11-22 11:10:43,510 - INFO - ✏️  Generated text (attempt 4): 'yeah down! been craving that place we went that you swore was the worst but i se...'
+2025-11-22 11:10:43,510 - INFO - 🎣 Calling hook validator for attempt 4...
+2025-11-22 11:10:43,510 - INFO - 🎣 DEBUG: Hook validator callback called for variant=bold
+2025-11-22 11:10:43,510 - INFO - 🎣 DEBUG: Validating reply: 'yeah down! been craving that place we went that yo...'
+2025-11-22 11:10:43,510 - INFO - Engagement: 5.7/10, Response prob: 42%
+2025-11-22 11:10:43,510 - WARNING - ❌ bold reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 42%/70% minimum
+2025-11-22 11:10:43,510 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=0
+2025-11-22 11:10:43,510 - INFO - 🎣 Hook validation result: passed=False, hooks=0
+2025-11-22 11:10:43,510 - WARNING - 🎣 Hook validation FAILED (attempt 4/6): Insufficient hooks: 0/2 minimum, Low response prob: 42%/70% minimum
+2025-11-22 11:10:43,510 - INFO - 🔄 NOT last attempt (regen=3, max=5), will add enforcement and continue...
+2025-11-22 11:10:43,510 - INFO - 🔄 Level 4 enforcement ADDED to prompt (length now: 6975 chars)
+2025-11-22 11:10:43,510 - INFO - 🔄 CONTINUING to attempt 5...
+2025-11-22 11:10:43,510 - INFO - 📍 REGENERATION LOOP - Attempt 5/6
+2025-11-22 11:10:44,124 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:44,125 - INFO - groq generation successful (attempt 1, 600ms)
+2025-11-22 11:10:44,125 - INFO - ✏️  Generated text (attempt 5): 'yeah definitely hungry and you won't believe who i saw at that deli you love whe...'
+2025-11-22 11:10:44,125 - INFO - 🎣 Calling hook validator for attempt 5...
+2025-11-22 11:10:44,125 - INFO - 🎣 DEBUG: Hook validator callback called for variant=bold
+2025-11-22 11:10:44,125 - INFO - 🎣 DEBUG: Validating reply: 'yeah definitely hungry and you won't believe who i...'
+2025-11-22 11:10:44,125 - INFO - Engagement: 8.0/10, Response prob: 46%
+2025-11-22 11:10:44,125 - WARNING - ❌ bold reply FAILED validation: Insufficient hooks: 1/2 minimum, Low response prob: 46%/70% minimum
+2025-11-22 11:10:44,125 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=1
+2025-11-22 11:10:44,125 - INFO - 🎣 Hook validation result: passed=False, hooks=1
+2025-11-22 11:10:44,125 - WARNING - 🎣 Hook validation FAILED (attempt 5/6): Insufficient hooks: 1/2 minimum, Low response prob: 46%/70% minimum
+2025-11-22 11:10:44,125 - INFO - 🔄 NOT last attempt (regen=4, max=5), will add enforcement and continue...
+2025-11-22 11:10:44,125 - INFO - 🔄 Level 5 enforcement ADDED to prompt (length now: 7156 chars)
+2025-11-22 11:10:44,125 - INFO - 🔄 CONTINUING to attempt 6...
+2025-11-22 11:10:44,125 - INFO - 📍 REGENERATION LOOP - Attempt 6/6
+2025-11-22 11:10:45,057 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:45,057 - INFO - groq generation successful (attempt 1, 527ms)
+2025-11-22 11:10:45,057 - INFO - ✏️  Generated text (attempt 6): 'yeah totally down! bet you're already thinking about that thai place we talked a...'
+2025-11-22 11:10:45,057 - INFO - 🎣 Calling hook validator for attempt 6...
+2025-11-22 11:10:45,057 - INFO - 🎣 DEBUG: Hook validator callback called for variant=bold
+2025-11-22 11:10:45,057 - INFO - 🎣 DEBUG: Validating reply: 'yeah totally down! bet you're already thinking abo...'
+2025-11-22 11:10:45,057 - INFO - Engagement: 8.2/10, Response prob: 52%
+2025-11-22 11:10:45,057 - WARNING - ❌ bold reply FAILED validation: Insufficient hooks: 1/2 minimum, Low response prob: 52%/70% minimum
+2025-11-22 11:10:45,057 - INFO - 🎣 DEBUG: Validation result: passed=False, hooks=1
+2025-11-22 11:10:45,057 - INFO - 🎣 Hook validation result: passed=False, hooks=1
+2025-11-22 11:10:45,057 - WARNING - 🎣 Hook validation FAILED (attempt 6/6): Insufficient hooks: 1/2 minimum, Low response prob: 52%/70% minimum
+2025-11-22 11:10:45,058 - ERROR - ❌ Last attempt 6 - no more regenerations, accepting hookless reply
+2025-11-22 11:10:45,058 - INFO - Generation 6: Quality = 6.0/10
+2025-11-22 11:10:45,058 - INFO - ✅ Quality threshold met (6.0 >= 5.5)
+2025-11-22 11:10:45,058 - INFO - Humanization attempt 1/3
+2025-11-22 11:10:45,765 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:45,766 - INFO - Generated: 'yeah totally down! bet you're already thinking about that thai place we talked about last week right? you still on that spicy food kick or what' → 'yeah i'm so down, you thinking about that thai place still? you still into spicy food?'
+2025-11-22 11:10:45,766 - INFO - Attempt 1: Quality=1.00, IsHuman=True
+2025-11-22 11:10:45,766 - INFO - ✅ Perfect humanization achieved on attempt 1
+2025-11-22 11:10:45,766 - INFO - ✅ Humanization validated: 'yeah totally down! bet you're already thinking about that thai place we talked about last week right? you still on that spicy food kick or what' → 'yeah i'm so down, you thinking about that thai place still? you still into spicy food?'
+2025-11-22 11:10:45,766 - INFO - Final humanized: 'yeah totally down! bet you're already thinking about that thai place we talked about last week right? you still on that spicy food kick or what' → 'yeah i'm so down, you thinking about that thai place still? you still into spicy food?'
+2025-11-22 11:10:45,766 - INFO - Humanized: 'yeah totally down! bet you're already thinking abo...' → 'yeah i'm so down, you thinking about that thai pla...'
+2025-11-22 11:10:45,766 - INFO - Engagement: 4.9/10, Response prob: 26%
+2025-11-22 11:10:45,766 - WARNING - ❌ bold reply FAILED validation: Insufficient hooks: 0/2 minimum, Low response prob: 26%/70% minimum
+2025-11-22 11:10:45,766 - WARNING - ❌ groq reply FAILED hook validation:
+2025-11-22 11:10:45,766 - WARNING -    Hooks: 0, Response Prob: 26%
+2025-11-22 11:10:45,766 - WARNING -    Failures: Insufficient hooks: 0/2 minimum, Low response prob: 26%/70% minimum
+2025-11-22 11:10:45,766 - INFO - 📊 groq scores: Q=2.0, N=2.0, AI=1.00, Style=0.0
+2025-11-22 11:10:45,766 - INFO - 🎯 Selected: Score: 1.2 | Model: gemini | Quality: 2.0 | AI-free: 0% | ⚠️ Below quality threshold
+2025-11-22 11:10:45,767 - INFO - Engagement: 8.7/10, Response prob: 55%
+2025-11-22 11:10:45,767 - INFO - ✅ Message has 6 hooks, injection not needed
+2025-11-22 11:10:45,767 - INFO - ✅ Reply is acceptable, no injection needed
+2025-11-22 11:10:45,767 - INFO - ✅ Reply acceptable (55%), no injection needed
+2025-11-22 11:10:45,767 - WARNING - ⚠️  SAFE: Below quality threshold (using best available)
+2025-11-22 11:10:45,767 - WARNING - ⚠️  BALANCED: Below quality threshold (using best available)
+2025-11-22 11:10:45,767 - WARNING - ⚠️  BOLD: Below quality threshold (using best available)
+2025-11-22 11:10:45,767 - INFO - 🎉 All variants generated successfully (parallel execution)
+2025-11-22 11:10:45,768 - INFO - ================================================================================
+2025-11-22 11:10:45,768 - INFO - ✅ Reply Generation Complete
+2025-11-22 11:10:45,768 - INFO -    Time: 84.43s
+2025-11-22 11:10:45,768 - INFO -    Overall Quality: 2.0/10
+2025-11-22 11:10:45,768 - INFO -    Quality Gates Passed: 0/3
+2025-11-22 11:10:45,768 - INFO -    Safe: 2.0/10 ⚠️
+2025-11-22 11:10:45,768 - INFO -    Balanced: 2.0/10 ⚠️
+2025-11-22 11:10:45,768 - INFO -    Bold: 2.0/10 ⚠️
+2025-11-22 11:10:45,768 - INFO - ================================================================================
+2025-11-22 11:10:45,804 - INFO - Advanced Humanizer initialized with validation
+2025-11-22 11:10:45,805 - INFO - Humanization attempt 1/3
+2025-11-22 11:10:46,466 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:46,466 - INFO - Generated: 'yeah lunch sounds good. i was just thinking about that sandwich place we went to last time.' → 'yeah lunch is a good idea, i was just thinking about that sandwich place we went to last time.'
+2025-11-22 11:10:46,467 - INFO - Attempt 1: Quality=1.00, IsHuman=True
+2025-11-22 11:10:46,467 - INFO - ✅ Perfect humanization achieved on attempt 1
+2025-11-22 11:10:46,467 - INFO - ✅ Humanization validated: 'yeah lunch sounds good. i was just thinking about that sandwich place we went to last time.' → 'yeah lunch is a good idea, i was just thinking about that sandwich place we went to last time.'
+2025-11-22 11:10:46,467 - INFO - Final humanized: 'yeah lunch sounds good. i was just thinking about that sandwich place we went to last time.' → 'yeah lunch is a good idea, i was just thinking about that sandwich place we went to last time.'
+2025-11-22 11:10:46,467 - INFO - Humanization attempt 1/3
+2025-11-22 11:10:46,819 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:46,820 - INFO - Generated: 'i'm down for lunch, found this new place near us that's supposed to have really good tacos.' → 'i'm down for lunch, found this new place near us that's supposed to have really good tacos.'
+2025-11-22 11:10:46,820 - INFO - Attempt 1: Quality=1.00, IsHuman=True
+2025-11-22 11:10:46,820 - INFO - ✅ Perfect humanization achieved on attempt 1
+2025-11-22 11:10:46,820 - INFO - ✅ Humanization validated: 'i'm down for lunch, found this new place near us that's supposed to have really good tacos.' → 'i'm down for lunch, found this new place near us that's supposed to have really good tacos.'
+2025-11-22 11:10:46,820 - INFO - Humanization attempt 1/3
+2025-11-22 11:10:47,218 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-22 11:10:47,219 - INFO - Generated: 'so yeah i'm down for lunch, been meaning to catch up. you won't believe what happened with that thing we talked about last week. what days work for you?' → 'so i'm down for lunch, been meaning to catch up. you won't believe what happened with that thing we talked about last week. what days work for you?'
+2025-11-22 11:10:47,219 - INFO - Attempt 1: Quality=1.00, IsHuman=True
+2025-11-22 11:10:47,219 - INFO - ✅ Perfect humanization achieved on attempt 1
+2025-11-22 11:10:47,219 - INFO - ✅ Humanization validated: 'so yeah i'm down for lunch, been meaning to catch up. you won't believe what happened with that thing we talked about last week. what days work for you?' → 'so i'm down for lunch, been meaning to catch up. you won't believe what happened with that thing we talked about last week. what days work for you?'
+2025-11-22 11:10:47,219 - INFO - Final humanized: 'so yeah i'm down for lunch, been meaning to catch up. you won't believe what happened with that thing we talked about last week. what days work for you?' → 'so i'm down for lunch, been meaning to catch up. you won't believe what happened with that thing we talked about last week. what days work for you?'
+2025-11-22 11:10:47,220 - INFO - ✅ Hook-based engagement scorer initialized
+2025-11-22 11:10:47,220 - INFO - ReplyScorer initialized with 5 dimensions
+2025-11-22 11:10:47,220 - INFO - Scoring safe reply
+2025-11-22 11:10:47,221 - INFO - Engagement: 4.0/10, Response prob: 18%
+2025-11-22 11:10:47,221 - INFO - 🎣 Hook-based score: 18% (hooks: 2)
+2025-11-22 11:10:47,221 - INFO - Score complete: 7.1/10 score (18% reply chance, 68% confidence)
+2025-11-22 11:10:47,222 - INFO - Scoring balanced reply
+2025-11-22 11:10:47,222 - INFO - Engagement: 4.0/10, Response prob: 18%
+2025-11-22 11:10:47,222 - INFO - 🎣 Hook-based score: 18% (hooks: 2)
+2025-11-22 11:10:47,222 - INFO - Score complete: 6.9/10 score (18% reply chance, 68% confidence)
+2025-11-22 11:10:47,222 - INFO - Scoring bold reply
+2025-11-22 11:10:47,222 - INFO - Engagement: 8.7/10, Response prob: 55%
+2025-11-22 11:10:47,222 - INFO - 🎣 Hook-based score: 55% (hooks: 6)
+2025-11-22 11:10:47,222 - INFO - Score complete: 6.8/10 score (55% reply chance, 69% confidence)
+2025-11-22 11:10:47,603 - INFO - ✅ All modules imported successfully
+2025-11-22 11:11:04,442 - INFO - ✅ All modules imported successfully
+2025-11-22 11:11:04,446 - INFO - Database initialized at /Users/bigjib/PROJECT FOLDER/reply-genius/reply_genius.db
+2025-11-22 11:11:04,447 - INFO - ✅ Database and Context Engine initialized
+  Stopping...

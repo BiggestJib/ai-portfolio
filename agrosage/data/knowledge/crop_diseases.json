@@ -1,0 +1,115 @@
+[
+  {
+    "id": "tomato_early_blight",
+    "name": "Tomato Early Blight",
+    "category": "crop_disease",
+    "affected_species": [
+      "tomato"
+    ],
+    "cause": "Fungal infection (Alternaria solani)",
+    "symptoms": [
+      "Dark brown spots with concentric rings on older leaves",
+      "Yellowing around spots",
+      "Spots may have yellow halo"
+    ],
+    "treatments": {
+      "organic": [
+        "Remove affected leaves immediately",
+        "Apply neem oil spray (5ml per liter water)",
+        "Use copper-based organic fungicide",
+        "Improve air circulation between plants",
+        "Mulch around base"
+      ],
+      "chemical": [
+        "Apply Mancozeb 75% WP (2g per liter water)",
+        "Or Chlorothalonil 500g/L (2ml per liter)",
+        "Spray every 7-10 days",
+        "Alternate fungicides to prevent resistance"
+      ]
+    },
+    "prevention": [
+      "Use drip irrigation instead of overhead watering",
+      "Mulch around plants",
+      "Practice crop rotation (3-4 year cycle)",
+      "Plant resistant varieties like 'Mountain Fresh'",
+      "Stake plants properly"
+    ],
+    "severity": "medium",
+    "is_contagious": true,
+    "weather_advice": "Spray early morning or late evening, avoid spraying during rain or high humidity"
+  },
+  {
+    "id": "maize_streak_virus",
+    "name": "Maize Streak Virus",
+    "category": "crop_disease",
+    "affected_species": [
+      "maize",
+      "corn"
+    ],
+    "cause": "Viral infection spread by leafhoppers (Cicadulina species)",
+    "symptoms": [
+      "Yellow streaks running parallel to leaf veins",
+      "Stunted growth",
+      "Reduced yield by up to 100% in severe cases",
+      "Leaves may appear mottled"
+    ],
+    "treatments": {
+      "organic": [
+        "Remove and burn infected plants immediately",
+        "Use neem extract to control leafhopper population",
+        "Spray every 5 days"
+      ],
+      "chemical": [
+        "Use systemic insecticides like Imidacloprid 200g/L (1ml per liter)",
+        "Spray every 14 days during early growth stages"
+      ]
+    },
+    "prevention": [
+      "Plant early in season to avoid peak leafhopper population",
+      "Use virus-resistant varieties like 'TZMSR-W'",
+      "Control weeds that harbor leafhoppers",
+      "Use insecticidal sprays preventively from 2 weeks after planting"
+    ],
+    "severity": "high",
+    "is_contagious": true,
+    "weather_advice": "Spray insecticides in morning when leafhoppers are less active"
+  },
+  {
+    "id": "potato_late_blight",
+    "name": "Potato Late Blight",
+    "category": "crop_disease",
+    "affected_species": [
+      "potato"
+    ],
+    "cause": "Oomycete pathogen (Phytophthora infestans)",
+    "symptoms": [
+      "Dark water-soaked spots on leaves",
+      "White fuzzy growth on undersides",
+      "Entire plant can collapse within days",
+      "Tubers develop brown rot"
+    ],
+    "treatments": {
+      "organic": [
+        "Copper-based fungicides (Bordeaux mixture 1%)",
+        "Remove infected foliage immediately",
+        "Ensure good air circulation"
+      ],
+      "chemical": [
+        "Metalaxyl + Mancozeb (Ridomil Gold 2g/L)",
+        "Or Cymoxanil + Mancozeb (Curzate 2g/L)",
+        "Spray preventively every 7 days in wet season"
+      ]
+    },
+    "prevention": [
+      "Plant certified disease-free seed potatoes",
+      "Hill soil around plants",
+      "Avoid overhead irrigation",
+      "Harvest in dry weather",
+      "Cure tubers before storage"
+    ],
+    "severity": "critical",
+    "is_contagious": true,
+    "requires_immediate_vet": false,
+    "weather_advice": "Disease explodes during cool (15-20°C) humid conditions"
+  }
+]

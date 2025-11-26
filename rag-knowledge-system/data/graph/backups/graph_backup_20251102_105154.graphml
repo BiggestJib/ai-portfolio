@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="added_at" attr.type="string"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d3" for="edge" attr.name="predicate" attr.type="string"/>
+<key id="d2" for="edge" attr.name="label" attr.type="string"/>
+<key id="d1" for="node" attr.name="added_at" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="Albert Einstein">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:48:51.300448</data>
+</node>
+<node id="Germany">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:48:51.300456</data>
+</node>
+<node id="Theory of Relativity">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:48:51.300462</data>
+</node>
+<node id="Physics Theory">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:48:51.300467</data>
+</node>
+<node id="Europe">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:48:51.300471</data>
+</node>
+<node id="Python">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:48:51.300474</data>
+</node>
+<node id="Guido van Rossum">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:48:51.300476</data>
+</node>
+<node id="Programming Language">
+  <data key="d0">entity</data>
+  <data key="d1">2025-11-02T10:48:51.300479</data>
+</node>
+<edge source="Albert Einstein" target="Germany" id="0">
+  <data key="d2">born_in</data>
+  <data key="d3">born_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:48:51.300457</data>
+</edge>
+<edge source="Albert Einstein" target="Theory of Relativity" id="0">
+  <data key="d2">developed</data>
+  <data key="d3">developed</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:48:51.300463</data>
+</edge>
+<edge source="Germany" target="Europe" id="0">
+  <data key="d2">located_in</data>
+  <data key="d3">located_in</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:48:51.300472</data>
+</edge>
+<edge source="Theory of Relativity" target="Physics Theory" id="0">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:48:51.300469</data>
+</edge>
+<edge source="Python" target="Guido van Rossum" id="0">
+  <data key="d2">created_by</data>
+  <data key="d3">created_by</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:48:51.300477</data>
+</edge>
+<edge source="Python" target="Programming Language" id="0">
+  <data key="d2">is_a</data>
+  <data key="d3">is_a</data>
+  <data key="d4">1.0</data>
+  <data key="d5">2025-11-02T10:48:51.300480</data>
+</edge>
+</graph></graphml>

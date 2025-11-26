@@ -1,0 +1,58 @@
+### **Phase 3: Dual RAG System** (Day 3)
+
+**Step 3.1: Create Crop Knowledge Base**
+
+Create `data/knowledge/crop_diseases.txt`:
+```
+Disease: Tomato Early Blight
+Crop: Tomato
+Cause: Fungal infection (Alternaria solani)
+Symptoms: Dark brown spots with concentric rings on older leaves, yellowing around spots
+Treatment_Organic: Remove affected leaves immediately, apply neem oil spray, use copper-based organic fungicide, improve air circulation between plants
+Treatment_Chemical: Apply Mancozeb 75% WP (2g per liter) or Chlorothalonil, spray every 7-10 days
+Prevention: Use drip irrigation instead of overhead watering, mulch around plants, practice crop rotation (3-4 year cycle), plant resistant varieties
+Severity: Medium
+Best_Spray_Time: Early morning or late evening, avoid spraying in rain
+
+Disease: Maize Streak Virus
+Crop: Maize/Corn
+Cause: Viral infection spread by leafhoppers (Cicadulina species)
+Symptoms: Yellow streaks running parallel to leaf veins, stunted growth, reduced yield
+Treatment_Organic: No cure available - remove and burn infected plants, use neem extract to control leafhopper population
+Treatment_Chemical: Use systemic insecticides like Imidacloprid to control leafhopper vectors, spray every 14 days
+Prevention: Plant early in season, use virus-resistant varieties, control weeds that harbor leafhoppers, use insecticidal sprays preventively
+Severity: High
+Best_Spray_Time: Morning when leafhoppers are less active
+
+Disease: Cassava Mosaic Disease
+Crop: Cassava
+Cause: Viral infection spread by whiteflies
+Symptoms: Yellow mosaic patterns on leaves, leaf distortion, stunted growth
+Treatment_Organic: Remove infected plants, use neem oil for whitefly control, intercrop with non-host plants
+Treatment_Chemical: Apply Imidacloprid or Thiamethoxam for whitefly control
+Prevention: Use disease-free planting material, plant resistant varieties, remove infected plants promptly
+Severity: High
+Best_Spray_Time: Early morning before whiteflies become active
+
+Disease: Rice Blast
+Crop: Rice
+Cause: Fungal infection (Magnaporthe oryzae)
+Symptoms: Diamond-shaped lesions on leaves, white to gray centers with brown borders
+Treatment_Organic: Apply silicon supplements, use biocontrol agents like Trichoderma, maintain proper spacing
+Treatment_Chemical: Tricyclazole 75% WP or Isoprothiolane, apply at early infection stage
+Prevention: Avoid excessive nitrogen fertilizer, ensure good drainage, use resistant varieties
+Severity: High
+Best_Spray_Time: Early morning, avoid spraying during flowering
+
+Disease: Powdery Mildew
+Crop: Multiple (Vegetables, Fruits)
+Cause: Fungal infection (various Erysiphales species)
+Symptoms: White powdery coating on leaves, stems, and fruits
+Treatment_Organic: Spray baking soda solution (1 tablespoon per gallon water), milk spray (1:9 milk to water ratio), sulfur dust
+Treatment_Chemical: Apply Sulphur 80% WP or Myclobutanil
+Prevention: Ensure good air circulation, avoid overhead watering, prune dense foliage
+Severity: Low to Medium
+Best_Spray_Time: Any time, but avoid hot midday sun when using sulfur
+
+[Add 10-15 more crop diseases with same structure]
+```

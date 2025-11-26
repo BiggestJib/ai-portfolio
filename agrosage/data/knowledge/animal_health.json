@@ -1,0 +1,85 @@
+[
+  {
+    "id": "fmd",
+    "name": "Foot and Mouth Disease (FMD)",
+    "category": "animal_health",
+    "affected_species": [
+      "cattle",
+      "goats",
+      "sheep",
+      "pigs"
+    ],
+    "cause": "Highly contagious viral infection (Aphthovirus family)",
+    "symptoms": [
+      "High fever (104-106°F)",
+      "Blisters in mouth tongue and gums",
+      "Blisters on feet between hooves",
+      "Excessive salivation and drooling",
+      "Lameness and reluctance to move",
+      "Reduced milk production by 50-90%"
+    ],
+    "treatments": {
+      "first_aid": [
+        "Isolate animal IMMEDIATELY in separate area",
+        "Provide soft feeds like boiled grains or grass",
+        "Clean cool water",
+        "Wash blisters with mild antiseptic (Potassium permanganate solution)"
+      ],
+      "chemical": [
+        "Antibiotics (Penicillin 20,000 IU/kg) to prevent secondary infections",
+        "Pain relief with Flunixin (2mg/kg)"
+      ]
+    },
+    "prevention": [
+      "Vaccinate every 6 months with trivalent vaccine",
+      "Quarantine new animals for 21 days",
+      "Disinfect all equipment and footwear",
+      "Restrict farm visitors",
+      "Report to veterinary authorities"
+    ],
+    "severity": "critical",
+    "is_contagious": true,
+    "requires_immediate_vet": true,
+    "recovery_time": "7-14 days if mild, productivity never fully recovers",
+    "regional_notes": "Notifiable disease - government intervention required"
+  },
+  {
+    "id": "mastitis",
+    "name": "Mastitis",
+    "category": "animal_health",
+    "affected_species": [
+      "dairy_cattle",
+      "dairy_goats"
+    ],
+    "cause": "Bacterial infection of udder (Staphylococcus, Streptococcus, E. coli)",
+    "symptoms": [
+      "Swollen hot painful udder quarters",
+      "Abnormal milk with clots, blood, or watery appearance",
+      "Reduced milk yield (can drop 20-70%)",
+      "Fever above 103°F",
+      "Cow may kick during milking"
+    ],
+    "treatments": {
+      "chemical": [
+        "Intramammary antibiotic tubes after EVERY milking",
+        "Continue for 3-5 days even if improving",
+        "Frequent milking (every 4-6 hours) to flush out infection",
+        "Hot compress on affected quarter (15 minutes, 3x daily)",
+        "Anti-inflammatory drugs (Flunixin 2mg/kg)",
+        "DISCARD milk during treatment"
+      ]
+    },
+    "prevention": [
+      "Proper milking hygiene - wash udder before milking",
+      "Teat dipping after EVERY milking with iodine solution",
+      "Maintain clean dry bedding",
+      "Dry cow therapy (treat at end of lactation)",
+      "Cull chronically infected cows"
+    ],
+    "severity": "high",
+    "is_contagious": true,
+    "requires_immediate_vet": false,
+    "recovery_time": "5-10 days, but some cases become chronic",
+    "weather_advice": "More common in wet conditions with poor bedding"
+  }
+]
