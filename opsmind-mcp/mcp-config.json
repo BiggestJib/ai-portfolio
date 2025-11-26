@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "opsmind-sre": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "POSTGRES_HOST": "localhost",
+        "POSTGRES_PORT": "5432",
+        "POSTGRES_DB": "opsmind_test",
+        "POSTGRES_USER": "postgres",
+        "POSTGRES_PASSWORD": "postgres",
+        "DOCKER_SOCKET_PATH": "/var/run/docker.sock",
+        "REQUIRE_HUMAN_APPROVAL": "true",
+        "MAX_AUTO_RESTARTS": "3",
+        "DANGEROUS_OPERATIONS_ENABLED": "false",
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}

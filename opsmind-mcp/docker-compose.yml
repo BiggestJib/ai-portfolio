@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  # PostgreSQL database for testing
+  postgres:
+    image: postgres:16-alpine
+    container_name: opsmind-postgres
+    environment:
+      POSTGRES_DB: opsmind_test
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Sample app that OpsMind can monitor
+  demo-app:
+    image: nginx:alpine
+    container_name: opsmind-demo-app
+    ports:
+      - "8080:80"
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  # A "failing" container for demo purposes
+  failing-service:
+    image: busybox
+    container_name: opsmind-failing-service
+    command: sh -c "echo 'Service starting...'; sleep 10; echo 'ERROR Database connection failed'; exit 1"
+    restart: always
+
+volumes:
+  postgres_data:
