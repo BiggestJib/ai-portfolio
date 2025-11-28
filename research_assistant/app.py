@@ -62,7 +62,7 @@ st.markdown("""
 
 # === Sidebar ===
 with st.sidebar:
-    st.image("https://via.placeholder.com/150x50/4CAF50/FFFFFF?text=AI+Research", width='stretch')
+    st.image("https://via.placeholder.com/150x50/4CAF50/FFFFFF?text=AI+Research", use_container_width=True)
     st.markdown("### 🤖 About This Tool")
     st.markdown("""
     This **Multi-Agent Research Assistant** uses:
@@ -134,9 +134,9 @@ if query and query != st.session_state.get('query', ''):
 # === Action Buttons ===
 col_btn1, col_btn2 = st.columns([3, 1])
 with col_btn1:
-    run_button = st.button("🚀 Start Research", type="primary",  width='stretch')
+    run_button = st.button("🚀 Start Research", type="primary",  use_container_width=True)
 with col_btn2:
-    if st.button("🗑️ Clear", width='stretch'):
+    if st.button("🗑️ Clear", use_container_width=True):
         # Clear everything
         st.session_state.query = ""
         if 'query_input' in st.session_state:
@@ -264,7 +264,7 @@ if run_button and query.strip():
                             data=pdf_data,
                             file_name=f"research_report_{datetime.now().strftime('%Y%m%d_%H%M%S')}.pdf",
                             mime="application/pdf",
-                            width='stretch'
+                            use_container_width=True
                         )
                     
                     if auto_download:
@@ -280,7 +280,7 @@ if run_button and query.strip():
                         data=result["formatted_output"],
                         file_name=f"research_summary_{datetime.now().strftime('%Y%m%d_%H%M%S')}.md",
                         mime="text/markdown",
-                        width='stretch'
+                        use_container_width=True
                     )
         
         # === Feedback Section ===
@@ -299,7 +299,7 @@ if run_button and query.strip():
                 options=["⭐", "⭐⭐", "⭐⭐⭐", "⭐⭐⭐⭐", "⭐⭐⭐⭐⭐"],
                 value="⭐⭐⭐⭐"
             )
-            if st.button("Submit Feedback", width='stretch'):
+            if st.button("Submit Feedback", use_container_width=True):
                 st.success("Thank you for your feedback!")
     
     except Exception as e:

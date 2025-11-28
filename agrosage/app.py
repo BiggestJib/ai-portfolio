@@ -379,7 +379,7 @@ def render_crop_diagnosis_tab(models: Dict[str, Any], config: Dict[str, Any]):
                     st.image(
                         uploaded_image,
                         caption="Uploaded Image",
-                        width='stretch'
+                        use_container_width=True
                     )
                     
                     # Image metadata
@@ -434,7 +434,7 @@ some leaves wilting, started 3 days ago after heavy rain...""",
         analyze_button = st.button(
             "🔍 Analyze Crop Health",
             type="primary",
-             width='stretch',
+             use_container_width=True,
             disabled=not models.get('crop_vision') or not models.get('crop_agent')
         )
     
@@ -619,7 +619,7 @@ def render_animal_health_tab(models: Dict[str, Any], config: Dict[str, Any]):
                 st.image(
                     uploaded_animal_image,
                     caption="Animal Image",
-                     width='stretch'
+                     use_container_width=True
                 )
         
         # Symptoms
@@ -656,7 +656,7 @@ breathing seems faster than normal...""",
         analyze_animal_button = st.button(
             "🔍 Analyze Animal Health",
             type="primary",
-             width='stretch',
+             use_container_width=True,
             disabled=not models.get('animal_agent')
         )
     

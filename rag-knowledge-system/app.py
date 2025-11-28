@@ -647,7 +647,7 @@ def main():
             col_a, col_b = st.columns(2)
             
             with col_a:
-                if st.button("🚀 Process Public Files",  width='stretch'):
+                if st.button("🚀 Process Public Files",  use_container_width=True):
                     if public_files:
                         with st.spinner("Processing..."):
                             result = process_uploaded_files(public_files, is_private=False)
@@ -665,7 +665,7 @@ def main():
                         st.warning("⚠️ No files uploaded")
             
             with col_b:
-                if st.button("🔒 Process Private Files",  width='stretch'):
+                if st.button("🔒 Process Private Files",  use_container_width=True):
                     if private_files:
                         with st.spinner("Processing..."):
                             result = process_uploaded_files(private_files, is_private=True)
@@ -698,7 +698,7 @@ def main():
         col1, col2 = st.columns([3, 1])
         
         with col1:
-            if st.button("🧪 Extract Knowledge Graph",  width='stretch'):
+            if st.button("🧪 Extract Knowledge Graph",  use_container_width=True):
                 with st.spinner("🔮 Analyzing documents and extracting knowledge..."):
                     result = extract_and_build_graph()
                 
@@ -716,7 +716,7 @@ def main():
                     st.warning(f"⚠️ {result['message']}")
         
         with col2:
-            if st.button("🔗 Auto-Link",  width='stretch'):
+            if st.button("🔗 Auto-Link",  use_container_width=True):
                 with st.spinner("Finding connections..."):
                     result = auto_link_graph_nodes()
                 
@@ -740,14 +740,14 @@ def main():
         col1, col2, col3 = st.columns([2, 1, 1])
         
         with col1:
-            ask_button = st.button("🚀 Ask Question", type="primary",  width='stretch')
+            ask_button = st.button("🚀 Ask Question", type="primary",  use_container_width=True)
         
         with col2:
-            clear_button = st.button("🗑️ Clear",  width='stretch')
+            clear_button = st.button("🗑️ Clear",  use_container_width=True)
 
         with col3:
             if st.session_state.query_history:
-                export_button = st.button("💾 Export",  width='stretch')
+                export_button = st.button("💾 Export",  use_container_width=True)
 
         if clear_button:
             st.session_state.query_history = []
@@ -1010,7 +1010,7 @@ def main():
                         csv_data,
                         "query_history.csv",
                         "text/csv",
-                         width='stretch'
+                         use_container_width=True
                     )
             
             with col2:
@@ -1021,7 +1021,7 @@ def main():
                         json_data,
                         "query_history.json",
                         "application/json",
-                         width='stretch'
+                         use_container_width=True
                     )
         else:
             st.info("📊 No analytics available yet. Start asking questions!")
@@ -1037,7 +1037,7 @@ def main():
         st.markdown("### 🧪 Knowledge Enrichment")
         st.markdown("Automatically suggest new knowledge triples from your documents")
         
-        if st.button("🔮 Generate Suggestions",  width='stretch'):
+        if st.button("🔮 Generate Suggestions",  use_container_width=True):
             with st.spinner("Analyzing documents..."):
                 processor = get_document_processor()
                 chunks, _ = processor.process_folder(UPLOAD_DIR)
@@ -1095,7 +1095,7 @@ def main():
             st.markdown("#### 🔄 Rebuild Knowledge Graph")
             st.caption("Delete old graph and rebuild from current files")
             if not st.session_state.confirm_rebuild:
-                if st.button("🔄 Rebuild Graph", key="rebuild_btn", width='stretch'):
+                if st.button("🔄 Rebuild Graph", key="rebuild_btn", use_container_width=True):
                     st.session_state.confirm_rebuild = True
                     st.rerun()
             else:
@@ -1103,7 +1103,7 @@ def main():
                 col_yes, col_no = st.columns(2)
                 
                 with col_yes:
-                    if st.button("✅ Yes, Rebuild", key="rebuild_confirm", width='stretch'):
+                    if st.button("✅ Yes, Rebuild", key="rebuild_confirm", use_container_width=True):
                         with st.spinner("Rebuilding graph..."):
                             result = rebuild_graph_from_scratch()
                             if result["success"]:
@@ -1115,7 +1115,7 @@ def main():
                                 st.session_state.confirm_rebuild = False
                 
                 with col_no:
-                    if st.button("❌ Cancel", key="rebuild_cancel", width='stretch'):
+                    if st.button("❌ Cancel", key="rebuild_cancel", use_container_width=True):
                         st.session_state.confirm_rebuild = False
                         st.rerun()
 
@@ -1125,14 +1125,14 @@ def main():
             st.caption("Delete all vector embeddings")
             
             if not st.session_state.confirm_clear_vector:
-                if st.button("🗑️ Clear Vector DB", key="clear_vector_btn", width='stretch'):
+                if st.button("🗑️ Clear Vector DB", key="clear_vector_btn", use_container_width=True):
                     st.session_state.confirm_clear_vector = True
                     st.rerun()
             else:
                 st.warning("⚠️ Are you sure? This will delete all embeddings!")
                 col_yes, col_no = st.columns(2)
                 with col_yes:
-                    if st.button("✅ Yes, Clear", key="clear_vector_confirm", width='stretch'):
+                    if st.button("✅ Yes, Clear", key="clear_vector_confirm", use_container_width=True):
                         with st.spinner("Clearing vector database..."):
                             success = clear_vector_database()
                             if success:
@@ -1144,7 +1144,7 @@ def main():
                                 st.session_state.confirm_clear_vector = False
                 
                 with col_no:
-                    if st.button("❌ Cancel", key="clear_vector_cancel", width='stretch'):
+                    if st.button("❌ Cancel", key="clear_vector_cancel", use_container_width=True):
                         st.session_state.confirm_clear_vector = False
                         st.rerun()
 
@@ -1156,7 +1156,7 @@ def main():
             st.markdown("#### 📁 Clear Upload Folders")
             st.caption("Delete all uploaded files (keeps vectors)")
             if not st.session_state.confirm_clear_uploads:
-                if st.button("📁 Clear Uploads", key="clear_uploads_btn", width='stretch'):
+                if st.button("📁 Clear Uploads", key="clear_uploads_btn", use_container_width=True):
                     st.session_state.confirm_clear_uploads = True
                     st.rerun()
             else:
@@ -1164,7 +1164,7 @@ def main():
                 col_yes, col_no = st.columns(2)
                 
                 with col_yes:
-                    if st.button("✅ Yes, Clear", key="clear_uploads_confirm", width='stretch'):
+                    if st.button("✅ Yes, Clear", key="clear_uploads_confirm", use_container_width=True):
                         with st.spinner("Clearing uploads..."):
                             success, message = clear_upload_folders()
                             if success:
@@ -1176,7 +1176,7 @@ def main():
                                 st.session_state.confirm_clear_uploads = False
                 
                 with col_no:
-                    if st.button("❌ Cancel", key="clear_uploads_cancel", width='stretch'):
+                    if st.button("❌ Cancel", key="clear_uploads_cancel", use_container_width=True):
                         st.session_state.confirm_clear_uploads = False
                         st.rerun()
 
@@ -1196,7 +1196,7 @@ def main():
                         json.dumps(graph_dict, indent=2).encode('utf-8'),
                         "knowledge_graph.json",
                         "application/json",
-                        width='stretch'
+                        use_container_width=True
                     )
                 else:
                     st.info("No graph to export")
@@ -1209,7 +1209,7 @@ def main():
         st.markdown("### ⚠️ Danger Zone")
 
         if not st.session_state.confirm_clear_all:
-            if st.button("💥 Clear ALL Data (Vectors + Graph + Files)", key="clear_all_btn", type="secondary", width='stretch'):
+            if st.button("💥 Clear ALL Data (Vectors + Graph + Files)", key="clear_all_btn", type="secondary", use_container_width=True):
                 st.session_state.confirm_clear_all = True
                 st.rerun()
         else:
@@ -1219,7 +1219,7 @@ def main():
             col_yes, col_no = st.columns(2)
             
             with col_yes:
-                if st.button("💥 YES, DELETE EVERYTHING", key="clear_all_confirm", type="primary", width='stretch'):
+                if st.button("💥 YES, DELETE EVERYTHING", key="clear_all_confirm", type="primary", use_container_width=True):
                     with st.spinner("Clearing all data..."):
                         success, message = clear_all_data()
                         if success:
@@ -1231,7 +1231,7 @@ def main():
                             st.error(f"❌ {message}")
                             st.session_state.confirm_clear_all = False
             with col_no:
-                if st.button("❌ No, Keep My Data", key="clear_all_cancel", width='stretch'):
+                if st.button("❌ No, Keep My Data", key="clear_all_cancel", use_container_width=True):
                     st.session_state.confirm_clear_all = False
                     st.rerun()
 
@@ -1240,7 +1240,7 @@ def main():
         st.markdown("### 🧠 Build User Profile from History")
         
         if len(st.session_state.query_history) >= 3:
-            if st.button("🔮 Analyze My Preferences", width='stretch'):
+            if st.button("🔮 Analyze My Preferences", use_container_width=True):
                 with st.spinner("Analyzing your interaction patterns..."):
                     profile_manager = get_profile_manager()
                     profile = profile_manager.build_profile(
